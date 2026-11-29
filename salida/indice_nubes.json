@@ -16,8 +16,8 @@
    "codigo": "99",
    "region": "oriente",
    "departamento": "Vichada",
-   "puntaje": 7,
-   "probabilidad": "ALTA",
+   "puntaje": 6,
+   "probabilidad": "MEDIA",
    "municipios": [
     "Cumaribo",
     "La Primavera",
@@ -29,16 +29,16 @@
    "razones": [
     "nubes densas (cima < −40 °C) en ~16,759 km²",
     "núcleos de tormenta (cima < −60 °C) en ~1,273 km²",
-    "51 rayos en 15 min",
+    "46 rayos en 15 min",
     "modelo: prob. lluvia 27 %, agua precipitable 57 mm, CAPE 960 J/kg"
    ],
-   "lluvia_km2": 19,
-   "lluvia_moderada_km2": 3,
+   "lluvia_km2": 234,
+   "lluvia_moderada_km2": 40,
    "frio40": 33517.75577247143,
    "frio60": 2546.3533873558044,
    "btmin": -67.50613403320312,
    "crec": 0.9136938329587272,
-   "rayos": 51,
+   "rayos": 46,
    "cod_gruesa": 0.0
   },
   {
@@ -75,41 +75,6 @@
    "btmin": -60.93061828613281,
    "crec": 1.4371189353898886,
    "rayos": 6,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 27.180128580338735,
-    "grados": 259.695153531234
-   },
-   "viento": {
-    "viento_kmh": 4.9,
-    "viento_dir": 170,
-    "alto_kmh": 16.3,
-    "alto_dir": 197
-   },
-   "codigo": "27",
-   "region": "pacífico",
-   "departamento": "Chocó",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "El Litoral del San Juan",
-    "Istmina"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "13 rayos en 15 min",
-    "modelo: prob. lluvia 11 %, agua precipitable 61 mm, CAPE 2190 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 110.0486524105072,
-   "frio60": 0.0,
-   "btmin": -48.762847900390625,
-   "crec": 0.9369166447364677,
-   "rayos": 13,
    "cod_gruesa": 0.0
   },
   {
@@ -179,16 +144,12 @@
    "departamento": "Cesar",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Chimichagua"
-   ],
-   "llueve_en": [
-    "Chimichagua"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 4 %, agua precipitable 54 mm, CAPE 1530 J/kg"
    ],
-   "lluvia_km2": 29,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
@@ -222,6 +183,40 @@
    "btmin": 9.371978759765625,
    "crec": null,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "occidente",
+    "vel_kmh": 27.180128580338735,
+    "grados": 259.695153531234
+   },
+   "viento": {
+    "viento_kmh": 4.9,
+    "viento_dir": 170,
+    "alto_kmh": 16.3,
+    "alto_dir": 197
+   },
+   "codigo": "27",
+   "region": "pacífico",
+   "departamento": "Chocó",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "El Litoral del San Juan",
+    "Istmina"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "modelo: prob. lluvia 11 %, agua precipitable 61 mm, CAPE 2190 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 110.0486524105072,
+   "frio60": 0.0,
+   "btmin": -48.762847900390625,
+   "crec": 0.9369166447364677,
+   "rayos": 2,
    "cod_gruesa": 0.0
   },
   {
@@ -345,20 +340,12 @@
    "departamento": "Boyacá",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Puerto Boyacá",
-    "Muzo",
-    "Maripí"
-   ],
-   "llueve_en": [
-    "Puerto Boyacá",
-    "Muzo",
-    "Maripí"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 21 %, agua precipitable 23 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 164,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
@@ -585,24 +572,24 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
+    "Sardinata",
     "Bucarasica",
     "Salazar",
-    "Sardinata",
-    "Lourdes"
+    "Ábrego"
    ],
    "llueve_en": [
+    "Sardinata",
     "Bucarasica",
     "Salazar",
-    "Sardinata",
-    "Lourdes"
+    "Ábrego"
    ],
    "razones": [
     "nubes densas en ~137 km²",
     "nubes disipándose",
     "modelo: prob. lluvia 58 %, agua precipitable 45 mm, CAPE 620 J/kg"
    ],
-   "lluvia_km2": 373,
-   "lluvia_moderada_km2": 106,
+   "lluvia_km2": 372,
+   "lluvia_moderada_km2": 0,
    "frio40": 137.26959264278412,
    "frio60": 0.0,
    "btmin": -44.829833984375,
@@ -678,22 +665,16 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Bolívar",
-    "Sucre",
-    "Vélez",
-    "Chipatá"
+    "Sucre"
    ],
    "llueve_en": [
-    "Bolívar",
-    "Sucre",
-    "Vélez",
-    "Chipatá"
+    "Sucre"
    ],
    "razones": [
     "modelo: prob. lluvia 45 %, agua precipitable 42 mm, CAPE 980 J/kg"
    ],
-   "lluvia_km2": 636,
-   "lluvia_moderada_km2": 105,
+   "lluvia_km2": 40,
+   "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
    "btmin": -13.181396484375,
@@ -715,17 +696,14 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Villarrica",
     "Fresno"
    ],
-   "llueve_en": [
-    "Villarrica"
-   ],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 27 %, agua precipitable 27 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 89,
-   "lluvia_moderada_km2": 46,
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
    "frio40": 45.993823170661926,
    "frio60": 0.0,
    "btmin": -42.43316650390625,
@@ -784,7 +762,7 @@
    "frio60": 0.0,
    "btmin": -21.600494384765625,
    "crec": null,
-   "rayos": 2,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
@@ -827,12 +805,16 @@
    "departamento": "Guaviare",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "San José del Guaviare"
+   ],
+   "llueve_en": [
+    "San José del Guaviare"
+   ],
    "razones": [
     "modelo: prob. lluvia 8 %, agua precipitable 59 mm, CAPE 1270 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 19,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
