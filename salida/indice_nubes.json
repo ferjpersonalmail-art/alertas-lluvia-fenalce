@@ -16,7 +16,7 @@
    "codigo": "27",
    "region": "pacífico",
    "departamento": "Chocó",
-   "puntaje": 5,
+   "puntaje": 6,
    "probabilidad": "MEDIA",
    "municipios": [
     "Sipí",
@@ -28,7 +28,7 @@
    "razones": [
     "nubes densas en ~1,061 km²",
     "núcleos de tormenta en ~45 km²",
-    "44 rayos en 15 min",
+    "52 rayos en 15 min",
     "modelo: prob. lluvia 42 %, agua precipitable 61 mm, CAPE 2450 J/kg"
    ],
    "lluvia_km2": 0,
@@ -37,7 +37,7 @@
    "frio60": 66.87077593803406,
    "btmin": -68.18209838867188,
    "crec": 1.24371171128442,
-   "rayos": 44,
+   "rayos": 52,
    "cod_gruesa": 0.0
   },
   {
@@ -73,6 +73,45 @@
    "btmin": -54.84674072265625,
    "crec": 0.9041699113245238,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "occidente",
+    "vel_kmh": 7.3149497509002686,
+    "grados": 270.0
+   },
+   "viento": {
+    "viento_kmh": 5.8,
+    "viento_dir": 76,
+    "alto_kmh": 9.7,
+    "alto_dir": 173
+   },
+   "codigo": "99",
+   "region": "oriente",
+   "departamento": "Vichada",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Cumaribo",
+    "La Primavera"
+   ],
+   "llueve_en": [
+    "Cumaribo"
+   ],
+   "razones": [
+    "nubes densas en ~1,828 km²",
+    "nubes disipándose",
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 19 %, agua precipitable 62 mm, CAPE 1150 J/kg"
+   ],
+   "lluvia_km2": 1891,
+   "lluvia_moderada_km2": 663,
+   "frio40": 3656.7750265598297,
+   "frio60": 0.0,
+   "btmin": -52.4500732421875,
+   "crec": 0.46947972547224154,
+   "rayos": 5,
    "cod_gruesa": 0.0
   },
   {
@@ -213,44 +252,6 @@
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 4.8,
-    "viento_dir": 37,
-    "alto_kmh": 9.9,
-    "alto_dir": 166
-   },
-   "codigo": "50",
-   "region": "oriente",
-   "departamento": "Meta",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "San Martín",
-    "Puerto Gaitán",
-    "Mapiripán",
-    "Puerto López"
-   ],
-   "llueve_en": [
-    "San Martín",
-    "Puerto Gaitán",
-    "Mapiripán",
-    "Puerto López"
-   ],
-   "razones": [
-    "5 rayos en 15 min",
-    "modelo: prob. lluvia 24 %, agua precipitable 60 mm, CAPE 1460 J/kg"
-   ],
-   "lluvia_km2": 3639,
-   "lluvia_moderada_km2": 615,
-   "frio40": 35.770718574523926,
-   "frio60": 0.0,
-   "btmin": -44.645477294921875,
-   "crec": null,
-   "rayos": 5,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
     "viento_kmh": 4.7,
     "viento_dir": 286,
     "alto_kmh": 12.1,
@@ -303,44 +304,6 @@
    "cod_gruesa": 0.0
   },
   {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 7.3149497509002686,
-    "grados": 270.0
-   },
-   "viento": {
-    "viento_kmh": 5.8,
-    "viento_dir": 76,
-    "alto_kmh": 9.7,
-    "alto_dir": 173
-   },
-   "codigo": "99",
-   "region": "oriente",
-   "departamento": "Vichada",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Cumaribo",
-    "La Primavera"
-   ],
-   "llueve_en": [
-    "Cumaribo"
-   ],
-   "razones": [
-    "nubes densas en ~1,828 km²",
-    "nubes disipándose",
-    "modelo: prob. lluvia 19 %, agua precipitable 62 mm, CAPE 1150 J/kg"
-   ],
-   "lluvia_km2": 1891,
-   "lluvia_moderada_km2": 663,
-   "frio40": 3656.7750265598297,
-   "frio60": 0.0,
-   "btmin": -52.4500732421875,
-   "crec": 0.46947972547224154,
-   "rayos": 3,
-   "cod_gruesa": 0.0
-  },
-  {
    "movimiento": null,
    "viento": {
     "viento_kmh": 1.6,
@@ -364,7 +327,7 @@
    "frio60": 0.0,
    "btmin": -5.31536865234375,
    "crec": null,
-   "rayos": 1,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
@@ -563,6 +526,43 @@
   {
    "movimiento": null,
    "viento": {
+    "viento_kmh": 4.8,
+    "viento_dir": 37,
+    "alto_kmh": 9.9,
+    "alto_dir": 166
+   },
+   "codigo": "50",
+   "region": "oriente",
+   "departamento": "Meta",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "San Martín",
+    "Puerto Gaitán",
+    "Mapiripán",
+    "Puerto López"
+   ],
+   "llueve_en": [
+    "San Martín",
+    "Puerto Gaitán",
+    "Mapiripán",
+    "Puerto López"
+   ],
+   "razones": [
+    "modelo: prob. lluvia 24 %, agua precipitable 60 mm, CAPE 1460 J/kg"
+   ],
+   "lluvia_km2": 3639,
+   "lluvia_moderada_km2": 615,
+   "frio40": 35.770718574523926,
+   "frio60": 0.0,
+   "btmin": -44.645477294921875,
+   "crec": null,
+   "rayos": 4,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
     "viento_kmh": 0.6,
     "viento_dir": 72,
     "alto_kmh": 9.4,
@@ -723,7 +723,7 @@
    "frio60": 0.0,
    "btmin": -20.678680419921875,
    "crec": null,
-   "rayos": 0,
+   "rayos": 2,
    "cod_gruesa": 0.0
   },
   {
