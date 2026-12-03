@@ -1,11 +1,11 @@
 {
- "hora_satelite": "2026-12-03 08:40",
+ "hora_satelite": "2026-12-03 08:50",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 7.329897880554199,
-    "grados": 90.0
+    "hacia": "norte",
+    "vel_kmh": 0.0,
+    "grados": 0.0
    },
    "viento": {},
    "codigo": "41",
@@ -15,34 +15,34 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Aipe",
-    "Neiva",
     "Villavieja",
+    "Neiva",
     "Palermo"
    ],
    "llueve_en": [
     "Aipe",
-    "Neiva",
     "Villavieja",
+    "Neiva",
     "Palermo"
    ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,345 km²",
-    "nubes gruesas (COD ≥ 30) en ~913 km²"
+    "nubes densas (cima < −40 °C) en ~2,265 km²",
+    "nubes gruesas (COD ≥ 30) en ~954 km²"
    ],
-   "lluvia_km2": 1223,
-   "lluvia_moderada_km2": 72,
-   "frio40": 2345.4134443998337,
-   "frio60": 19.37672746181488,
-   "btmin": -61.72950744628906,
-   "crec": 0.8609278882703555,
+   "lluvia_km2": 1027,
+   "lluvia_moderada_km2": 0,
+   "frio40": 2264.8818846940994,
+   "frio60": 0.0,
+   "btmin": -59.70155334472656,
+   "crec": 0.885164483319397,
    "rayos": 0,
-   "cod_gruesa": 912.582772731781
+   "cod_gruesa": 954.3496689796448
   },
   {
    "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 12.19862699508667,
-    "grados": 90.0
+    "hacia": "nororiente",
+    "vel_kmh": 8.796555024208839,
+    "grados": 33.690067525979785
    },
    "viento": {},
    "codigo": "73",
@@ -51,42 +51,42 @@
    "puntaje": 4,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Rovira",
-    "Natagaima",
     "Ataco",
-    "San Antonio"
+    "Natagaima",
+    "Rovira",
+    "Chaparral"
    ],
    "llueve_en": [
-    "Rovira",
-    "Natagaima",
     "Ataco",
-    "San Antonio"
+    "Natagaima",
+    "Rovira",
+    "Chaparral"
    ],
    "razones": [
-    "nubes densas en ~1,372 km²",
-    "11 rayos en 15 min",
-    "nubes gruesas (COD ≥ 30) en ~2,275 km²"
+    "nubes densas en ~1,456 km²",
+    "22 rayos en 15 min",
+    "nubes gruesas (COD ≥ 30) en ~2,140 km²"
    ],
-   "lluvia_km2": 2181,
-   "lluvia_moderada_km2": 697,
-   "frio40": 1372.3018246889114,
+   "lluvia_km2": 2035,
+   "lluvia_moderada_km2": 0,
+   "frio40": 1455.768889784813,
    "frio60": 0.0,
-   "btmin": -57.919403076171875,
-   "crec": 1.1383342941316585,
-   "rayos": 11,
-   "cod_gruesa": 2275.2199610471725
+   "btmin": -57.059051513671875,
+   "crec": 1.238244677997462,
+   "rayos": 22,
+   "cod_gruesa": 2139.7123091220856
   },
   {
    "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 4.854044437408447,
-    "grados": 90.0
+    "hacia": "suroriente",
+    "vel_kmh": 6.864655475744707,
+    "grados": 135.0
    },
    "viento": {},
    "codigo": "05",
    "region": "andina",
    "departamento": "Antioquia",
-   "puntaje": 2,
+   "puntaje": 3,
    "probabilidad": "BAJA",
    "municipios": [
     "Yolombó",
@@ -101,18 +101,47 @@
     "Puerto Berrío"
    ],
    "razones": [
-    "nubes densas en ~725 km²",
-    "nubes disipándose",
-    "nubes gruesas (COD ≥ 30) en ~1,762 km²"
+    "nubes densas en ~688 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,698 km²"
    ],
-   "lluvia_km2": 2104,
-   "lluvia_moderada_km2": 672,
-   "frio40": 724.8127299547195,
+   "lluvia_km2": 1490,
+   "lluvia_moderada_km2": 521,
+   "frio40": 687.7821887731552,
    "frio60": 0.0,
-   "btmin": -56.87469482421875,
-   "crec": 0.6693459577360914,
-   "rayos": 3,
-   "cod_gruesa": 1761.5572930574417
+   "btmin": -57.181976318359375,
+   "crec": 0.7663613334760262,
+   "rayos": 2,
+   "cod_gruesa": 1698.3132127523422
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 17.11058536882355,
+    "grados": 45.0
+   },
+   "viento": {},
+   "codigo": "23",
+   "region": "caribe",
+   "departamento": "Córdoba",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Los Córdobas",
+    "Puerto Escondido"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~108 km²",
+    "nubes creciendo (+147 % en 30 min)"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 162.07335150241852,
+   "frio60": 0.0,
+   "btmin": -55.76853942871094,
+   "crec": 2.466349850137167,
+   "rayos": 0,
+   "cod_gruesa": 152.51086568832397
   },
   {
    "movimiento": null,
@@ -125,16 +154,16 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,600 km²"
+    "nubes gruesas (COD ≥ 30) en ~1,663 km²"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.058349609375,
+   "btmin": -1.9354248046875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1599.747387290001
+   "cod_gruesa": 1663.0397148132324
   },
   {
    "movimiento": null,
@@ -147,22 +176,22 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,213 km²"
+    "nubes gruesas (COD ≥ 30) en ~1,026 km²"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.02484130859375,
+   "btmin": -2.488525390625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1212.838164448738
+   "cod_gruesa": 1025.5508480072021
   },
   {
    "movimiento": {
     "hacia": "norte",
-    "vel_kmh": 13.091683558555378,
-    "grados": 21.80140948635181
+    "vel_kmh": 17.017452239990234,
+    "grados": 0.0
    },
    "viento": {},
    "codigo": "27",
@@ -171,23 +200,23 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "Bojayá",
     "Bahía Solano",
+    "Bojayá",
     "Juradó"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,162 km²",
+    "nubes densas en ~856 km²",
     "nubes disipándose"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 1742.4967490434647,
+   "frio40": 1283.4072543382645,
    "frio60": 0.0,
-   "btmin": -51.774078369140625,
-   "crec": 0.3315473119718061,
+   "btmin": -50.6064453125,
+   "crec": 0.3234027295319888,
    "rayos": 0,
-   "cod_gruesa": 60.51635468006134
+   "cod_gruesa": 7.3893362283706665
   },
   {
    "movimiento": null,
@@ -198,24 +227,22 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "Uribe",
-    "Cubarral"
+    "Uribe"
    ],
    "llueve_en": [
-    "Uribe",
-    "Cubarral"
+    "Uribe"
    ],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,005 km²"
+    "nubes gruesas (COD ≥ 30) en ~1,016 km²"
    ],
-   "lluvia_km2": 168,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 158,
+   "lluvia_moderada_km2": 18,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.1422119140625,
+   "btmin": -8.388031005859375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2010.2878350019455
+   "cod_gruesa": 2032.7454059123993
   },
   {
    "movimiento": null,
@@ -228,16 +255,16 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,051 km²"
+    "nubes gruesas (COD ≥ 30) en ~2,021 km²"
    ],
-   "lluvia_km2": 6,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.097808837890625,
+   "btmin": -28.4832763671875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2051.1325937509537
+   "cod_gruesa": 2020.8514758348465
   },
   {
    "movimiento": null,
@@ -248,24 +275,26 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
+    "Landázuri",
     "Bolívar",
-    "Landázuri"
+    "Cimitarra"
    ],
    "llueve_en": [
+    "Landázuri",
     "Bolívar",
-    "Landázuri"
+    "Cimitarra"
    ],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~943 km²"
+    "nubes gruesas (COD ≥ 30) en ~907 km²"
    ],
-   "lluvia_km2": 93,
-   "lluvia_moderada_km2": 43,
-   "frio40": 98.72552645206451,
+   "lluvia_km2": 176,
+   "lluvia_moderada_km2": 33,
+   "frio40": 69.23684895038605,
    "frio60": 0.0,
-   "btmin": -44.46112060546875,
-   "crec": 0.8173547030043934,
+   "btmin": -43.109161376953125,
+   "crec": 0.6351867777756741,
    "rayos": 0,
-   "cod_gruesa": 943.2810897827148
+   "cod_gruesa": 906.7233098745346
   },
   {
    "movimiento": null,
@@ -278,44 +307,16 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~900 km²"
+    "nubes gruesas (COD ≥ 30) en ~1,052 km²"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.410308837890625,
+   "btmin": -2.73431396484375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1799.3404153585434
-  },
-  {
-   "movimiento": null,
-   "viento": {},
-   "codigo": "95",
-   "region": "oriente",
-   "departamento": "Guaviare",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "San José del Guaviare",
-    "El Retorno"
-   ],
-   "llueve_en": [
-    "San José del Guaviare",
-    "El Retorno"
-   ],
-   "razones": [
-    "nubes gruesas (COD ≥ 30) en ~567 km²"
-   ],
-   "lluvia_km2": 107,
-   "lluvia_moderada_km2": 0,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": -8.94110107421875,
-   "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 1133.4479216337204
+   "cod_gruesa": 2103.293842315674
   },
   {
    "movimiento": null,
@@ -332,7 +333,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 11.768646240234375,
+   "btmin": 12.01446533203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -352,10 +353,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -38.623077392578125,
-   "crec": 0.0,
+   "btmin": -35.181671142578125,
+   "crec": null,
    "rayos": 0,
-   "cod_gruesa": 111.43959105014801
+   "cod_gruesa": 93.99833238124847
   },
   {
    "movimiento": null,
@@ -372,10 +373,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.952880859375,
+   "btmin": 1.075775146484375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 63.78239822387695
+   "cod_gruesa": 29.678826689720154
   },
   {
    "movimiento": null,
@@ -392,10 +393,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -16.00823974609375,
+   "btmin": -15.14788818359375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 340.442707657814
+   "cod_gruesa": 437.4575653076172
   },
   {
    "movimiento": null,
@@ -412,10 +413,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.125762939453125,
+   "btmin": -27.807281494140625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 138.91761207580566
+   "cod_gruesa": 119.48206532001495
   },
   {
    "movimiento": null,
@@ -432,32 +433,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.181671142578125,
+   "btmin": -33.522430419921875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 11.635815143585205
-  },
-  {
-   "movimiento": null,
-   "viento": {},
-   "codigo": "23",
-   "region": "caribe",
-   "departamento": "Córdoba",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Los Córdobas"
-   ],
-   "llueve_en": [],
-   "razones": [],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 89.06906461715698,
-   "frio60": 0.0,
-   "btmin": -55.031097412109375,
-   "crec": 1.325614999618176,
-   "rayos": 0,
-   "cod_gruesa": 164.33647239208221
+   "cod_gruesa": 13.093695759773254
   },
   {
    "movimiento": null,
@@ -474,10 +453,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -28.4832763671875,
+   "btmin": -29.58941650390625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 57.635695457458496
+   "cod_gruesa": 21.599434733390808
   },
   {
    "movimiento": null,
@@ -494,7 +473,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -33.276611328125,
+   "btmin": -32.1090087890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -514,10 +493,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.337799072265625,
+   "btmin": -9.49420166015625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 13.435359835624695
+   "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
@@ -534,7 +513,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.348846435546875,
+   "btmin": -3.840484619140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -554,10 +533,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 3.4110107421875,
+   "btmin": 1.75177001953125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 84.60516905784607
+   "cod_gruesa": 142.44234371185303
   },
   {
    "movimiento": null,
@@ -574,10 +553,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -38.069976806640625,
+   "btmin": -37.39398193359375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 13.096518516540527
+   "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
@@ -594,10 +573,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.790374755859375,
+   "btmin": -14.471893310546875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 62.531320571899414
+   "cod_gruesa": 47.61831045150757
   },
   {
    "movimiento": null,
@@ -614,10 +593,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.131011962890625,
+   "btmin": -5.069549560546875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 461.66319239139557
+   "cod_gruesa": 509.03457903862
   },
   {
    "movimiento": null,
@@ -634,10 +613,30 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.242706298828125,
+   "btmin": -3.28741455078125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 49.340848445892334
+   "cod_gruesa": 103.17413830757141
+  },
+  {
+   "movimiento": null,
+   "viento": {},
+   "codigo": "95",
+   "region": "oriente",
+   "departamento": "Guaviare",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [],
+   "llueve_en": [],
+   "razones": [],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 0.0,
+   "frio60": 0.0,
+   "btmin": -9.186920166015625,
+   "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 855.8404930830002
   },
   {
    "movimiento": null,
@@ -654,10 +653,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.91314697265625,
+   "btmin": -6.298614501953125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 985.9083635807037
+   "cod_gruesa": 765.1046298742294
   }
  ]
 }
