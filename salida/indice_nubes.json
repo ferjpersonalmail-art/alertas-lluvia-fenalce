@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-08 10:00",
+ "hora_satelite": "2026-12-08 10:10",
  "departamentos": [
   {
    "movimiento": {
@@ -8,8 +8,8 @@
     "grados": 333.434948822922
    },
    "viento": {
-    "viento_kmh": 13.4,
-    "viento_dir": 48,
+    "viento_kmh": 14.8,
+    "viento_dir": 46,
     "alto_kmh": 14.8,
     "alto_dir": 104
    },
@@ -19,28 +19,70 @@
    "puntaje": 5,
    "probabilidad": "BAJA",
    "municipios": [
+    "San José del Fragua",
     "Solano"
    ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~1,495 km²",
-    "nubes gruesas (COD ≥ 30) en ~5,561 km²",
-    "modelo: prob. lluvia 82 %, agua precipitable 59 mm, CAPE 1930 J/kg"
+   "llueve_en": [
+    "San José del Fragua"
    ],
-   "lluvia_km2": 0,
+   "razones": [
+    "nubes densas en ~1,448 km²",
+    "nubes gruesas (COD ≥ 30) en ~4,866 km²",
+    "modelo: prob. lluvia 82 %, agua precipitable 59 mm, CAPE 1880 J/kg"
+   ],
+   "lluvia_km2": 30,
    "lluvia_moderada_km2": 0,
-   "frio40": 2989.4332572221756,
+   "frio40": 2895.2389278411865,
    "frio60": 0.0,
-   "btmin": -52.511505126953125,
-   "crec": 0.9195168004354857,
+   "btmin": -52.26568603515625,
+   "crec": 0.939366390641115,
    "rayos": 0,
-   "cod_gruesa": 11121.697966456413
+   "cod_gruesa": 9731.978471159935
   },
   {
    "movimiento": {
     "hacia": "norte",
-    "vel_kmh": 25.52444039622302,
-    "grados": 343.3007557660064
+    "vel_kmh": 39.073020935058594,
+    "grados": 0.0
+   },
+   "viento": {
+    "viento_kmh": 14.7,
+    "viento_dir": 25,
+    "alto_kmh": 7.0,
+    "alto_dir": 121
+   },
+   "codigo": "50",
+   "region": "oriente",
+   "departamento": "Meta",
+   "puntaje": 4,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Puerto López",
+    "Mapiripán",
+    "Puerto Gaitán",
+    "San Martín"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~150 km²",
+    "nubes creciendo (+104 % en 30 min)",
+    "nubes gruesas (COD ≥ 30) en ~1,651 km²",
+    "modelo: prob. lluvia 44 %, agua precipitable 55 mm, CAPE 1660 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 300.9683645963669,
+   "frio60": 0.0,
+   "btmin": -47.77960205078125,
+   "crec": 2.039557730546852,
+   "rayos": 0,
+   "cod_gruesa": 3302.0052973031998
+  },
+  {
+   "movimiento": {
+    "hacia": "norte",
+    "vel_kmh": 34.05209570169368,
+    "grados": 338.9624889745782
    },
    "viento": {
     "viento_kmh": 11.2,
@@ -51,7 +93,7 @@
    "codigo": "95",
    "region": "oriente",
    "departamento": "Guaviare",
-   "puntaje": 4,
+   "puntaje": 3,
    "probabilidad": "BAJA",
    "municipios": [
     "Miraflores",
@@ -59,56 +101,18 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~602 km²",
+    "nubes densas en ~531 km²",
+    "nubes disipándose",
     "modelo: prob. lluvia 72 %, agua precipitable 58 mm, CAPE 2100 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 1204.992716908455,
+   "frio40": 1062.9664269685745,
    "frio60": 0.0,
-   "btmin": -50.176300048828125,
-   "crec": 0.7497661590930346,
+   "btmin": -51.03662109375,
+   "crec": 0.6849684864337341,
    "rayos": 0,
-   "cod_gruesa": 429.04844081401825
-  },
-  {
-   "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 39.37709572288845,
-    "grados": 352.8749836510982
-   },
-   "viento": {
-    "viento_kmh": 16.3,
-    "viento_dir": 28,
-    "alto_kmh": 8.7,
-    "alto_dir": 124
-   },
-   "codigo": "50",
-   "region": "oriente",
-   "departamento": "Meta",
-   "puntaje": 3,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Mapiripán",
-    "Puerto Gaitán",
-    "Puerto López",
-    "San Martín"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~117 km²",
-    "nubes creciendo (+82 % en 30 min)",
-    "nubes gruesas (COD ≥ 30) en ~1,563 km²",
-    "modelo: prob. lluvia 44 %, agua precipitable 54 mm, CAPE 1470 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 233.96913039684296,
-   "frio60": 0.0,
-   "btmin": -46.734893798828125,
-   "crec": 1.824597021729175,
-   "rayos": 0,
-   "cod_gruesa": 3126.1545952558517
+   "cod_gruesa": 245.173490524292
   },
   {
    "movimiento": null,
@@ -126,17 +130,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,154 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,069 km²",
     "modelo: prob. lluvia 75 %, agua precipitable 42 mm, CAPE 2160 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 10,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.51092529296875,
+   "btmin": -9.37127685546875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2154.3747823238373
+   "cod_gruesa": 2069.0588499307632
   },
   {
    "movimiento": {
@@ -145,10 +149,10 @@
     "grados": 321.3401917459099
    },
    "viento": {
-    "viento_kmh": 9.4,
-    "viento_dir": 126,
-    "alto_kmh": 8.7,
-    "alto_dir": 164
+    "viento_kmh": 6.4,
+    "viento_dir": 148,
+    "alto_kmh": 9.1,
+    "alto_dir": 157
    },
    "codigo": "52",
    "region": "pacífico",
@@ -156,32 +160,32 @@
    "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "Ipiales",
     "Cumbal",
     "Potosí",
+    "Ipiales",
     "Córdoba"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,594 km²",
+    "nubes densas en ~1,400 km²",
     "nubes disipándose",
-    "nubes gruesas (COD ≥ 30) en ~1,217 km²",
-    "modelo: prob. lluvia 94 %, agua precipitable 21 mm, CAPE 600 J/kg"
+    "nubes gruesas (COD ≥ 30) en ~1,108 km²",
+    "modelo: prob. lluvia 72 %, agua precipitable 22 mm, CAPE 670 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 2391.141371846199,
+   "frio40": 2099.5043462514877,
    "frio60": 0.0,
-   "btmin": -53.740570068359375,
-   "crec": 0.6547679487445273,
+   "btmin": -52.4500732421875,
+   "crec": 0.5994608512790012,
    "rayos": 0,
-   "cod_gruesa": 1826.0299100875854
+   "cod_gruesa": 1661.5232895612717
   },
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 2.1,
-    "viento_dir": 105,
+    "viento_kmh": 0.9,
+    "viento_dir": 53,
     "alto_kmh": 11.9,
     "alto_dir": 135
    },
@@ -191,24 +195,22 @@
    "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "Mocoa",
-    "Orito",
-    "Valle del Guamuez"
+    "Villagarzón"
    ],
    "llueve_en": [
-    "Mocoa"
+    "Villagarzón"
    ],
    "razones": [
-    "modelo: prob. lluvia 94 %, agua precipitable 55 mm, CAPE 1710 J/kg"
+    "modelo: prob. lluvia 99 %, agua precipitable 54 mm, CAPE 1800 J/kg"
    ],
-   "lluvia_km2": 31,
+   "lluvia_km2": 69,
    "lluvia_moderada_km2": 0,
-   "frio40": 89.7333116531372,
+   "frio40": 40.37648272514343,
    "frio60": 0.0,
-   "btmin": -43.72369384765625,
-   "crec": 0.05415096669316895,
+   "btmin": -42.43316650390625,
+   "crec": 0.043127132647716164,
    "rayos": 0,
-   "cod_gruesa": 689.421311378479
+   "cod_gruesa": 722.3073624372482
   },
   {
    "movimiento": null,
@@ -232,7 +234,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 16.807830810546875,
+   "btmin": 22.70733642578125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -259,7 +261,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 13.980987548828125,
+   "btmin": 13.489349365234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -280,17 +282,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~3,340 km²",
+    "nubes gruesas (COD ≥ 30) en ~3,222 km²",
     "modelo: prob. lluvia 57 %, agua precipitable 23 mm, CAPE 590 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.73431396484375,
+   "btmin": -3.6561279296875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 3339.9797052145004
+   "cod_gruesa": 3221.702500939369
   },
   {
    "movimiento": null,
@@ -306,23 +308,25 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Piamonte"
    ],
    "llueve_en": [
-    "Santa Rosa"
+    "Santa Rosa",
+    "Piamonte"
    ],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,522 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,725 km²",
     "modelo: prob. lluvia 48 %, agua precipitable 36 mm, CAPE 680 J/kg"
    ],
-   "lluvia_km2": 456,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 665,
+   "lluvia_moderada_km2": 12,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -13.181396484375,
+   "btmin": -11.890869140625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1522.0767644643784
+   "cod_gruesa": 1725.3376117944717
   },
   {
    "movimiento": null,
@@ -346,10 +350,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.695587158203125,
+   "btmin": -26.639678955078125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
+   "cod_gruesa": 13.230807423591614
   },
   {
    "movimiento": null,
@@ -367,17 +371,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,499 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,474 km²",
     "modelo: prob. lluvia 79 %, agua precipitable 24 mm, CAPE 570 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -22.64520263671875,
+   "btmin": -19.32672119140625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2498.6263732910156
+   "cod_gruesa": 2473.5160415172577
   },
   {
    "movimiento": null,
@@ -401,7 +405,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.4215087890625,
+   "btmin": -4.88519287109375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -422,17 +426,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~3,109 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,840 km²",
     "modelo: prob. lluvia 18 %, agua precipitable 41 mm, CAPE 320 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.70635986328125,
+   "btmin": -1.0750732421875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 3108.6136029958725
+   "cod_gruesa": 2839.8492530584335
   },
   {
    "movimiento": null,
@@ -456,7 +460,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.176422119140625,
+   "btmin": 5.5618896484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -483,10 +487,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.522003173828125,
+   "btmin": -2.73431396484375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 254.15376567840576
+   "cod_gruesa": 263.01291036605835
   },
   {
    "movimiento": null,
@@ -510,7 +514,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 15.640228271484375,
+   "btmin": 5.193145751953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -531,17 +535,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,014 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,241 km²",
     "modelo: prob. lluvia 3 %, agua precipitable 48 mm, CAPE 1420 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -23.50555419921875,
+   "btmin": -15.393707275390625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1013.84348320961
+   "cod_gruesa": 1241.439818739891
   },
   {
    "movimiento": null,
@@ -565,10 +569,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.366302490234375,
+   "btmin": 1.444488525390625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 62.553582072257996
+   "cod_gruesa": 89.38410866260529
   },
   {
    "movimiento": null,
@@ -586,17 +590,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,055 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,104 km²",
     "modelo: prob. lluvia 27 %, agua precipitable 56 mm, CAPE 1130 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -22.768096923828125,
+   "btmin": -22.2764892578125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2110.151568055153
+   "cod_gruesa": 2207.7853276729584
   },
   {
    "movimiento": null,
@@ -620,10 +624,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.91912841796875,
+   "btmin": -36.042022705078125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 17.877285718917847
+   "cod_gruesa": 13.40909206867218
   },
   {
    "movimiento": null,
@@ -647,10 +651,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 7.95855712890625,
+   "btmin": 7.774200439453125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 26.6460964679718
+   "cod_gruesa": 125.58593368530273
   },
   {
    "movimiento": null,
@@ -674,10 +678,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.32159423828125,
+   "btmin": -1.628173828125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 216.4441065788269
+   "cod_gruesa": 259.4085805416107
   },
   {
    "movimiento": null,
@@ -701,10 +705,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.036041259765625,
+   "btmin": -6.360076904296875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 10.218768835067749
+   "cod_gruesa": 14.61010468006134
   },
   {
    "movimiento": null,
@@ -728,10 +732,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 9.24908447265625,
+   "btmin": 8.941802978515625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 82.0949136018753
+   "cod_gruesa": 117.91639590263367
   },
   {
    "movimiento": null,
@@ -755,10 +759,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.57806396484375,
+   "btmin": -15.455169677734375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
+   "cod_gruesa": 28.588003516197205
   },
   {
    "movimiento": null,
@@ -782,10 +786,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.198699951171875,
+   "btmin": 1.137237548828125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
+   "cod_gruesa": 17.802305459976196
   },
   {
    "movimiento": null,
@@ -809,10 +813,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -23.321197509765625,
+   "btmin": -22.153564453125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 472.3834283351898
+   "cod_gruesa": 555.3306738138199
   }
  ]
 }
