@@ -1,8 +1,12 @@
 {
- "hora_satelite": "2026-12-08 00:20",
+ "hora_satelite": "2026-12-08 00:30",
  "departamentos": [
   {
-   "movimiento": null,
+   "movimiento": {
+    "hacia": "oriente",
+    "vel_kmh": 4.886598587036133,
+    "grados": 90.0
+   },
    "viento": {
     "viento_kmh": 4.9,
     "viento_dir": 147,
@@ -12,41 +16,41 @@
    "codigo": "41",
    "region": "andina",
    "departamento": "Huila",
-   "puntaje": 6,
-   "probabilidad": "MEDIA",
+   "puntaje": 8,
+   "probabilidad": "ALTA",
    "municipios": [
-    "Teruel",
-    "Íquira",
     "Neiva",
-    "Santa María"
+    "Tello",
+    "Teruel",
+    "Agrado"
    ],
    "llueve_en": [
-    "Teruel",
-    "Íquira",
     "Neiva",
-    "Santa María"
+    "Tello",
+    "Teruel",
+    "Agrado"
    ],
    "razones": [
-    "nubes densas en ~1,998 km²",
-    "núcleos de tormenta en ~192 km²",
-    "nubes creciendo (+130 % en 30 min)",
-    "47 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~2,475 km²",
+    "núcleos de tormenta en ~198 km²",
+    "nubes creciendo (+123 % en 30 min)",
+    "63 rayos en 15 min",
     "modelo: prob. lluvia 100 %, agua precipitable 53 mm, CAPE 720 J/kg"
    ],
-   "lluvia_km2": 3721,
-   "lluvia_moderada_km2": 1316,
-   "frio40": 1997.9468392133713,
-   "frio60": 192.43324482440948,
-   "btmin": -65.78543090820312,
-   "crec": 2.3008473737715924,
-   "rayos": 47,
+   "lluvia_km2": 3530,
+   "lluvia_moderada_km2": 691,
+   "frio40": 2475.4157572984695,
+   "frio60": 198.3946658372879,
+   "btmin": -69.59553527832031,
+   "crec": 2.226989659238669,
+   "rayos": 63,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 29.76344698688717,
-    "grados": 34.99202019855867
+    "hacia": "norte",
+    "vel_kmh": 33.9618201195434,
+    "grados": 21.037511025421818
    },
    "viento": {
     "viento_kmh": 3.8,
@@ -64,17 +68,57 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~4,622 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~760 km²",
+    "nubes densas (cima < −40 °C) en ~4,811 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~567 km²",
     "modelo: prob. lluvia 17 %, agua precipitable 60 mm, CAPE 1750 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 9243.928372979164,
-   "frio60": 1520.3447977304459,
-   "btmin": -64.67926025390625,
-   "crec": 1.0283663485677998,
+   "frio40": 9622.884162664413,
+   "frio60": 1133.243002653122,
+   "btmin": -63.88037109375,
+   "crec": 1.0915701128598787,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 43.746824445773036,
+    "grados": 206.565051177078
+   },
+   "viento": {
+    "viento_kmh": 6.7,
+    "viento_dir": 76,
+    "alto_kmh": 14.6,
+    "alto_dir": 189
+   },
+   "codigo": "18",
+   "region": "oriente",
+   "departamento": "Caquetá",
+   "puntaje": 3,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "San José del Fragua",
+    "Belén de los Andaquíes"
+   ],
+   "llueve_en": [
+    "San José del Fragua",
+    "Belén de los Andaquíes"
+   ],
+   "razones": [
+    "nubes densas en ~102 km²",
+    "nubes creciendo (+261 % en 30 min)",
+    "26 rayos en 15 min",
+    "modelo: prob. lluvia 78 %, agua precipitable 32 mm, CAPE 180 J/kg"
+   ],
+   "lluvia_km2": 445,
+   "lluvia_moderada_km2": 238,
+   "frio40": 204.78367614746094,
+   "frio60": 1.494830846786499,
+   "btmin": -62.65130615234375,
+   "crec": 3.605638930107294,
+   "rayos": 26,
    "cod_gruesa": 0.0
   },
   {
@@ -90,90 +134,17 @@
    "departamento": "Bolívar",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Achí"
-   ],
-   "llueve_en": [
-    "Achí"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 7 %, agua precipitable 58 mm, CAPE 2270 J/kg"
    ],
-   "lluvia_km2": 35,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.103179931640625,
+   "btmin": -12.566864013671875,
    "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 2.8,
-    "viento_dir": 117,
-    "alto_kmh": 14.6,
-    "alto_dir": 189
-   },
-   "codigo": "18",
-   "region": "oriente",
-   "departamento": "Caquetá",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "San José del Fragua",
-    "Belén de los Andaquíes"
-   ],
-   "llueve_en": [
-    "San José del Fragua",
-    "Belén de los Andaquíes"
-   ],
-   "razones": [
-    "12 rayos en 15 min",
-    "modelo: prob. lluvia 78 %, agua precipitable 30 mm, CAPE 290 J/kg"
-   ],
-   "lluvia_km2": 448,
-   "lluvia_moderada_km2": 158,
-   "frio40": 85.19554448127747,
-   "frio60": 0.0,
-   "btmin": -53.1875,
-   "crec": null,
-   "rayos": 12,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 0.7,
-    "viento_dir": 14,
-    "alto_kmh": 13.7,
-    "alto_dir": 218
-   },
-   "codigo": "19",
-   "region": "andina",
-   "departamento": "Cauca",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Páez",
-    "Piamonte"
-   ],
-   "llueve_en": [
-    "Páez",
-    "Piamonte"
-   ],
-   "razones": [
-    "nubes densas en ~528 km²",
-    "nubes disipándose",
-    "modelo: prob. lluvia 98 %, agua precipitable 24 mm, CAPE 200 J/kg"
-   ],
-   "lluvia_km2": 918,
-   "lluvia_moderada_km2": 664,
-   "frio40": 528.2383713722229,
-   "frio60": 0.0,
-   "btmin": -55.33837890625,
-   "crec": 0.4381116395232608,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -199,7 +170,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.9466552734375,
+   "btmin": -4.02484130859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -217,20 +188,16 @@
    "departamento": "Sucre",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Guaranda"
-   ],
-   "llueve_en": [
-    "Guaranda"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 18 %, agua precipitable 59 mm, CAPE 2060 J/kg"
    ],
-   "lluvia_km2": 53,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.589141845703125,
+   "btmin": -7.466217041015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -257,7 +224,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -32.9693603515625,
+   "btmin": -27.06982421875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -284,7 +251,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.527679443359375,
+   "btmin": -6.17572021484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -311,7 +278,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -13.734466552734375,
+   "btmin": -13.98028564453125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -330,25 +297,25 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
+    "Páez",
     "Garagoa",
-    "Miraflores",
-    "Úmbita",
-    "Chinavita"
+    "Campohermoso",
+    "Úmbita"
    ],
    "llueve_en": [
+    "Páez",
     "Garagoa",
-    "Miraflores",
-    "Úmbita",
-    "Chinavita"
+    "Campohermoso",
+    "Úmbita"
    ],
    "razones": [
     "modelo: prob. lluvia 51 %, agua precipitable 25 mm, CAPE 20 J/kg"
    ],
-   "lluvia_km2": 3101,
-   "lluvia_moderada_km2": 1080,
+   "lluvia_km2": 3592,
+   "lluvia_moderada_km2": 691,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -39.23760986328125,
+   "btmin": -39.421966552734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -375,8 +342,47 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.74554443359375,
+   "btmin": -6.1142578125,
    "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "noroccidente",
+    "vel_kmh": 44.064654917784715,
+    "grados": 303.69006752597977
+   },
+   "viento": {
+    "viento_kmh": 3.8,
+    "viento_dir": 270,
+    "alto_kmh": 13.4,
+    "alto_dir": 190
+   },
+   "codigo": "19",
+   "region": "andina",
+   "departamento": "Cauca",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Páez",
+    "Piamonte"
+   ],
+   "llueve_en": [
+    "Páez",
+    "Piamonte"
+   ],
+   "razones": [
+    "nubes densas en ~243 km²",
+    "nubes disipándose",
+    "modelo: prob. lluvia 94 %, agua precipitable 37 mm, CAPE 440 J/kg"
+   ],
+   "lluvia_km2": 930,
+   "lluvia_moderada_km2": 560,
+   "frio40": 243.49219942092896,
+   "frio60": 0.0,
+   "btmin": -58.59539794921875,
+   "crec": 0.24068002415176468,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -402,7 +408,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -18.46636962890625,
+   "btmin": -18.773651123046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -424,22 +430,22 @@
     "Medina",
     "Ubalá",
     "Villapinzón",
-    "Paratebueno"
+    "Gachetá"
    ],
    "llueve_en": [
     "Medina",
     "Ubalá",
     "Villapinzón",
-    "Paratebueno"
+    "Gachetá"
    ],
    "razones": [
     "modelo: prob. lluvia 70 %, agua precipitable 26 mm, CAPE 50 J/kg"
    ],
-   "lluvia_km2": 1466,
-   "lluvia_moderada_km2": 370,
+   "lluvia_km2": 1313,
+   "lluvia_moderada_km2": 322,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -16.43841552734375,
+   "btmin": -13.427215576171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -466,7 +472,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -10.108734130859375,
+   "btmin": -5.62261962890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -497,7 +503,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.036346435546875,
+   "btmin": -26.27093505859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -524,7 +530,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.421661376953125,
+   "btmin": -17.913299560546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -543,23 +549,25 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Acacías",
+    "El Calvario",
+    "Villavicencio",
     "Barranca de Upía",
-    "Villavicencio"
+    "Acacías"
    ],
    "llueve_en": [
-    "Acacías",
+    "El Calvario",
+    "Villavicencio",
     "Barranca de Upía",
-    "Villavicencio"
+    "Acacías"
    ],
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 54 mm, CAPE 380 J/kg"
    ],
-   "lluvia_km2": 143,
-   "lluvia_moderada_km2": 6,
+   "lluvia_km2": 294,
+   "lluvia_moderada_km2": 24,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.767974853515625,
+   "btmin": -12.874114990234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -586,7 +594,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -20.06414794921875,
+   "btmin": -17.60601806640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -613,7 +621,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.874114990234375,
+   "btmin": -12.566864013671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -667,7 +675,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.16448974609375,
+   "btmin": -3.348846435546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -694,7 +702,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.06402587890625,
+   "btmin": -8.756744384765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -727,12 +735,12 @@
    "razones": [
     "modelo: prob. lluvia 63 %, agua precipitable 50 mm, CAPE 860 J/kg"
    ],
-   "lluvia_km2": 1777,
-   "lluvia_moderada_km2": 617,
-   "frio40": 22.3720885515213,
+   "lluvia_km2": 1761,
+   "lluvia_moderada_km2": 212,
+   "frio40": 20.86586105823517,
    "frio60": 0.0,
-   "btmin": -41.880096435546875,
-   "crec": 0.07895584625747994,
+   "btmin": -44.15386962890625,
+   "crec": 0.07686724310839578,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -750,21 +758,19 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Palmira",
-    "Pradera"
+    "Palmira"
    ],
    "llueve_en": [
-    "Palmira",
-    "Pradera"
+    "Palmira"
    ],
    "razones": [
     "modelo: prob. lluvia 11 %, agua precipitable 34 mm, CAPE 690 J/kg"
    ],
-   "lluvia_km2": 109,
+   "lluvia_km2": 103,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.51123046875,
+   "btmin": -28.606170654296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -791,7 +797,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.706512451171875,
+   "btmin": -11.890869140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -822,11 +828,11 @@
    "razones": [
     "modelo: prob. lluvia 4 %, agua precipitable 56 mm, CAPE 320 J/kg"
    ],
-   "lluvia_km2": 177,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 287,
+   "lluvia_moderada_km2": 33,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.84063720703125,
+   "btmin": -26.27093505859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -857,11 +863,11 @@
    "razones": [
     "modelo: prob. lluvia 25 %, agua precipitable 60 mm, CAPE 1360 J/kg"
    ],
-   "lluvia_km2": 817,
-   "lluvia_moderada_km2": 55,
+   "lluvia_km2": 655,
+   "lluvia_moderada_km2": 42,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.243133544921875,
+   "btmin": -36.1649169921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
