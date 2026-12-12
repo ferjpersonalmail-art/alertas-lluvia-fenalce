@@ -1,11 +1,11 @@
 {
- "hora_satelite": "2026-12-11 23:00",
+ "hora_satelite": "2026-12-11 23:10",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "sur",
-    "vel_kmh": 13.138323357860331,
-    "grados": 201.80140948635182
+    "hacia": "norte",
+    "vel_kmh": 24.39725399017334,
+    "grados": 0.0
    },
    "viento": {
     "viento_kmh": 5.0,
@@ -16,33 +16,120 @@
    "codigo": "73",
    "region": "andina",
    "departamento": "Tolima",
+   "puntaje": 9,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "Rioblanco",
+    "Planadas",
+    "Ortega",
+    "Chaparral"
+   ],
+   "llueve_en": [
+    "Rioblanco",
+    "Planadas",
+    "Ortega",
+    "Chaparral"
+   ],
+   "razones": [
+    "nubes densas (cima < −40 °C) en ~3,494 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,363 km²",
+    "nubes creciendo (+31 % en 30 min)",
+    "38 rayos en 15 min",
+    "modelo: prob. lluvia 90 %, agua precipitable 59 mm, CAPE 2010 J/kg"
+   ],
+   "lluvia_km2": 778,
+   "lluvia_moderada_km2": 261,
+   "frio40": 3493.9868087768555,
+   "frio60": 1363.1270599365234,
+   "btmin": -71.13186645507812,
+   "crec": 1.3094047731474927,
+   "rayos": 38,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 14.257392950380499,
+    "grados": 30.96375653207352
+   },
+   "viento": {
+    "viento_kmh": 1.9,
+    "viento_dir": 107,
+    "alto_kmh": 16.3,
+    "alto_dir": 126
+   },
+   "codigo": "52",
+   "region": "pacífico",
+   "departamento": "Nariño",
    "puntaje": 8,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Planadas",
-    "Rioblanco",
-    "Chaparral",
-    "Ambalema"
+    "Roberto Payán",
+    "Barbacoas",
+    "Magüí",
+    "San Andrés de Tumaco"
    ],
    "llueve_en": [
-    "Planadas",
-    "Rioblanco",
-    "Chaparral",
-    "Ambalema"
+    "Roberto Payán",
+    "Barbacoas",
+    "Magüí",
+    "San Andrés de Tumaco"
    ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~3,199 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,543 km²",
-    "27 rayos en 15 min",
-    "modelo: prob. lluvia 90 %, agua precipitable 59 mm, CAPE 2010 J/kg"
+    "nubes densas (cima < −40 °C) en ~2,635 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~414 km²",
+    "nubes creciendo (+41 % en 30 min)",
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 58 %, agua precipitable 61 mm, CAPE 1760 J/kg"
    ],
-   "lluvia_km2": 804,
-   "lluvia_moderada_km2": 55,
-   "frio40": 3199.45354115963,
-   "frio60": 1543.2502549886703,
-   "btmin": -71.13186645507812,
-   "crec": 1.2270475077249456,
-   "rayos": 27,
+   "lluvia_km2": 1517,
+   "lluvia_moderada_km2": 622,
+   "frio40": 3952.4361979961395,
+   "frio60": 621.6226927042007,
+   "btmin": -67.32176208496094,
+   "crec": 1.4106018213504357,
+   "rayos": 5,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "suroriente",
+    "vel_kmh": 20.83194551358928,
+    "grados": 144.46232220802563
+   },
+   "viento": {
+    "viento_kmh": 2.7,
+    "viento_dir": 238,
+    "alto_kmh": 19.0,
+    "alto_dir": 125
+   },
+   "codigo": "54",
+   "region": "andina",
+   "departamento": "Norte de Santander",
+   "puntaje": 7,
+   "probabilidad": "ALTA",
+   "municipios": [
+    "El Carmen",
+    "Tibú"
+   ],
+   "llueve_en": [
+    "El Carmen",
+    "Tibú"
+   ],
+   "razones": [
+    "nubes densas en ~1,084 km²",
+    "núcleos de tormenta en ~123 km²",
+    "nubes creciendo (+155 % en 30 min)",
+    "110 rayos en 15 min",
+    "modelo: prob. lluvia 99 %, agua precipitable 55 mm, CAPE 590 J/kg"
+   ],
+   "lluvia_km2": 185,
+   "lluvia_moderada_km2": 0,
+   "frio40": 1083.6369156837463,
+   "frio60": 122.52149426937103,
+   "btmin": -61.54515075683594,
+   "crec": 2.552877949873507,
+   "rayos": 110,
    "cod_gruesa": 0.0
   },
   {
@@ -60,133 +147,44 @@
    "codigo": "05",
    "region": "andina",
    "departamento": "Antioquia",
-   "puntaje": 7,
-   "probabilidad": "ALTA",
+   "puntaje": 6,
+   "probabilidad": "MEDIA",
    "municipios": [
     "San Carlos",
     "San Rafael",
-    "Ituango",
-    "San Francisco"
+    "San Francisco",
+    "Granada"
    ],
    "llueve_en": [
     "San Carlos",
     "San Rafael",
-    "Ituango",
-    "San Francisco"
+    "San Francisco",
+    "Granada"
    ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~7,624 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~340 km²",
-    "86 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~8,273 km²",
+    "núcleos de tormenta en ~77 km²",
+    "77 rayos en 15 min",
     "modelo: prob. lluvia 9 %, agua precipitable 29 mm, CAPE 320 J/kg"
    ],
-   "lluvia_km2": 3291,
-   "lluvia_moderada_km2": 1685,
-   "frio40": 7624.033482193947,
-   "frio60": 339.79831326007843,
-   "btmin": -64.98654174804688,
-   "crec": 1.22680279024122,
-   "rayos": 86,
+   "lluvia_km2": 2940,
+   "lluvia_moderada_km2": 1671,
+   "frio40": 8273.212019324303,
+   "frio60": 76.73193299770355,
+   "btmin": -61.72950744628906,
+   "crec": 1.2531540546336826,
+   "rayos": 77,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "noroccidente",
-    "vel_kmh": 34.57925710609142,
-    "grados": 315.0
+    "hacia": "sur",
+    "vel_kmh": 17.118652820587158,
+    "grados": 180.0
    },
    "viento": {
-    "viento_kmh": 1.9,
-    "viento_dir": 107,
-    "alto_kmh": 14.6,
-    "alto_dir": 125
-   },
-   "codigo": "52",
-   "region": "pacífico",
-   "departamento": "Nariño",
-   "puntaje": 7,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Roberto Payán",
-    "Barbacoas",
-    "Magüí",
-    "San Andrés de Tumaco"
-   ],
-   "llueve_en": [
-    "Roberto Payán",
-    "Barbacoas",
-    "Magüí",
-    "San Andrés de Tumaco"
-   ],
-   "razones": [
-    "nubes densas (cima < −40 °C) en ~2,404 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~546 km²",
-    "nubes creciendo (+57 % en 30 min)",
-    "modelo: prob. lluvia 58 %, agua precipitable 61 mm, CAPE 1760 J/kg"
-   ],
-   "lluvia_km2": 1608,
-   "lluvia_moderada_km2": 574,
-   "frio40": 3605.814833045006,
-   "frio60": 818.8837233781815,
-   "btmin": -67.99774169921875,
-   "crec": 1.57089054370063,
-   "rayos": 4,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 13.041062312968291,
-    "grados": 291.8014094863518
-   },
-   "viento": {
-    "viento_kmh": 2.7,
-    "viento_dir": 238,
-    "alto_kmh": 16.3,
-    "alto_dir": 126
-   },
-   "codigo": "54",
-   "region": "andina",
-   "departamento": "Norte de Santander",
-   "puntaje": 7,
-   "probabilidad": "ALTA",
-   "municipios": [
-    "Convención",
-    "El Carmen",
-    "Tibú",
-    "Teorama"
-   ],
-   "llueve_en": [
-    "Convención",
-    "El Carmen",
-    "Tibú",
-    "Teorama"
-   ],
-   "razones": [
-    "nubes densas en ~805 km²",
-    "núcleos de tormenta en ~123 km²",
-    "nubes creciendo (+321 % en 30 min)",
-    "50 rayos en 15 min",
-    "modelo: prob. lluvia 99 %, agua precipitable 55 mm, CAPE 590 J/kg"
-   ],
-   "lluvia_km2": 620,
-   "lluvia_moderada_km2": 127,
-   "frio40": 805.0095990896225,
-   "frio60": 122.52328395843506,
-   "btmin": -67.75193786621094,
-   "crec": 4.211634292236479,
-   "rayos": 50,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 34.584901412044,
-    "grados": 225.0
-   },
-   "viento": {
-    "viento_kmh": 1.9,
-    "viento_dir": 304,
+    "viento_kmh": 3.8,
+    "viento_dir": 262,
     "alto_kmh": 22.9,
     "alto_dir": 96
    },
@@ -196,36 +194,37 @@
    "puntaje": 6,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Solano",
-    "San Vicente del Caguán",
+    "Puerto Rico",
+    "Solano"
+   ],
+   "llueve_en": [
     "Puerto Rico"
    ],
-   "llueve_en": [],
    "razones": [
-    "nubes densas en ~873 km²",
-    "núcleos de tormenta en ~40 km²",
-    "nubes creciendo (+56 % en 30 min)",
-    "15 rayos en 15 min",
-    "modelo: prob. lluvia 65 %, agua precipitable 60 mm, CAPE 2000 J/kg"
+    "nubes densas en ~1,134 km²",
+    "núcleos de tormenta en ~129 km²",
+    "nubes creciendo (+80 % en 30 min)",
+    "16 rayos en 15 min",
+    "modelo: prob. lluvia 65 %, agua precipitable 60 mm, CAPE 1620 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 51,
    "lluvia_moderada_km2": 0,
-   "frio40": 1745.2528569698334,
-   "frio60": 80.76347386837006,
-   "btmin": -65.96978759765625,
-   "crec": 1.5639502275399764,
-   "rayos": 15,
+   "frio40": 2268.285839676857,
+   "frio60": 258.6351833343506,
+   "btmin": -69.47262573242188,
+   "crec": 1.7967251020841328,
+   "rayos": 16,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 43.865895472080155,
-    "grados": 56.309932474020215
+    "hacia": "oriente",
+    "vel_kmh": 63.17063859037117,
+    "grados": 74.35775354279127
    },
    "viento": {
-    "viento_kmh": 7.4,
-    "viento_dir": 277,
+    "viento_kmh": 3.2,
+    "viento_dir": 214,
     "alto_kmh": 16.7,
     "alto_dir": 150
    },
@@ -239,16 +238,54 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~706 km²",
-    "nubes creciendo (+346 % en 30 min)",
-    "modelo: prob. lluvia 95 %, agua precipitable 63 mm, CAPE 860 J/kg"
+    "nubes densas en ~963 km²",
+    "nubes creciendo (+217 % en 30 min)",
+    "modelo: prob. lluvia 95 %, agua precipitable 63 mm, CAPE 1190 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 705.7880245447159,
-   "frio60": 1.47856605052948,
-   "btmin": -60.19317626953125,
-   "crec": 4.456069267427932,
+   "frio40": 963.1758202314377,
+   "frio60": 20.696452021598816,
+   "btmin": -61.8524169921875,
+   "crec": 3.1742552748274355,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "oriente",
+    "vel_kmh": 63.038748328131575,
+    "grados": 74.35775354279127
+   },
+   "viento": {
+    "viento_kmh": 4.6,
+    "viento_dir": 211,
+    "alto_kmh": 16.7,
+    "alto_dir": 150
+   },
+   "codigo": "68",
+   "region": "andina",
+   "departamento": "Santander",
+   "puntaje": 3,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Cimitarra",
+    "Bolívar"
+   ],
+   "llueve_en": [
+    "Cimitarra"
+   ],
+   "razones": [
+    "nubes densas en ~256 km²",
+    "nubes creciendo (+100 % en 30 min)",
+    "modelo: prob. lluvia 100 %, agua precipitable 62 mm, CAPE 1360 J/kg"
+   ],
+   "lluvia_km2": 38,
+   "lluvia_moderada_km2": 0,
+   "frio40": 255.67727410793304,
+   "frio60": 0.0,
+   "btmin": -58.59539794921875,
+   "crec": 2.0,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -267,8 +304,8 @@
    "codigo": "17",
    "region": "andina",
    "departamento": "Caldas",
-   "puntaje": 3,
-   "probabilidad": "MEDIA",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
    "municipios": [
     "Samaná",
     "Marquetalia",
@@ -280,24 +317,25 @@
     "Pensilvania"
    ],
    "razones": [
-    "nubes densas en ~357 km²",
-    "8 rayos en 15 min",
+    "nubes densas en ~169 km²",
+    "nubes disipándose",
+    "6 rayos en 15 min",
     "modelo: prob. lluvia 98 %, agua precipitable 62 mm, CAPE 1210 J/kg"
    ],
-   "lluvia_km2": 579,
-   "lluvia_moderada_km2": 277,
-   "frio40": 356.92941176891327,
+   "lluvia_km2": 504,
+   "lluvia_moderada_km2": 153,
+   "frio40": 168.84037041664124,
    "frio60": 0.0,
-   "btmin": -51.282440185546875,
-   "crec": 0.7461036756328017,
-   "rayos": 8,
+   "btmin": -50.6064453125,
+   "crec": 0.34862193462342544,
+   "rayos": 6,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 41.43718385696411,
-    "grados": 61.92751306414704
+    "vel_kmh": 43.9423209138567,
+    "grados": 56.309932474020215
    },
    "viento": {
     "viento_kmh": 1.3,
@@ -311,61 +349,23 @@
    "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "San Juan de Rioseco",
-    "Beltrán"
+    "Gutiérrez",
+    "San Bernardo",
+    "Pasca",
+    "Une"
    ],
-   "llueve_en": [
-    "San Juan de Rioseco",
-    "Beltrán"
-   ],
+   "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,874 km²",
+    "nubes densas en ~1,893 km²",
     "modelo: prob. lluvia 4 %, agua precipitable 26 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 55,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 1874.148413181305,
+   "frio40": 1893.3822399377823,
    "frio60": 0.0,
-   "btmin": -58.411041259765625,
-   "crec": 1.010144157240438,
+   "btmin": -57.919403076171875,
+   "crec": 0.9966625664884556,
    "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 0.2,
-    "viento_dir": 90,
-    "alto_kmh": 21.0,
-    "alto_dir": 156
-   },
-   "codigo": "27",
-   "region": "pacífico",
-   "departamento": "Chocó",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "El Carmen de Atrato",
-    "Lloró",
-    "Bagadó",
-    "Quibdó"
-   ],
-   "llueve_en": [
-    "El Carmen de Atrato"
-   ],
-   "razones": [
-    "nubes densas en ~985 km²",
-    "nubes disipándose",
-    "8 rayos en 15 min",
-    "modelo: prob. lluvia 63 %, agua precipitable 45 mm, CAPE 1350 J/kg"
-   ],
-   "lluvia_km2": 46,
-   "lluvia_moderada_km2": 0,
-   "frio40": 1477.5784257650375,
-   "frio60": 1.4735817909240723,
-   "btmin": -60.070281982421875,
-   "crec": 0.5644419999261416,
-   "rayos": 8,
    "cod_gruesa": 0.0
   },
   {
@@ -390,7 +390,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -20.49432373046875,
+   "btmin": -20.9859619140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -417,7 +417,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.7347412109375,
+   "btmin": -28.85198974609375,
    "crec": 0.0,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -435,20 +435,16 @@
    "departamento": "Cesar",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "La Gloria"
-   ],
-   "llueve_en": [
-    "La Gloria"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 14 %, agua precipitable 59 mm, CAPE 2080 J/kg"
    ],
-   "lluvia_km2": 42,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -16.991485595703125,
+   "btmin": -17.851837158203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -467,23 +463,59 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "Puerto Libertador",
-    "San José de Uré"
+    "Puerto Libertador"
    ],
    "llueve_en": [
-    "Puerto Libertador",
-    "San José de Uré"
+    "Puerto Libertador"
    ],
    "razones": [
     "modelo: prob. lluvia 49 %, agua precipitable 62 mm, CAPE 1880 J/kg"
    ],
-   "lluvia_km2": 135,
+   "lluvia_km2": 48,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.15924072265625,
+   "btmin": -36.103485107421875,
    "crec": null,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 22.934617621106035,
+    "grados": 212.0053832080835
+   },
+   "viento": {
+    "viento_kmh": 1.5,
+    "viento_dir": 69,
+    "alto_kmh": 21.0,
+    "alto_dir": 156
+   },
+   "codigo": "27",
+   "region": "pacífico",
+   "departamento": "Chocó",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "El Carmen de Atrato",
+    "Lloró",
+    "Carmen del Darién",
+    "Bagadó"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~571 km²",
+    "nubes disipándose",
+    "modelo: prob. lluvia 63 %, agua precipitable 38 mm, CAPE 500 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 856.9870913028717,
+   "frio60": 0.0,
+   "btmin": -57.489227294921875,
+   "crec": 0.3736522533093082,
+   "rayos": 4,
    "cod_gruesa": 0.0
   },
   {
@@ -508,7 +540,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.969207763671875,
+   "btmin": -23.321197509765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -516,12 +548,12 @@
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 41.515084743499756,
-    "grados": 61.92751306414704
+    "vel_kmh": 44.02493139644739,
+    "grados": 56.309932474020215
    },
    "viento": {
-    "viento_kmh": 3.1,
-    "viento_dir": 21,
+    "viento_kmh": 1.2,
+    "viento_dir": 39,
     "alto_kmh": 25.4,
     "alto_dir": 109
    },
@@ -539,15 +571,15 @@
     "Puerto Rico"
    ],
    "razones": [
-    "nubes densas en ~388 km²",
-    "modelo: prob. lluvia 47 %, agua precipitable 52 mm, CAPE 490 J/kg"
+    "nubes densas en ~364 km²",
+    "modelo: prob. lluvia 47 %, agua precipitable 48 mm, CAPE 280 J/kg"
    ],
    "lluvia_km2": 70,
    "lluvia_moderada_km2": 0,
-   "frio40": 775.1828056573868,
+   "frio40": 727.3905682563782,
    "frio60": 0.0,
-   "btmin": -55.522735595703125,
-   "crec": 1.005490555564459,
+   "btmin": -55.2154541015625,
+   "crec": 0.8709737062864512,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -573,39 +605,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -25.0418701171875,
-   "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 4.4,
-    "viento_dir": 235,
-    "alto_kmh": 16.7,
-    "alto_dir": 150
-   },
-   "codigo": "68",
-   "region": "andina",
-   "departamento": "Santander",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Cimitarra",
-    "Bolívar"
-   ],
-   "llueve_en": [
-    "Cimitarra"
-   ],
-   "razones": [
-    "modelo: prob. lluvia 100 %, agua precipitable 63 mm, CAPE 1170 J/kg"
-   ],
-   "lluvia_km2": 95,
-   "lluvia_moderada_km2": 0,
-   "frio40": 78.33590495586395,
-   "frio60": 0.0,
-   "btmin": -53.9249267578125,
+   "btmin": -31.31011962890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -632,7 +632,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.913299560546875,
+   "btmin": -16.376953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -659,7 +659,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.913299560546875,
+   "btmin": -21.170318603515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -690,9 +690,9 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -38.68450927734375,
+   "btmin": -37.39398193359375,
    "crec": null,
-   "rayos": 0,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
@@ -709,25 +709,25 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Inzá",
     "Santa Rosa",
-    "Bolívar",
-    "Páez"
+    "Inzá",
+    "Páez",
+    "Bolívar"
    ],
    "llueve_en": [
-    "Inzá",
     "Santa Rosa",
-    "Bolívar",
-    "Páez"
+    "Inzá",
+    "Páez",
+    "Bolívar"
    ],
    "razones": [
     "modelo: prob. lluvia 24 %, agua precipitable 43 mm, CAPE 580 J/kg"
    ],
-   "lluvia_km2": 1899,
-   "lluvia_moderada_km2": 799,
+   "lluvia_km2": 1640,
+   "lluvia_moderada_km2": 514,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -26.946929931640625,
+   "btmin": -25.10333251953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -745,16 +745,20 @@
    "departamento": "Huila",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "Saladoblanco"
+   ],
+   "llueve_en": [
+    "Saladoblanco"
+   ],
    "razones": [
     "modelo: prob. lluvia 76 %, agua precipitable 44 mm, CAPE 760 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 34,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.762420654296875,
+   "btmin": -11.767974853515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -781,7 +785,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.080902099609375,
+   "btmin": -20.248504638671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -808,7 +812,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.008087158203125,
+   "btmin": -5.991363525390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -835,11 +839,11 @@
    "razones": [
     "modelo: prob. lluvia 8 %, agua precipitable 36 mm, CAPE 1330 J/kg"
    ],
-   "lluvia_km2": 249,
+   "lluvia_km2": 183,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.583587646484375,
+   "btmin": -11.52215576171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -866,7 +870,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.527679443359375,
+   "btmin": -7.896392822265625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -893,7 +897,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.013763427734375,
+   "btmin": -12.81268310546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -918,10 +922,10 @@
    ],
    "lluvia_km2": 1,
    "lluvia_moderada_km2": 0,
-   "frio40": 16.37783908843994,
+   "frio40": 2.977757453918457,
    "frio60": 0.0,
-   "btmin": -41.880096435546875,
-   "crec": 0.17214167306697706,
+   "btmin": -40.0364990234375,
+   "crec": 0.0377924762370647,
    "rayos": 0,
    "cod_gruesa": 0.0
   }
