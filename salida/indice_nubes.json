@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-12 22:00",
+ "hora_satelite": "2026-12-12 22:10",
  "departamentos": [
   {
    "movimiento": {
@@ -20,78 +20,38 @@
    "probabilidad": "MEDIA",
    "municipios": [
     "El Litoral del San Juan",
-    "Sipí",
-    "Nóvita",
-    "Istmina"
+    "Sipí"
    ],
    "llueve_en": [
-    "El Litoral del San Juan"
+    "El Litoral del San Juan",
+    "Sipí"
    ],
    "razones": [
-    "nubes densas en ~1,735 km²",
-    "núcleos de tormenta en ~175 km²",
-    "25 rayos en 15 min",
-    "modelo: prob. lluvia 61 %, agua precipitable 64 mm, CAPE 2990 J/kg"
+    "nubes densas en ~1,771 km²",
+    "núcleos de tormenta en ~171 km²",
+    "8 rayos en 15 min",
+    "modelo: prob. lluvia 45 %, agua precipitable 64 mm, CAPE 2990 J/kg"
    ],
-   "lluvia_km2": 326,
-   "lluvia_moderada_km2": 0,
-   "frio40": 2603.1272572278976,
-   "frio60": 261.88334810733795,
-   "btmin": -69.84133911132812,
-   "crec": 1.0453320810556141,
-   "rayos": 25,
+   "lluvia_km2": 336,
+   "lluvia_moderada_km2": 112,
+   "frio40": 2656.665600657463,
+   "frio60": 255.93052923679352,
+   "btmin": -68.79664611816406,
+   "crec": 1.0413875856107486,
+   "rayos": 8,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "suroriente",
-    "vel_kmh": 17.161638689361766,
-    "grados": 135.0
+    "hacia": "suroccidente",
+    "vel_kmh": 40.385746244940556,
+    "grados": 205.0168934781
    },
    "viento": {
-    "viento_kmh": 3.4,
-    "viento_dir": 223,
-    "alto_kmh": 16.0,
-    "alto_dir": 77
-   },
-   "codigo": "05",
-   "region": "andina",
-   "departamento": "Antioquia",
-   "puntaje": 3,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Amalfi",
-    "Remedios"
-   ],
-   "llueve_en": [
-    "Amalfi",
-    "Remedios"
-   ],
-   "razones": [
-    "nubes densas en ~102 km²",
-    "nubes creciendo (+87 % en 30 min)",
-    "modelo: prob. lluvia 0 %, agua precipitable 47 mm, CAPE 2110 J/kg"
-   ],
-   "lluvia_km2": 156,
-   "lluvia_moderada_km2": 94,
-   "frio40": 101.67223143577576,
-   "frio60": 0.0,
-   "btmin": -52.204254150390625,
-   "crec": 1.8651194344981303,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 34.50387156697089,
-    "grados": 45.0
-   },
-   "viento": {
-    "viento_kmh": 0.2,
-    "viento_dir": 180,
-    "alto_kmh": 9.9,
-    "alto_dir": 104
+    "viento_kmh": 1.1,
+    "viento_dir": 99,
+    "alto_kmh": 9.7,
+    "alto_dir": 97
    },
    "codigo": "76",
    "region": "andina",
@@ -106,16 +66,15 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,042 km²",
-    "nubes creciendo (+52 % en 30 min)",
-    "modelo: prob. lluvia 18 %, agua precipitable 38 mm, CAPE 1460 J/kg"
+    "nubes densas en ~1,032 km²",
+    "modelo: prob. lluvia 18 %, agua precipitable 40 mm, CAPE 2020 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 1042.1406214237213,
+   "frio40": 1031.5880898237228,
    "frio60": 0.0,
-   "btmin": -58.779754638671875,
-   "crec": 1.5169563422382664,
+   "btmin": -58.04231262207031,
+   "crec": 1.236684570053204,
    "rayos": 1,
    "cod_gruesa": 0.0
   },
@@ -141,8 +100,40 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.57806396484375,
+   "btmin": -15.94677734375,
    "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 3.4,
+    "viento_dir": 223,
+    "alto_kmh": 16.0,
+    "alto_dir": 77
+   },
+   "codigo": "05",
+   "region": "andina",
+   "departamento": "Antioquia",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Amalfi",
+    "Remedios"
+   ],
+   "llueve_en": [
+    "Amalfi"
+   ],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 47 mm, CAPE 2110 J/kg"
+   ],
+   "lluvia_km2": 62,
+   "lluvia_moderada_km2": 41,
+   "frio40": 88.41392195224762,
+   "frio60": 0.0,
+   "btmin": -50.114837646484375,
+   "crec": 0.8697178431409534,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -168,7 +159,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.449615478515625,
+   "btmin": -19.63397216796875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -195,7 +186,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.360198974609375,
+   "btmin": -17.2373046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -222,7 +213,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.6229248046875,
+   "btmin": -28.9134521484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -249,7 +240,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.879791259765625,
+   "btmin": -20.06414794921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -276,7 +267,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.427764892578125,
+   "btmin": 2.48919677734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -303,7 +294,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.952880859375,
+   "btmin": 0.768524169921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -330,7 +321,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -10.66180419921875,
+   "btmin": -12.68975830078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -357,7 +348,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.119781494140625,
+   "btmin": -2.3656005859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -384,7 +375,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.835235595703125,
+   "btmin": -29.896697998046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -438,7 +429,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -10.784698486328125,
+   "btmin": -5.806976318359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -465,7 +456,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.058349609375,
+   "btmin": -2.119781494140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -492,7 +483,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -36.840911865234375,
+   "btmin": -36.718017578125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -519,7 +510,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.06982421875,
+   "btmin": -25.287689208984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -546,7 +537,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -20.248504638671875,
+   "btmin": -19.080902099609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -573,7 +564,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.522003173828125,
+   "btmin": -2.549957275390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -591,16 +582,20 @@
    "departamento": "La Guajira",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "Uribia"
+   ],
+   "llueve_en": [
+    "Uribia"
+   ],
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 52 mm, CAPE 890 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 80,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -24.734619140625,
+   "btmin": -24.67315673828125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -620,22 +615,20 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Vistahermosa",
-    "Cubarral",
     "Puerto Rico"
    ],
    "llueve_en": [
     "Vistahermosa",
-    "Cubarral",
     "Puerto Rico"
    ],
    "razones": [
     "modelo: prob. lluvia 37 %, agua precipitable 57 mm, CAPE 1280 J/kg"
    ],
-   "lluvia_km2": 110,
+   "lluvia_km2": 70,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -37.148193359375,
+   "btmin": -34.19842529296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -662,7 +655,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.5164794921875,
+   "btmin": -7.220428466796875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -689,7 +682,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.929901123046875,
+   "btmin": -5.74554443359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -716,7 +709,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.248382568359375,
+   "btmin": -2.30413818359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -743,7 +736,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.45501708984375,
+   "btmin": -2.119781494140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -770,7 +763,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.187225341796875,
+   "btmin": -32.1090087890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -801,7 +794,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -34.93585205078125,
+   "btmin": -33.76824951171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
