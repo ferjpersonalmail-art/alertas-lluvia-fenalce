@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-14 01:20",
+ "hora_satelite": "2026-12-14 01:30",
  "departamentos": [
   {
    "movimiento": {
@@ -16,7 +16,7 @@
    "codigo": "19",
    "region": "andina",
    "departamento": "Cauca",
-   "puntaje": 4,
+   "puntaje": 5,
    "probabilidad": "BAJA",
    "municipios": [
     "Guapi",
@@ -26,17 +26,54 @@
     "Guapi"
    ],
    "razones": [
-    "nubes densas en ~439 km²",
-    "núcleos de tormenta en ~103 km²",
-    "nubes creciendo (+191 % en 30 min)",
+    "nubes densas en ~557 km²",
+    "núcleos de tormenta en ~158 km²",
+    "nubes creciendo (+139 % en 30 min)",
     "modelo: prob. lluvia 2 %, agua precipitable 64 mm, CAPE 2440 J/kg"
    ],
-   "lluvia_km2": 127,
-   "lluvia_moderada_km2": 79,
-   "frio40": 438.76433503627777,
-   "frio60": 102.97136855125427,
-   "btmin": -62.835662841796875,
-   "crec": 2.910858530674498,
+   "lluvia_km2": 212,
+   "lluvia_moderada_km2": 119,
+   "frio40": 556.6595222949982,
+   "frio60": 158.187943816185,
+   "btmin": -62.7127685546875,
+   "crec": 2.390958718641766,
+   "rayos": 1,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "oriente",
+    "vel_kmh": 20.891137667282468,
+    "grados": 110.55604521958347
+   },
+   "viento": {
+    "viento_kmh": 4.4,
+    "viento_dir": 168,
+    "alto_kmh": 20.4,
+    "alto_dir": 93
+   },
+   "codigo": "52",
+   "region": "pacífico",
+   "departamento": "Nariño",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Francisco Pizarro",
+    "Roberto Payán",
+    "San Andrés de Tumaco",
+    "Santa Bárbara"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~386 km²",
+    "modelo: prob. lluvia 12 %, agua precipitable 62 mm, CAPE 2800 J/kg"
+   ],
+   "lluvia_km2": 1,
+   "lluvia_moderada_km2": 0,
+   "frio40": 579.6132047176361,
+   "frio60": 0.0,
+   "btmin": -58.779754638671875,
+   "crec": 1.2976707695499998,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -62,7 +99,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 14.5340576171875,
+   "btmin": 13.366455078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -89,22 +126,18 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 12.075927734375,
+   "btmin": 11.891571044921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 12.155323028564453,
-    "grados": 270.0
-   },
+   "movimiento": null,
    "viento": {
     "viento_kmh": 1.3,
     "viento_dir": 225,
-    "alto_kmh": 10.7,
-    "alto_dir": 63
+    "alto_kmh": 11.3,
+    "alto_dir": 58
    },
    "codigo": "27",
    "region": "pacífico",
@@ -116,54 +149,14 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~168 km²",
-    "nubes disipándose",
     "modelo: prob. lluvia 25 %, agua precipitable 63 mm, CAPE 2360 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 252.02643430233002,
+   "frio40": 78.57248055934906,
    "frio60": 0.0,
-   "btmin": -45.8131103515625,
-   "crec": 0.5965584771441036,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "suroriente",
-    "vel_kmh": 23.06724159482625,
-    "grados": 122.0053832080835
-   },
-   "viento": {
-    "viento_kmh": 4.4,
-    "viento_dir": 168,
-    "alto_kmh": 20.4,
-    "alto_dir": 93
-   },
-   "codigo": "52",
-   "region": "pacífico",
-   "departamento": "Nariño",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Francisco Pizarro",
-    "San Andrés de Tumaco",
-    "Roberto Payán",
-    "Santa Bárbara"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~348 km²",
-    "nubes disipándose",
-    "modelo: prob. lluvia 12 %, agua precipitable 62 mm, CAPE 2800 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 521.3610227108002,
-   "frio60": 0.0,
-   "btmin": -58.779754638671875,
-   "crec": 0.6535723541918093,
+   "btmin": -43.2320556640625,
+   "crec": 0.19415259154253586,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -189,7 +182,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.410308837890625,
+   "btmin": -2.30413818359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -216,7 +209,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.315643310546875,
+   "btmin": -23.628448486328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -243,7 +236,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 21.847015380859375,
+   "btmin": 21.785552978515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -270,7 +263,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.73431396484375,
+   "btmin": -2.7957763671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -297,7 +290,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.85723876953125,
+   "btmin": -3.041595458984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -315,19 +308,17 @@
    "departamento": "Caquetá",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Solano"
-   ],
+   "municipios": [],
    "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 11 %, agua precipitable 54 mm, CAPE 1010 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 20.939904928207397,
+   "frio40": 5.9821765422821045,
    "frio60": 0.0,
-   "btmin": -41.019744873046875,
-   "crec": 0.019943890948357516,
+   "btmin": -40.220855712890625,
+   "crec": 0.015036555231298716,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -380,7 +371,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.868438720703125,
+   "btmin": -1.87396240234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -407,7 +398,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.332244873046875,
+   "btmin": -16.4998779296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -434,7 +425,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.522705078125,
+   "btmin": 0.645599365234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -461,7 +452,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.041595458984375,
+   "btmin": -2.980133056640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -494,7 +485,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.89141845703125,
+   "btmin": 1.01434326171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -521,7 +512,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.444488525390625,
+   "btmin": 1.383056640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -548,7 +539,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.259429931640625,
+   "btmin": -1.197998046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -602,7 +593,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 20.556488037109375,
+   "btmin": 20.617950439453125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -629,7 +620,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -18.8350830078125,
+   "btmin": -17.913299560546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -656,7 +647,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -24.550262451171875,
+   "btmin": -22.030670166015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -683,7 +674,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.39910888671875,
+   "btmin": -0.214752197265625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -710,7 +701,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.58416748046875,
+   "btmin": 0.522705078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -737,7 +728,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -38.561614990234375,
+   "btmin": -35.120208740234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -768,7 +759,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.51123046875,
+   "btmin": -26.516754150390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -795,7 +786,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -34.93585205078125,
+   "btmin": -29.527984619140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
