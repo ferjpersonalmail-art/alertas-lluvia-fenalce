@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-15 03:20",
+ "hora_satelite": "2026-12-15 03:30",
  "departamentos": [
   {
    "movimiento": {
@@ -19,22 +19,60 @@
    "puntaje": 6,
    "probabilidad": "BAJA",
    "municipios": [
-    "López de Micay",
-    "Timbiquí"
+    "Timbiquí",
+    "López de Micay"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~3,872 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,668 km²",
+    "nubes densas (cima < −40 °C) en ~3,836 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,555 km²",
     "modelo: prob. lluvia 59 %, agua precipitable 60 mm, CAPE 1880 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 3872.0335417985916,
-   "frio60": 1667.8739788532257,
-   "btmin": -69.71844482421875,
-   "crec": 1.0285615505420453,
+   "frio40": 3836.2706351280212,
+   "frio60": 1554.5582873821259,
+   "btmin": -66.83013916015625,
+   "crec": 0.9787001448070379,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 20.912808483537024,
+    "grados": 215.53767779197437
+   },
+   "viento": {
+    "viento_kmh": 3.6,
+    "viento_dir": 225,
+    "alto_kmh": 9.7,
+    "alto_dir": 300
+   },
+   "codigo": "27",
+   "region": "pacífico",
+   "departamento": "Chocó",
+   "puntaje": 6,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "Sipí",
+    "Nóvita"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~1,057 km²",
+    "núcleos de tormenta en ~173 km²",
+    "nubes creciendo (+39 % en 30 min)",
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 68 %, agua precipitable 65 mm, CAPE 2370 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 1585.129227757454,
+   "frio60": 260.0063737630844,
+   "btmin": -68.42791748046875,
+   "crec": 1.3882009777006128,
+   "rayos": 5,
    "cod_gruesa": 0.0
   },
   {
@@ -52,7 +90,7 @@
    "codigo": "52",
    "region": "pacífico",
    "departamento": "Nariño",
-   "puntaje": 6,
+   "puntaje": 5,
    "probabilidad": "BAJA",
    "municipios": [
     "Olaya Herrera",
@@ -65,65 +103,24 @@
     "San Andrés de Tumaco"
    ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,298 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~288 km²",
+    "nubes densas (cima < −40 °C) en ~2,331 km²",
+    "núcleos de tormenta en ~194 km²",
     "modelo: prob. lluvia 38 %, agua precipitable 62 mm, CAPE 2100 J/kg"
    ],
-   "lluvia_km2": 332,
-   "lluvia_moderada_km2": 152,
-   "frio40": 3446.766678094864,
-   "frio60": 431.5248965024948,
-   "btmin": -66.39996337890625,
-   "crec": 1.1291039817502184,
+   "lluvia_km2": 459,
+   "lluvia_moderada_km2": 67,
+   "frio40": 3496.1407413482666,
+   "frio60": 291.13880813121796,
+   "btmin": -66.83013916015625,
+   "crec": 1.068952094357988,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
-   "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 31.132817399210683,
-    "grados": 218.65980825409008
-   },
+   "movimiento": null,
    "viento": {
-    "viento_kmh": 2.6,
-    "viento_dir": 219,
-    "alto_kmh": 10.3,
-    "alto_dir": 306
-   },
-   "codigo": "27",
-   "region": "pacífico",
-   "departamento": "Chocó",
-   "puntaje": 4,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Sipí",
-    "Medio Atrato",
-    "Nóvita"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~859 km²",
-    "núcleos de tormenta en ~121 km²",
-    "modelo: prob. lluvia 68 %, agua precipitable 64 mm, CAPE 2400 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 1287.8146030902863,
-   "frio60": 181.17241883277893,
-   "btmin": -70.947509765625,
-   "crec": 1.0732960623153942,
-   "rayos": 3,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "noroccidente",
-    "vel_kmh": 17.251935783485447,
-    "grados": 315.0
-   },
-   "viento": {
-    "viento_kmh": 16.1,
-    "viento_dir": 184,
+    "viento_kmh": 9.3,
+    "viento_dir": 165,
     "alto_kmh": 2.4,
     "alto_dir": 90
    },
@@ -137,16 +134,14 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~122 km²",
-    "nubes disipándose",
-    "modelo: prob. lluvia 88 %, agua precipitable 67 mm, CAPE 2090 J/kg"
+    "modelo: prob. lluvia 97 %, agua precipitable 65 mm, CAPE 1650 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 122.19493222236633,
+   "frio40": 58.136677384376526,
    "frio60": 0.0,
-   "btmin": -56.13726806640625,
-   "crec": 0.24853708523137177,
+   "btmin": -54.600921630859375,
+   "crec": 0.13092490510380744,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -172,7 +167,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 15.517303466796875,
+   "btmin": 13.919525146484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -199,7 +194,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 10.355224609375,
+   "btmin": 8.880340576171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -226,7 +221,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.89141845703125,
+   "btmin": 0.8299560546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -253,7 +248,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.443817138671875,
+   "btmin": -1.259429931640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -280,42 +275,8 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 20.617950439453125,
+   "btmin": 20.126312255859375,
    "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 7.337733507156372,
-    "grados": 270.0
-   },
-   "viento": {
-    "viento_kmh": 0.2,
-    "viento_dir": 270,
-    "alto_kmh": 18.3,
-    "alto_dir": 113
-   },
-   "codigo": "86",
-   "region": "oriente",
-   "departamento": "Putumayo",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Puerto Leguízamo"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~108 km²",
-    "modelo: prob. lluvia 8 %, agua precipitable 59 mm, CAPE 1180 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 215.37959349155426,
-   "frio60": 0.0,
-   "btmin": -47.04217529296875,
-   "crec": 1.074630098628232,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -341,7 +302,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -37.51690673828125,
+   "btmin": -24.427337646484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -368,7 +329,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 21.66265869140625,
+   "btmin": 21.6011962890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -395,7 +356,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.42706298828125,
+   "btmin": -2.611419677734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -449,7 +410,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 4.487130403518677,
    "frio60": 0.0,
-   "btmin": -41.880096435546875,
+   "btmin": -41.63427734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -503,7 +464,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.01434326171875,
+   "btmin": 0.768524169921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -530,7 +491,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.488525390625,
+   "btmin": -3.103057861328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -557,7 +518,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.27618408203125,
+   "btmin": -0.39910888671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -584,7 +545,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.96337890625,
+   "btmin": -4.02484130859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -617,7 +578,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -10.907623291015625,
+   "btmin": -10.477447509765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -644,7 +605,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.32159423828125,
+   "btmin": 1.075775146484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -671,7 +632,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.338348388671875,
+   "btmin": 0.399810791015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -698,7 +659,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.008087158203125,
+   "btmin": -4.76226806640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -752,8 +713,41 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.383056640625,
+   "btmin": 1.32159423828125,
    "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "occidente",
+    "vel_kmh": 12.22955584526062,
+    "grados": 270.0
+   },
+   "viento": {
+    "viento_kmh": 0.2,
+    "viento_dir": 270,
+    "alto_kmh": 17.2,
+    "alto_dir": 115
+   },
+   "codigo": "86",
+   "region": "oriente",
+   "departamento": "Putumayo",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Puerto Leguízamo"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "modelo: prob. lluvia 12 %, agua precipitable 59 mm, CAPE 1140 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 142.0909821987152,
+   "frio60": 0.0,
+   "btmin": -45.8131103515625,
+   "crec": 0.625002661757294,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -783,7 +777,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -36.042022705078125,
+   "btmin": -35.857666015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -810,7 +804,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.158966064453125,
+   "btmin": -8.449493408203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
