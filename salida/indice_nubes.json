@@ -1,11 +1,15 @@
 {
- "hora_satelite": "2026-12-16 15:50",
+ "hora_satelite": "2026-12-16 16:00",
  "departamentos": [
   {
-   "movimiento": null,
+   "movimiento": {
+    "hacia": "occidente",
+    "vel_kmh": 48.91043663024902,
+    "grados": 270.0
+   },
    "viento": {
-    "viento_kmh": 8.5,
-    "viento_dir": 28,
+    "viento_kmh": 9.3,
+    "viento_dir": 29,
     "alto_kmh": 13.4,
     "alto_dir": 80
    },
@@ -15,28 +19,59 @@
    "puntaje": 7,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Solano",
-    "Florencia"
+    "Solano"
    ],
    "llueve_en": [
-    "Solano",
-    "Florencia"
+    "Solano"
    ],
    "razones": [
-    "nubes densas en ~597 km²",
-    "nubes creciendo (+268 % en 30 min)",
-    "5 rayos en 15 min",
-    "nubes gruesas (COD ≥ 30) en ~5,599 km²",
-    "modelo: prob. lluvia 86 %, agua precipitable 57 mm, CAPE 2670 J/kg"
+    "nubes densas en ~717 km²",
+    "nubes creciendo (+117 % en 30 min)",
+    "8 rayos en 15 min",
+    "nubes gruesas (COD ≥ 30) en ~5,390 km²",
+    "modelo: prob. lluvia 86 %, agua precipitable 56 mm, CAPE 2110 J/kg"
    ],
-   "lluvia_km2": 179,
-   "lluvia_moderada_km2": 0,
-   "frio40": 1193.569390296936,
+   "lluvia_km2": 372,
+   "lluvia_moderada_km2": 205,
+   "frio40": 1434.3800041675568,
    "frio60": 0.0,
-   "btmin": -59.88591003417969,
-   "crec": 3.6774972557917653,
-   "rayos": 5,
-   "cod_gruesa": 11198.864641189575
+   "btmin": -59.76300048828125,
+   "crec": 2.1746669228783126,
+   "rayos": 8,
+   "cod_gruesa": 10780.01826786995
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 4.9,
+    "viento_dir": 242,
+    "alto_kmh": 9.4,
+    "alto_dir": 40
+   },
+   "codigo": "52",
+   "region": "pacífico",
+   "departamento": "Nariño",
+   "puntaje": 5,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "San Andrés de Tumaco",
+    "Barbacoas"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~136 km²",
+    "nubes creciendo (+100 % en 30 min)",
+    "9 rayos en 15 min",
+    "modelo: prob. lluvia 100 %, agua precipitable 67 mm, CAPE 3130 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 203.31156814098358,
+   "frio60": 0.0,
+   "btmin": -51.835540771484375,
+   "crec": 2.0,
+   "rayos": 9,
+   "cod_gruesa": 705.3037494421005
   },
   {
    "movimiento": null,
@@ -54,17 +89,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,880 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,022 km²",
     "modelo: prob. lluvia 92 %, agua precipitable 63 mm, CAPE 3350 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.99688720703125,
+   "btmin": 0.707061767578125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2819.91632771492
+   "cod_gruesa": 3032.9044177532196
   },
   {
    "movimiento": null,
@@ -82,46 +117,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~713 km²",
+    "nubes gruesas (COD ≥ 30) en ~627 km²",
     "modelo: prob. lluvia 59 %, agua precipitable 53 mm, CAPE 3110 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.857940673828125,
+   "btmin": 3.595367431640625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1069.9837970733643
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 3.4,
-    "viento_dir": 223,
-    "alto_kmh": 9.4,
-    "alto_dir": 40
-   },
-   "codigo": "52",
-   "region": "pacífico",
-   "departamento": "Nariño",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "San Andrés de Tumaco"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "modelo: prob. lluvia 100 %, agua precipitable 67 mm, CAPE 2410 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 79.22930991649628,
-   "frio60": 0.0,
-   "btmin": -56.13726806640625,
-   "crec": null,
-   "rayos": 3,
-   "cod_gruesa": 509.4996441602707
+   "cod_gruesa": 941.0597121715546
   },
   {
    "movimiento": null,
@@ -139,17 +145,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~832 km²",
+    "nubes gruesas (COD ≥ 30) en ~957 km²",
     "modelo: prob. lluvia 92 %, agua precipitable 37 mm, CAPE 3390 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 4.394256591796875,
+   "btmin": 4.20989990234375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 832.3990957736969
+   "cod_gruesa": 956.7438235282898
   },
   {
    "movimiento": null,
@@ -167,17 +173,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,118 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,279 km²",
     "modelo: prob. lluvia 10 %, agua precipitable 35 mm, CAPE 2190 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.069549560546875,
+   "btmin": -11.460693359375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1118.3484058380127
+   "cod_gruesa": 1279.1341795921326
   },
   {
    "movimiento": null,
@@ -194,26 +200,24 @@
    "probabilidad": "BAJA",
    "municipios": [
     "San José del Guaviare",
-    "Miraflores",
-    "Calamar"
+    "Miraflores"
    ],
    "llueve_en": [
     "San José del Guaviare",
-    "Miraflores",
-    "Calamar"
+    "Miraflores"
    ],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,703 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,658 km²",
     "modelo: prob. lluvia 39 %, agua precipitable 54 mm, CAPE 1640 J/kg"
    ],
-   "lluvia_km2": 139,
+   "lluvia_km2": 176,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.242706298828125,
+   "btmin": -5.008087158203125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 3405.608674645424
+   "cod_gruesa": 3316.179344892502
   },
   {
    "movimiento": null,
@@ -231,17 +235,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,321 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,557 km²",
     "modelo: prob. lluvia 37 %, agua precipitable 51 mm, CAPE 1710 J/kg"
    ],
    "lluvia_km2": 1,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.013763427734375,
+   "btmin": -11.460693359375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 4642.9212391376495
+   "cod_gruesa": 5114.392579078674
   },
   {
    "movimiento": null,
@@ -259,17 +263,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~3,062 km²",
+    "nubes gruesas (COD ≥ 30) en ~3,703 km²",
     "modelo: prob. lluvia 98 %, agua precipitable 16 mm, CAPE 40 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.952880859375,
+   "btmin": -15.455169677734375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 3062.0337089300156
+   "cod_gruesa": 3702.778185725212
   },
   {
    "movimiento": null,
@@ -293,7 +297,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 18.712890625,
+   "btmin": 22.215728759765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -320,10 +324,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 9.433441162109375,
+   "btmin": 9.925048828125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 105.51932787895203
+   "cod_gruesa": 134.87658512592316
   },
   {
    "movimiento": null,
@@ -341,17 +345,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~949 km²",
+    "nubes gruesas (COD ≥ 30) en ~937 km²",
     "modelo: prob. lluvia 0 %, agua precipitable 16 mm, CAPE 410 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.399810791015625,
+   "btmin": -0.214752197265625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 949.0788549184799
+   "cod_gruesa": 937.2924091815948
   },
   {
    "movimiento": null,
@@ -367,28 +371,26 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "López de Micay",
     "Guapi",
-    "Santa Rosa",
+    "López de Micay",
     "Piamonte"
    ],
    "llueve_en": [
-    "López de Micay",
     "Guapi",
-    "Santa Rosa",
+    "López de Micay",
     "Piamonte"
    ],
    "razones": [
     "modelo: prob. lluvia 52 %, agua precipitable 41 mm, CAPE 1930 J/kg"
    ],
-   "lluvia_km2": 200,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 113,
+   "lluvia_moderada_km2": 13,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -36.287841796875,
+   "btmin": -33.522430419921875,
    "crec": null,
-   "rayos": 1,
-   "cod_gruesa": 268.70152962207794
+   "rayos": 3,
+   "cod_gruesa": 433.04945981502533
   },
   {
    "movimiento": null,
@@ -406,17 +408,51 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~528 km²",
+    "nubes gruesas (COD ≥ 30) en ~599 km²",
     "modelo: prob. lluvia 55 %, agua precipitable 17 mm, CAPE 30 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 4.885894775390625,
+   "btmin": 4.824432373046875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 527.642781496048
+   "cod_gruesa": 599.0311456918716
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 20.9,
+    "viento_dir": 35,
+    "alto_kmh": 8.7,
+    "alto_dir": 326
+   },
+   "codigo": "50",
+   "region": "oriente",
+   "departamento": "Meta",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Vistahermosa",
+    "Puerto Rico"
+   ],
+   "llueve_en": [
+    "Vistahermosa",
+    "Puerto Rico"
+   ],
+   "razones": [
+    "nubes gruesas (COD ≥ 30) en ~651 km²",
+    "modelo: prob. lluvia 8 %, agua precipitable 45 mm, CAPE 160 J/kg"
+   ],
+   "lluvia_km2": 70,
+   "lluvia_moderada_km2": 0,
+   "frio40": 0.0,
+   "frio60": 0.0,
+   "btmin": 4.64007568359375,
+   "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 1302.7429522275925
   },
   {
    "movimiento": null,
@@ -440,10 +476,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 7.0367431640625,
+   "btmin": 7.15966796875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
+   "cod_gruesa": 25.28737759590149
   },
   {
    "movimiento": null,
@@ -467,10 +503,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.075775146484375,
+   "btmin": -0.153289794921875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 151.27146136760712
+   "cod_gruesa": 398.98194420337677
   },
   {
    "movimiento": null,
@@ -494,10 +530,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 12.13739013671875,
+   "btmin": 13.30499267578125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 20.385751724243164
+   "cod_gruesa": 74.28245687484741
   },
   {
    "movimiento": null,
@@ -517,14 +553,14 @@
    "razones": [
     "modelo: prob. lluvia 55 %, agua precipitable 54 mm, CAPE 2480 J/kg"
    ],
-   "lluvia_km2": 1,
+   "lluvia_km2": 15,
    "lluvia_moderada_km2": 0,
-   "frio40": 0.0,
+   "frio40": 28.409178256988525,
    "frio60": 0.0,
-   "btmin": -33.03082275390625,
+   "btmin": -45.137115478515625,
    "crec": null,
-   "rayos": 2,
-   "cod_gruesa": 484.5323885679245
+   "rayos": 1,
+   "cod_gruesa": 486.0202976465225
   },
   {
    "movimiento": null,
@@ -548,10 +584,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 8.081451416015625,
+   "btmin": 7.835662841796875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 62.31451427936554
+   "cod_gruesa": 17.783246397972107
   },
   {
    "movimiento": null,
@@ -575,10 +611,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 9.925048828125,
+   "btmin": 9.064727783203125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 145.96508252620697
+   "cod_gruesa": 249.62112486362457
   },
   {
    "movimiento": null,
@@ -604,14 +640,14 @@
    "razones": [
     "modelo: prob. lluvia 20 %, agua precipitable 36 mm, CAPE 680 J/kg"
    ],
-   "lluvia_km2": 69,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 61,
+   "lluvia_moderada_km2": 39,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.1981201171875,
+   "btmin": -11.276336669921875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 307.45129013061523
+   "cod_gruesa": 376.10300278663635
   },
   {
    "movimiento": null,
@@ -635,10 +671,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 12.506103515625,
+   "btmin": 12.075927734375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 289.6119831800461
+   "cod_gruesa": 304.00525069236755
   },
   {
    "movimiento": null,
@@ -662,43 +698,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 8.880340576171875,
+   "btmin": 8.081451416015625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 526.4712808132172
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 20.9,
-    "viento_dir": 35,
-    "alto_kmh": 8.7,
-    "alto_dir": 326
-   },
-   "codigo": "50",
-   "region": "oriente",
-   "departamento": "Meta",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Vistahermosa",
-    "Puerto Rico"
-   ],
-   "llueve_en": [
-    "Vistahermosa",
-    "Puerto Rico"
-   ],
-   "razones": [
-    "modelo: prob. lluvia 8 %, agua precipitable 45 mm, CAPE 160 J/kg"
-   ],
-   "lluvia_km2": 70,
-   "lluvia_moderada_km2": 0,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": 4.885894775390625,
-   "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 949.3888688087463
+   "cod_gruesa": 559.640341758728
   },
   {
    "movimiento": null,
@@ -722,10 +725,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 7.221099853515625,
+   "btmin": 7.835662841796875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 427.99836242198944
+   "cod_gruesa": 495.53761291503906
   },
   {
    "movimiento": null,
@@ -749,10 +752,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.366302490234375,
+   "btmin": 2.48919677734375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 52.13944411277771
+   "cod_gruesa": 32.76277267932892
   },
   {
    "movimiento": null,
@@ -776,10 +779,10 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.66802978515625,
+   "btmin": 6.913848876953125,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 336.46540892124176
+   "cod_gruesa": 236.07075810432434
   },
   {
    "movimiento": null,
@@ -806,7 +809,7 @@
    "btmin": 4.20989990234375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 83.01770377159119
+   "cod_gruesa": 112.58141660690308
   }
  ]
 }
