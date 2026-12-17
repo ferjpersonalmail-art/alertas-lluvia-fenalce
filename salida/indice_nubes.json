@@ -1,17 +1,17 @@
 {
- "hora_satelite": "2026-12-17 04:30",
+ "hora_satelite": "2026-12-17 04:40",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "suroriente",
-    "vel_kmh": 34.57925710609142,
-    "grados": 135.0
+    "hacia": "sur",
+    "vel_kmh": 34.056618612964186,
+    "grados": 158.96248897457818
    },
    "viento": {
-    "viento_kmh": 2.5,
-    "viento_dir": 262,
+    "viento_kmh": 2.2,
+    "viento_dir": 256,
     "alto_kmh": 14.4,
-    "alto_dir": 90
+    "alto_dir": 95
    },
    "codigo": "52",
    "region": "pacífico",
@@ -19,23 +19,25 @@
    "puntaje": 5,
    "probabilidad": "BAJA",
    "municipios": [
+    "Mosquera",
     "San Andrés de Tumaco",
     "Barbacoas",
-    "Roberto Payán",
     "La Tola"
    ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas (cima < −40 °C) en ~3,454 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~2,081 km²",
-    "modelo: prob. lluvia 65 %, agua precipitable 62 mm, CAPE 820 J/kg"
+   "llueve_en": [
+    "Mosquera"
    ],
-   "lluvia_km2": 0,
+   "razones": [
+    "nubes densas (cima < −40 °C) en ~3,618 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~2,009 km²",
+    "modelo: prob. lluvia 65 %, agua precipitable 63 mm, CAPE 1030 J/kg"
+   ],
+   "lluvia_km2": 16,
    "lluvia_moderada_km2": 0,
-   "frio40": 5181.058751940727,
-   "frio60": 3122.213510274887,
-   "btmin": -74.32743835449219,
-   "crec": 1.096672052653125,
+   "frio40": 5427.161850810051,
+   "frio60": 3012.950458049774,
+   "btmin": -73.28274536132812,
+   "crec": 1.1582856789935334,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -61,7 +63,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 11.031219482421875,
+   "btmin": 10.41668701171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -88,9 +90,37 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 4.64007568359375,
+   "btmin": 5.623321533203125,
    "crec": null,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 4.2,
+    "viento_dir": 277,
+    "alto_kmh": 13.4,
+    "alto_dir": 333
+   },
+   "codigo": "73",
+   "region": "andina",
+   "departamento": "Tolima",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [],
+   "llueve_en": [],
+   "razones": [
+    "8 rayos en 15 min",
+    "modelo: prob. lluvia 0 %, agua precipitable 41 mm, CAPE 370 J/kg"
+   ],
+   "lluvia_km2": 19,
+   "lluvia_moderada_km2": 0,
+   "frio40": 0.0,
+   "frio60": 0.0,
+   "btmin": -29.097808837890625,
+   "crec": null,
+   "rayos": 8,
    "cod_gruesa": 0.0
   },
   {
@@ -119,11 +149,11 @@
    "razones": [
     "modelo: prob. lluvia 98 %, agua precipitable 60 mm, CAPE 190 J/kg"
    ],
-   "lluvia_km2": 477,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 662,
+   "lluvia_moderada_km2": 19,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -20.49432373046875,
+   "btmin": -22.52227783203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -142,19 +172,21 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Amalfi"
+    "Amalfi",
+    "Anorí"
    ],
    "llueve_en": [
-    "Amalfi"
+    "Amalfi",
+    "Anorí"
    ],
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 16 mm, CAPE 10 J/kg"
    ],
-   "lluvia_km2": 82,
-   "lluvia_moderada_km2": 0,
+   "lluvia_km2": 162,
+   "lluvia_moderada_km2": 21,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.214874267578125,
+   "btmin": -9.248382568359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -208,7 +240,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.3935546875,
+   "btmin": -4.700836181640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -226,16 +258,20 @@
    "departamento": "Caldas",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "Samaná"
+   ],
+   "llueve_en": [
+    "Samaná"
+   ],
    "razones": [
     "modelo: prob. lluvia 8 %, agua precipitable 11 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 18,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.561187744140625,
+   "btmin": -5.62261962890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -262,7 +298,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.533355712890625,
+   "btmin": -14.041748046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -289,7 +325,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.88519287109375,
+   "btmin": -4.76226806640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -316,7 +352,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.242706298828125,
+   "btmin": -2.42706298828125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -343,7 +379,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.9354248046875,
+   "btmin": -2.058349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -370,7 +406,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.19244384765625,
+   "btmin": -4.700836181640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -397,7 +433,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.0025634765625,
+   "btmin": -6.728790283203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -424,7 +460,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.058349609375,
+   "btmin": -2.119781494140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -451,7 +487,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.19244384765625,
+   "btmin": -5.131011962890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -484,7 +520,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.348846435546875,
+   "btmin": -3.16448974609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -511,7 +547,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.3656005859375,
+   "btmin": -2.30413818359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -538,7 +574,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.382354736328125,
+   "btmin": -1.443817138671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -565,7 +601,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.041595458984375,
+   "btmin": -2.918670654296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -592,7 +628,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.980133056640625,
+   "btmin": -2.918670654296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -619,36 +655,9 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 12.690460205078125,
+   "btmin": 12.99774169921875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 4.2,
-    "viento_dir": 277,
-    "alto_kmh": 13.4,
-    "alto_dir": 333
-   },
-   "codigo": "73",
-   "region": "andina",
-   "departamento": "Tolima",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [
-    "modelo: prob. lluvia 0 %, agua precipitable 41 mm, CAPE 370 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": -26.578216552734375,
-   "crec": null,
-   "rayos": 4,
    "cod_gruesa": 0.0
   },
   {
@@ -673,7 +682,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.577911376953125,
+   "btmin": -5.991363525390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -700,7 +709,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.058349609375,
+   "btmin": -2.181243896484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -727,7 +736,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.410308837890625,
+   "btmin": -3.533203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -758,7 +767,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.527679443359375,
+   "btmin": -7.589141845703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -785,7 +794,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.91937255859375,
+   "btmin": 2.857940673828125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
