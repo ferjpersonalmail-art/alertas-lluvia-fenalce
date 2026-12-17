@@ -1,8 +1,12 @@
 {
- "hora_satelite": "2026-12-17 02:10",
+ "hora_satelite": "2026-12-17 02:20",
  "departamentos": [
   {
-   "movimiento": null,
+   "movimiento": {
+    "hacia": "sur",
+    "vel_kmh": 34.056618612964186,
+    "grados": 158.96248897457818
+   },
    "viento": {
     "viento_kmh": 5.8,
     "viento_dir": 171,
@@ -23,24 +27,24 @@
     "Barbacoas"
    ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,594 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,747 km²",
+    "nubes densas (cima < −40 °C) en ~2,534 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,683 km²",
     "modelo: prob. lluvia 95 %, agua precipitable 65 mm, CAPE 920 J/kg"
    ],
-   "lluvia_km2": 117,
-   "lluvia_moderada_km2": 67,
-   "frio40": 3890.686381816864,
-   "frio60": 2620.1269003152847,
-   "btmin": -81.51748657226562,
-   "crec": 0.9434647282655566,
+   "lluvia_km2": 82,
+   "lluvia_moderada_km2": 0,
+   "frio40": 3801.006749510765,
+   "frio60": 2524.4454270601273,
+   "btmin": -81.02584838867188,
+   "crec": 0.9091876139673231,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 1.1,
-    "viento_dir": 351,
+    "viento_kmh": 2.8,
+    "viento_dir": 305,
     "alto_kmh": 10.3,
     "alto_dir": 339
    },
@@ -51,20 +55,22 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Condoto",
-    "Río Iró"
+    "Río Iró",
+    "San José del Palmar",
+    "Nóvita"
    ],
    "llueve_en": [],
    "razones": [
-    "7 rayos en 15 min",
-    "modelo: prob. lluvia 88 %, agua precipitable 54 mm, CAPE 1110 J/kg"
+    "nubes densas en ~156 km²",
+    "modelo: prob. lluvia 88 %, agua precipitable 54 mm, CAPE 1410 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 84.5777587890625,
+   "frio40": 234.47488629817963,
    "frio60": 0.0,
-   "btmin": -57.120513916015625,
-   "crec": 0.9025308228497583,
-   "rayos": 7,
+   "btmin": -53.98638916015625,
+   "crec": 1.2219146748670706,
+   "rayos": 3,
    "cod_gruesa": 0.0
   },
   {
@@ -89,7 +95,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 11.215576171875,
+   "btmin": 11.399932861328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -116,34 +122,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.444488525390625,
-   "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 4.1,
-    "viento_dir": 77,
-    "alto_kmh": 24.7,
-    "alto_dir": 113
-   },
-   "codigo": "86",
-   "region": "oriente",
-   "departamento": "Putumayo",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [
-    "modelo: prob. lluvia 100 %, agua precipitable 63 mm, CAPE 270 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 1.4950512647628784,
-   "frio60": 0.0,
-   "btmin": -45.01422119140625,
+   "btmin": -0.70635986328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -163,26 +142,26 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Anorí",
-    "Cáceres",
     "Tarazá",
-    "Segovia"
+    "Cáceres",
+    "Yolombó"
    ],
    "llueve_en": [
     "Anorí",
-    "Cáceres",
     "Tarazá",
-    "Segovia"
+    "Cáceres",
+    "Yolombó"
    ],
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 16 mm, CAPE 10 J/kg"
    ],
-   "lluvia_km2": 706,
-   "lluvia_moderada_km2": 444,
+   "lluvia_km2": 854,
+   "lluvia_moderada_km2": 433,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -24.67315673828125,
+   "btmin": -35.7347412109375,
    "crec": null,
-   "rayos": 0,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
@@ -234,7 +213,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.147735595703125,
+   "btmin": -4.209197998046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -288,7 +267,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.26513671875,
+   "btmin": -7.650604248046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -306,17 +285,21 @@
    "departamento": "Cauca",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "Piamonte"
+   ],
+   "llueve_en": [
+    "Piamonte"
+   ],
    "razones": [
     "modelo: prob. lluvia 2 %, agua precipitable 33 mm, CAPE 100 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 72,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -28.3603515625,
-   "crec": 0.0,
+   "btmin": -26.70111083984375,
+   "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -342,7 +325,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.320892333984375,
+   "btmin": -1.443817138671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -396,7 +379,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.539031982421875,
+   "btmin": -18.650726318359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -423,7 +406,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.320892333984375,
+   "btmin": -1.382354736328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -450,7 +433,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.700836181640625,
+   "btmin": -4.76226806640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -483,7 +466,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.242706298828125,
+   "btmin": -2.549957275390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -510,7 +493,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.9354248046875,
+   "btmin": -2.058349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -537,7 +520,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -4.639373779296875,
+   "btmin": -2.85723876953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -591,7 +574,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.119781494140625,
+   "btmin": -2.181243896484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -618,7 +601,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 19.8804931640625,
+   "btmin": 20.24920654296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -645,7 +628,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.81268310546875,
+   "btmin": -11.890869140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -670,9 +653,9 @@
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 16.371747612953186,
+   "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -42.43316650390625,
+   "btmin": -26.148040771484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -699,7 +682,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.87396240234375,
+   "btmin": -1.99688720703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -734,6 +717,41 @@
   {
    "movimiento": null,
    "viento": {
+    "viento_kmh": 3.6,
+    "viento_dir": 99,
+    "alto_kmh": 9.7,
+    "alto_dir": 97
+   },
+   "codigo": "86",
+   "region": "oriente",
+   "departamento": "Putumayo",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Puerto Asís",
+    "Puerto Caicedo",
+    "Mocoa"
+   ],
+   "llueve_en": [
+    "Puerto Asís",
+    "Puerto Caicedo",
+    "Mocoa"
+   ],
+   "razones": [
+    "modelo: prob. lluvia 92 %, agua precipitable 21 mm, CAPE 80 J/kg"
+   ],
+   "lluvia_km2": 214,
+   "lluvia_moderada_km2": 36,
+   "frio40": 35.88318920135498,
+   "frio60": 0.0,
+   "btmin": -44.829833984375,
+   "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
     "viento_kmh": 6.2,
     "viento_dir": 12,
     "alto_kmh": 9.6,
@@ -745,21 +763,19 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Calamar",
     "San José del Guaviare"
    ],
    "llueve_en": [
-    "Calamar",
     "San José del Guaviare"
    ],
    "razones": [
     "modelo: prob. lluvia 6 %, agua precipitable 50 mm, CAPE 350 J/kg"
    ],
-   "lluvia_km2": 60,
+   "lluvia_km2": 25,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.153289794921875,
+   "btmin": -0.214752197265625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
