@@ -1,13 +1,18 @@
 {
- "hora_satelite": "2026-12-19 01:50",
+ "hora_satelite": "2026-12-19 02:00",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "sur",
-    "vel_kmh": 7.293193817138672,
-    "grados": 180.0
+    "hacia": "suroriente",
+    "vel_kmh": 8.765328089863472,
+    "grados": 146.30993247402023
    },
-   "viento": {},
+   "viento": {
+    "viento_kmh": 3.2,
+    "viento_dir": 52,
+    "alto_kmh": 12.8,
+    "alto_dir": 139
+   },
    "codigo": "27",
    "region": "pacífico",
    "departamento": "Chocó",
@@ -17,26 +22,91 @@
     "Lloró",
     "Cértegui",
     "Atrato",
-    "Quibdó"
+    "Bagadó"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~680 km²",
-    "nubes creciendo (+33 % en 30 min)",
-    "20 rayos en 15 min"
+    "nubes densas en ~636 km²",
+    "12 rayos en 15 min",
+    "modelo: prob. lluvia 90 %, agua precipitable 60 mm, CAPE 840 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 1019.5011929273605,
+   "frio40": 954.3740247488022,
    "frio60": 0.0,
-   "btmin": -56.9361572265625,
-   "crec": 1.3283391516367309,
-   "rayos": 20,
+   "btmin": -56.260162353515625,
+   "crec": 0.9514152363141194,
+   "rayos": 12,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.5,
+    "viento_dir": 249,
+    "alto_kmh": 26.3,
+    "alto_dir": 150
+   },
+   "codigo": "73",
+   "region": "andina",
+   "departamento": "Tolima",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Ataco",
+    "Rioblanco"
+   ],
+   "llueve_en": [
+    "Ataco",
+    "Rioblanco"
+   ],
+   "razones": [
+    "modelo: prob. lluvia 75 %, agua precipitable 50 mm, CAPE 1190 J/kg"
+   ],
+   "lluvia_km2": 586,
+   "lluvia_moderada_km2": 361,
+   "frio40": 0.0,
+   "frio60": 0.0,
+   "btmin": -34.321319580078125,
+   "crec": null,
+   "rayos": 1,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 3.6,
+    "viento_dir": 261,
+    "alto_kmh": 25.5,
+    "alto_dir": 131
+   },
+   "codigo": "86",
+   "region": "oriente",
+   "departamento": "Putumayo",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [],
+   "llueve_en": [],
+   "razones": [
+    "modelo: prob. lluvia 96 %, agua precipitable 62 mm, CAPE 790 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 0.0,
+   "frio60": 0.0,
+   "btmin": -33.522430419921875,
+   "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 2.9,
+    "viento_dir": 83,
+    "alto_kmh": 33.4,
+    "alto_dir": 142
+   },
    "codigo": "05",
    "region": "andina",
    "departamento": "Antioquia",
@@ -54,19 +124,26 @@
     "Anorí",
     "Amalfi"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 8 %, agua precipitable 20 mm, CAPE 250 J/kg"
+   ],
    "lluvia_km2": 1176,
    "lluvia_moderada_km2": 402,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -32.90789794921875,
+   "btmin": -28.974884033203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 17.9,
+    "viento_dir": 21,
+    "alto_kmh": 15.0,
+    "alto_dir": 151
+   },
    "codigo": "08",
    "region": "caribe",
    "departamento": "Atlántico",
@@ -74,19 +151,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 30 mm, CAPE 640 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 20.00341796875,
+   "btmin": 20.064849853515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 8.9,
+    "viento_dir": 227,
+    "alto_kmh": 23.7,
+    "alto_dir": 150
+   },
    "codigo": "13",
    "region": "caribe",
    "departamento": "Bolívar",
@@ -94,19 +178,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 24 %, agua precipitable 52 mm, CAPE 1120 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.73431396484375,
+   "btmin": -0.70635986328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 0.9,
+    "viento_dir": 233,
+    "alto_kmh": 27.0,
+    "alto_dir": 159
+   },
    "codigo": "15",
    "region": "andina",
    "departamento": "Boyacá",
@@ -124,19 +215,26 @@
     "Maripí",
     "Otanche"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 2 %, agua precipitable 18 mm, CAPE 0 J/kg"
+   ],
    "lluvia_km2": 1209,
    "lluvia_moderada_km2": 986,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.427490234375,
-   "crec": 0.0,
+   "btmin": -33.522430419921875,
+   "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.4,
+    "viento_dir": 13,
+    "alto_kmh": 26.3,
+    "alto_dir": 156
+   },
    "codigo": "17",
    "region": "andina",
    "departamento": "Caldas",
@@ -144,23 +242,30 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 11 %, agua precipitable 15 mm, CAPE 250 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.650604248046875,
+   "btmin": -9.06402587890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 18.624539394235576,
-    "grados": 23.19859051364819
+    "hacia": "norte",
+    "vel_kmh": 20.894547687698168,
+    "grados": 20.556045219583467
    },
-   "viento": {},
+   "viento": {
+    "viento_kmh": 7.7,
+    "viento_dir": 78,
+    "alto_kmh": 21.0,
+    "alto_dir": 114
+   },
    "codigo": "18",
    "region": "oriente",
    "departamento": "Caquetá",
@@ -177,21 +282,27 @@
     "Belén de los Andaquíes"
    ],
    "razones": [
-    "nubes densas en ~382 km²",
-    "nubes disipándose"
+    "nubes densas en ~231 km²",
+    "nubes disipándose",
+    "modelo: prob. lluvia 61 %, agua precipitable 64 mm, CAPE 870 J/kg"
    ],
    "lluvia_km2": 1709,
    "lluvia_moderada_km2": 366,
-   "frio40": 764.2553952932358,
+   "frio40": 462.1396074295044,
    "frio60": 0.0,
-   "btmin": -46.734893798828125,
-   "crec": 0.6395571820305641,
+   "btmin": -44.768402099609375,
+   "crec": 0.4681834809863559,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 1.0,
+    "viento_dir": 68,
+    "alto_kmh": 20.1,
+    "alto_dir": 163
+   },
    "codigo": "19",
    "region": "andina",
    "departamento": "Cauca",
@@ -207,19 +318,26 @@
     "Piamonte",
     "Inzá"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 2 %, agua precipitable 40 mm, CAPE 650 J/kg"
+   ],
    "lluvia_km2": 1065,
    "lluvia_moderada_km2": 729,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -34.382781982421875,
+   "btmin": -35.550384521484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.6,
+    "viento_dir": 56,
+    "alto_kmh": 20.0,
+    "alto_dir": 147
+   },
    "codigo": "20",
    "region": "caribe",
    "departamento": "Cesar",
@@ -227,19 +345,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 42 mm, CAPE 90 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.522003173828125,
+   "btmin": -0.583465576171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 8.1,
+    "viento_dir": 287,
+    "alto_kmh": 27.6,
+    "alto_dir": 146
+   },
    "codigo": "23",
    "region": "caribe",
    "departamento": "Córdoba",
@@ -247,19 +372,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 48 mm, CAPE 770 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.7294921875,
+   "btmin": 9.494873046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 5.3,
+    "viento_dir": 24,
+    "alto_kmh": 30.4,
+    "alto_dir": 162
+   },
    "codigo": "25",
    "region": "andina",
    "departamento": "Cundinamarca",
@@ -267,19 +399,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 2 %, agua precipitable 18 mm, CAPE 130 J/kg"
+   ],
    "lluvia_km2": 4,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -33.583892822265625,
+   "btmin": -32.723541259765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 3.5,
+    "viento_dir": 305,
+    "alto_kmh": 19.0,
+    "alto_dir": 162
+   },
    "codigo": "41",
    "region": "andina",
    "departamento": "Huila",
@@ -297,19 +436,26 @@
     "Acevedo",
     "Teruel"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 67 %, agua precipitable 42 mm, CAPE 70 J/kg"
+   ],
    "lluvia_km2": 208,
    "lluvia_moderada_km2": 55,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -32.231903076171875,
+   "btmin": -32.846435546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 13.8,
+    "viento_dir": 84,
+    "alto_kmh": 12.1,
+    "alto_dir": 174
+   },
    "codigo": "44",
    "region": "caribe",
    "departamento": "La Guajira",
@@ -317,19 +463,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 36 mm, CAPE 430 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.628173828125,
+   "btmin": -1.689605712890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 4.9,
+    "viento_dir": 208,
+    "alto_kmh": 17.3,
+    "alto_dir": 146
+   },
    "codigo": "47",
    "region": "caribe",
    "departamento": "Magdalena",
@@ -337,19 +490,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 33 mm, CAPE 380 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.840484619140625,
+   "btmin": -3.71759033203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 7.5,
+    "viento_dir": 55,
+    "alto_kmh": 25.2,
+    "alto_dir": 155
+   },
    "codigo": "50",
    "region": "oriente",
    "departamento": "Meta",
@@ -367,19 +527,26 @@
     "El Castillo",
     "Puerto Rico"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 2 %, agua precipitable 49 mm, CAPE 60 J/kg"
+   ],
    "lluvia_km2": 133,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.036041259765625,
+   "btmin": -7.650604248046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 3.6,
+    "viento_dir": 84,
+    "alto_kmh": 15.4,
+    "alto_dir": 129
+   },
    "codigo": "52",
    "region": "pacífico",
    "departamento": "Nariño",
@@ -391,19 +558,26 @@
    "llueve_en": [
     "Francisco Pizarro"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 27 %, agua precipitable 51 mm, CAPE 550 J/kg"
+   ],
    "lluvia_km2": 31,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.77349853515625,
+   "btmin": -9.248382568359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.1,
+    "viento_dir": 232,
+    "alto_kmh": 22.8,
+    "alto_dir": 162
+   },
    "codigo": "54",
    "region": "andina",
    "departamento": "Norte de Santander",
@@ -415,19 +589,26 @@
    "llueve_en": [
     "Cáchira"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 21 %, agua precipitable 35 mm, CAPE 0 J/kg"
+   ],
    "lluvia_km2": 29,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.9354248046875,
+   "btmin": -2.7957763671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 0.3,
+    "viento_dir": 45,
+    "alto_kmh": 28.5,
+    "alto_dir": 165
+   },
    "codigo": "63",
    "region": "andina",
    "departamento": "Quindío",
@@ -435,19 +616,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 79 %, agua precipitable 36 mm, CAPE 410 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.522003173828125,
+   "btmin": -0.39910888671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.5,
+    "viento_dir": 356,
+    "alto_kmh": 20.4,
+    "alto_dir": 140
+   },
    "codigo": "66",
    "region": "andina",
    "departamento": "Risaralda",
@@ -455,7 +643,9 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 73 %, agua precipitable 40 mm, CAPE 1230 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
@@ -467,7 +657,12 @@
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 1.4,
+    "viento_dir": 67,
+    "alto_kmh": 27.8,
+    "alto_dir": 173
+   },
    "codigo": "68",
    "region": "andina",
    "departamento": "Santander",
@@ -485,19 +680,26 @@
     "El Playón",
     "Albania"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 16 %, agua precipitable 39 mm, CAPE 450 J/kg"
+   ],
    "lluvia_km2": 550,
    "lluvia_moderada_km2": 201,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.8349609375,
+   "btmin": -10.477447509765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 5.1,
+    "viento_dir": 253,
+    "alto_kmh": 21.2,
+    "alto_dir": 137
+   },
    "codigo": "70",
    "region": "caribe",
    "departamento": "Sucre",
@@ -505,45 +707,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 42 mm, CAPE 1100 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 11.522857666015625,
+   "btmin": 13.120635986328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
-   "codigo": "73",
-   "region": "andina",
-   "departamento": "Tolima",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Ataco",
-    "Rioblanco"
-   ],
-   "llueve_en": [
-    "Ataco",
-    "Rioblanco"
-   ],
-   "razones": [],
-   "lluvia_km2": 586,
-   "lluvia_moderada_km2": 361,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": -36.840911865234375,
-   "crec": 0.0,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 4.6,
+    "viento_dir": 306,
+    "alto_kmh": 18.0,
+    "alto_dir": 143
+   },
    "codigo": "76",
    "region": "andina",
    "departamento": "Valle del Cauca",
@@ -555,19 +738,26 @@
    "llueve_en": [
     "Buenaventura"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 84 %, agua precipitable 34 mm, CAPE 540 J/kg"
+   ],
    "lluvia_km2": 680,
    "lluvia_moderada_km2": 253,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.01959228515625,
+   "btmin": -30.326873779296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 7.0,
+    "viento_dir": 339,
+    "alto_kmh": 20.4,
+    "alto_dir": 180
+   },
    "codigo": "81",
    "region": "oriente",
    "departamento": "Arauca",
@@ -575,19 +765,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 44 mm, CAPE 30 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.707061767578125,
+   "btmin": 0.645599365234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 9.7,
+    "viento_dir": 24,
+    "alto_kmh": 26.2,
+    "alto_dir": 164
+   },
    "codigo": "85",
    "region": "oriente",
    "departamento": "Casanare",
@@ -595,39 +792,26 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 43 mm, CAPE 30 J/kg"
+   ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.153289794921875,
+   "btmin": -0.460540771484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
-   "codigo": "86",
-   "region": "oriente",
-   "departamento": "Putumayo",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": -36.103485107421875,
-   "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 2.3,
+    "viento_dir": 148,
+    "alto_kmh": 24.6,
+    "alto_dir": 133
+   },
    "codigo": "95",
    "region": "oriente",
    "departamento": "Guaviare",
@@ -643,19 +827,26 @@
     "Calamar",
     "San José del Guaviare"
    ],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 29 %, agua precipitable 60 mm, CAPE 1120 J/kg"
+   ],
    "lluvia_km2": 2216,
    "lluvia_moderada_km2": 671,
-   "frio40": 13.458568453788757,
+   "frio40": 2.9908266067504883,
    "frio60": 0.0,
-   "btmin": -41.14263916015625,
+   "btmin": -40.097930908203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
-   "viento": {},
+   "viento": {
+    "viento_kmh": 6.0,
+    "viento_dir": 343,
+    "alto_kmh": 17.2,
+    "alto_dir": 115
+   },
    "codigo": "99",
    "region": "oriente",
    "departamento": "Vichada",
@@ -663,12 +854,14 @@
    "probabilidad": "BAJA",
    "municipios": [],
    "llueve_en": [],
-   "razones": [],
+   "razones": [
+    "modelo: prob. lluvia 0 %, agua precipitable 51 mm, CAPE 70 J/kg"
+   ],
    "lluvia_km2": 1,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.684356689453125,
+   "btmin": -18.09765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
