@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-19 01:00",
+ "hora_satelite": "2026-12-19 01:10",
  "departamentos": [
   {
    "movimiento": null,
@@ -15,58 +15,98 @@
    "puntaje": 4,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Lloró"
+    "Lloró",
+    "Atrato"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~132 km²",
+    "nubes densas en ~269 km²",
     "nubes creciendo (+100 % en 30 min)",
-    "19 rayos en 15 min",
+    "15 rayos en 15 min",
     "modelo: prob. lluvia 86 %, agua precipitable 58 mm, CAPE 670 J/kg"
    ],
    "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
-   "frio40": 198.513831615448,
-   "frio60": 0.0,
-   "btmin": -58.103759765625,
+   "frio40": 402.98197877407074,
+   "frio60": 2.963050365447998,
+   "btmin": -60.5618896484375,
    "crec": 2.0,
-   "rayos": 19,
+   "rayos": 15,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 1.2,
+    "viento_dir": 153,
+    "alto_kmh": 4.9,
+    "alto_dir": 166
+   },
+   "codigo": "15",
+   "region": "andina",
+   "departamento": "Boyacá",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Pauna",
+    "San Pablo de Borbur",
+    "Maripí",
+    "Quípama"
+   ],
+   "llueve_en": [
+    "Pauna",
+    "San Pablo de Borbur",
+    "Maripí",
+    "Quípama"
+   ],
+   "razones": [
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 79 %, agua precipitable 46 mm, CAPE 330 J/kg"
+   ],
+   "lluvia_km2": 1010,
+   "lluvia_moderada_km2": 717,
+   "frio40": 37.033522844314575,
+   "frio60": 0.0,
+   "btmin": -48.762847900390625,
+   "crec": null,
+   "rayos": 5,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 13.169538102139967,
-    "grados": 338.1985905136482
+    "hacia": "oriente",
+    "vel_kmh": 12.227609157562256,
+    "grados": 90.0
    },
    "viento": {
-    "viento_kmh": 5.8,
-    "viento_dir": 64,
+    "viento_kmh": 5.9,
+    "viento_dir": 70,
     "alto_kmh": 16.7,
     "alto_dir": 120
    },
    "codigo": "18",
    "region": "oriente",
    "departamento": "Caquetá",
-   "puntaje": 3,
+   "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "Solano"
+    "Solano",
+    "Belén de los Andaquíes"
    ],
    "llueve_en": [
-    "Solano"
+    "Solano",
+    "Belén de los Andaquíes"
    ],
    "razones": [
-    "nubes densas en ~891 km²",
-    "nubes creciendo (+36 % en 30 min)",
-    "modelo: prob. lluvia 61 %, agua precipitable 62 mm, CAPE 960 J/kg"
+    "nubes densas en ~791 km²",
+    "modelo: prob. lluvia 61 %, agua precipitable 62 mm, CAPE 1010 J/kg"
    ],
-   "lluvia_km2": 2100,
-   "lluvia_moderada_km2": 975,
-   "frio40": 1782.7376503944397,
+   "lluvia_km2": 1956,
+   "lluvia_moderada_km2": 1219,
+   "frio40": 1582.3376358747482,
    "frio60": 0.0,
-   "btmin": -49.80755615234375,
-   "crec": 1.3560706839395327,
+   "btmin": -49.193023681640625,
+   "crec": 1.037259906811363,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -81,107 +121,28 @@
    "codigo": "73",
    "region": "andina",
    "departamento": "Tolima",
-   "puntaje": 3,
-   "probabilidad": "MEDIA",
-   "municipios": [
-    "Rioblanco",
-    "Ataco"
-   ],
-   "llueve_en": [
-    "Rioblanco",
-    "Ataco"
-   ],
-   "razones": [
-    "nubes densas en ~179 km²",
-    "nubes creciendo (+100 % en 30 min)",
-    "13 rayos en 15 min",
-    "modelo: prob. lluvia 92 %, agua precipitable 39 mm, CAPE 450 J/kg"
-   ],
-   "lluvia_km2": 271,
-   "lluvia_moderada_km2": 158,
-   "frio40": 178.83765506744385,
-   "frio60": 0.0,
-   "btmin": -49.623199462890625,
-   "crec": 2.0,
-   "rayos": 13,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "occidente",
-    "vel_kmh": 13.165640110875037,
-    "grados": 291.8014094863518
-   },
-   "viento": {
-    "viento_kmh": 6.4,
-    "viento_dir": 98,
-    "alto_kmh": 16.1,
-    "alto_dir": 132
-   },
-   "codigo": "95",
-   "region": "oriente",
-   "departamento": "Guaviare",
    "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "Miraflores",
-    "Calamar",
-    "San José del Guaviare"
+    "Rioblanco",
+    "Ataco"
    ],
    "llueve_en": [
-    "Miraflores",
-    "Calamar",
-    "San José del Guaviare"
+    "Rioblanco",
+    "Ataco"
    ],
    "razones": [
-    "nubes densas en ~115 km²",
-    "modelo: prob. lluvia 78 %, agua precipitable 64 mm, CAPE 640 J/kg"
+    "nubes densas en ~185 km²",
+    "nubes creciendo (+100 % en 30 min)",
+    "modelo: prob. lluvia 92 %, agua precipitable 39 mm, CAPE 450 J/kg"
    ],
-   "lluvia_km2": 6516,
-   "lluvia_moderada_km2": 2721,
-   "frio40": 230.26589810848236,
+   "lluvia_km2": 317,
+   "lluvia_moderada_km2": 198,
+   "frio40": 184.79509806632996,
    "frio60": 0.0,
-   "btmin": -42.8018798828125,
-   "crec": 0.7298555496766611,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 2.0,
-    "viento_dir": 280,
-    "alto_kmh": 18.0,
-    "alto_dir": 184
-   },
-   "codigo": "15",
-   "region": "andina",
-   "departamento": "Boyacá",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Maripí",
-    "San Pablo de Borbur",
-    "Pauna",
-    "Quípama"
-   ],
-   "llueve_en": [
-    "Maripí",
-    "San Pablo de Borbur",
-    "Pauna",
-    "Quípama"
-   ],
-   "razones": [
-    "10 rayos en 15 min",
-    "modelo: prob. lluvia 1 %, agua precipitable 17 mm, CAPE 0 J/kg"
-   ],
-   "lluvia_km2": 1070,
-   "lluvia_moderada_km2": 856,
-   "frio40": 8.887818574905396,
-   "frio60": 0.0,
-   "btmin": -48.455596923828125,
-   "crec": null,
-   "rayos": 10,
+   "btmin": -51.03662109375,
+   "crec": 2.0,
+   "rayos": 2,
    "cod_gruesa": 0.0
   },
   {
@@ -206,8 +167,43 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.695587158203125,
+   "btmin": -31.433013916015625,
    "crec": null,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 6.4,
+    "viento_dir": 98,
+    "alto_kmh": 16.1,
+    "alto_dir": 132
+   },
+   "codigo": "95",
+   "region": "oriente",
+   "departamento": "Guaviare",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Miraflores",
+    "Calamar",
+    "San José del Guaviare"
+   ],
+   "llueve_en": [
+    "Miraflores",
+    "Calamar",
+    "San José del Guaviare"
+   ],
+   "razones": [
+    "modelo: prob. lluvia 78 %, agua precipitable 64 mm, CAPE 640 J/kg"
+   ],
+   "lluvia_km2": 6091,
+   "lluvia_moderada_km2": 2301,
+   "frio40": 115.13365197181702,
+   "frio60": 0.0,
+   "btmin": -41.388458251953125,
+   "crec": 0.3304760998924491,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -239,11 +235,11 @@
    "razones": [
     "modelo: prob. lluvia 10 %, agua precipitable 21 mm, CAPE 150 J/kg"
    ],
-   "lluvia_km2": 1402,
-   "lluvia_moderada_km2": 597,
-   "frio40": 26.618303060531616,
+   "lluvia_km2": 1461,
+   "lluvia_moderada_km2": 386,
+   "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -42.740447998046875,
+   "btmin": -37.762725830078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -270,7 +266,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 20.187774658203125,
+   "btmin": 20.126312255859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -299,11 +295,11 @@
    "razones": [
     "modelo: prob. lluvia 27 %, agua precipitable 56 mm, CAPE 1340 J/kg"
    ],
-   "lluvia_km2": 367,
-   "lluvia_moderada_km2": 127,
+   "lluvia_km2": 227,
+   "lluvia_moderada_km2": 3,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.59466552734375,
+   "btmin": -3.28741455078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -330,7 +326,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -18.650726318359375,
+   "btmin": -22.7066650390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -349,27 +345,21 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "López de Micay",
-    "Silvia",
-    "Inzá",
-    "Santa Rosa"
+    "López de Micay"
    ],
    "llueve_en": [
-    "López de Micay",
-    "Silvia",
-    "Inzá",
-    "Santa Rosa"
+    "López de Micay"
    ],
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 37 mm, CAPE 200 J/kg"
    ],
-   "lluvia_km2": 1141,
-   "lluvia_moderada_km2": 588,
-   "frio40": 5.96501088142395,
+   "lluvia_km2": 804,
+   "lluvia_moderada_km2": 425,
+   "frio40": 8.949114084243774,
    "frio60": 0.0,
-   "btmin": -40.40521240234375,
-   "crec": 0.044946719107127615,
-   "rayos": 0,
+   "btmin": -40.651031494140625,
+   "crec": 0.05264450288271052,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
@@ -394,11 +384,11 @@
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 41 mm, CAPE 60 J/kg"
    ],
-   "lluvia_km2": 72,
-   "lluvia_moderada_km2": 47,
+   "lluvia_km2": 62,
+   "lluvia_moderada_km2": 21,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.3656005859375,
+   "btmin": -2.058349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -425,7 +415,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 3.4110107421875,
+   "btmin": 5.5618896484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -452,11 +442,11 @@
    "razones": [
     "modelo: prob. lluvia 2 %, agua precipitable 19 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 203,
-   "lluvia_moderada_km2": 25,
+   "lluvia_km2": 90,
+   "lluvia_moderada_km2": 4,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.237152099609375,
+   "btmin": -9.309814453125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -476,20 +466,22 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Yaguará",
+    "Acevedo",
     "Hobo"
    ],
    "llueve_en": [
     "Yaguará",
+    "Acevedo",
     "Hobo"
    ],
    "razones": [
     "modelo: prob. lluvia 67 %, agua precipitable 40 mm, CAPE 120 J/kg"
    ],
-   "lluvia_km2": 166,
-   "lluvia_moderada_km2": 70,
+   "lluvia_km2": 197,
+   "lluvia_moderada_km2": 84,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.84063720703125,
+   "btmin": -11.276336669921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -516,7 +508,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.259429931640625,
+   "btmin": -1.443817138671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -543,7 +535,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.2259521484375,
+   "btmin": -3.71759033203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -576,7 +568,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.54443359375,
+   "btmin": -7.589141845703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -603,7 +595,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -20.801605224609375,
+   "btmin": -16.991485595703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -622,23 +614,23 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "Cáchira",
     "La Esperanza",
+    "Cáchira",
     "Ábrego"
    ],
    "llueve_en": [
-    "Cáchira",
     "La Esperanza",
+    "Cáchira",
     "Ábrego"
    ],
    "razones": [
     "modelo: prob. lluvia 29 %, agua precipitable 35 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 279,
-   "lluvia_moderada_km2": 191,
+   "lluvia_km2": 317,
+   "lluvia_moderada_km2": 197,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.103057861328125,
+   "btmin": -2.058349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -665,7 +657,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.27618408203125,
+   "btmin": -0.337646484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -692,7 +684,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.74554443359375,
+   "btmin": -1.812530517578125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -725,11 +717,11 @@
    "razones": [
     "modelo: prob. lluvia 13 %, agua precipitable 40 mm, CAPE 280 J/kg"
    ],
-   "lluvia_km2": 535,
-   "lluvia_moderada_km2": 303,
+   "lluvia_km2": 489,
+   "lluvia_moderada_km2": 263,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.3768310546875,
+   "btmin": -6.298614501953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -756,7 +748,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 10.9083251953125,
+   "btmin": 10.723968505859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -783,11 +775,11 @@
    "razones": [
     "modelo: prob. lluvia 70 %, agua precipitable 36 mm, CAPE 670 J/kg"
    ],
-   "lluvia_km2": 255,
-   "lluvia_moderada_km2": 112,
+   "lluvia_km2": 358,
+   "lluvia_moderada_km2": 25,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -25.287689208984375,
+   "btmin": -16.622772216796875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -841,7 +833,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.153289794921875,
+   "btmin": -0.030364990234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -868,7 +860,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -33.276611328125,
+   "btmin": -31.74029541015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
