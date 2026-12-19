@@ -1,5 +1,5 @@
 {
- "hora_satelite": "2026-12-19 05:20",
+ "hora_satelite": "2026-12-19 05:30",
  "departamentos": [
   {
    "movimiento": {
@@ -8,10 +8,10 @@
     "grados": 0.0
    },
    "viento": {
-    "viento_kmh": 1.3,
-    "viento_dir": 146,
-    "alto_kmh": 22.3,
-    "alto_dir": 126
+    "viento_kmh": 0.4,
+    "viento_dir": 153,
+    "alto_kmh": 24.3,
+    "alto_dir": 123
    },
    "codigo": "86",
    "region": "oriente",
@@ -20,70 +20,37 @@
    "probabilidad": "MEDIA",
    "municipios": [
     "Mocoa",
-    "Villagarzón",
     "Orito",
-    "San Miguel"
+    "Villagarzón",
+    "San Francisco"
    ],
    "llueve_en": [
     "Mocoa",
-    "Villagarzón",
     "Orito",
-    "San Miguel"
+    "Villagarzón",
+    "San Francisco"
    ],
    "razones": [
-    "nubes densas en ~1,732 km²",
-    "nubes creciendo (+48 % en 30 min)",
-    "41 rayos en 15 min",
-    "modelo: prob. lluvia 94 %, agua precipitable 56 mm, CAPE 650 J/kg"
+    "nubes densas en ~1,854 km²",
+    "nubes creciendo (+36 % en 30 min)",
+    "28 rayos en 15 min",
+    "modelo: prob. lluvia 71 %, agua precipitable 50 mm, CAPE 450 J/kg"
    ],
-   "lluvia_km2": 2518,
-   "lluvia_moderada_km2": 443,
-   "frio40": 3463.33757853508,
-   "frio60": 37.38895773887634,
-   "btmin": -61.606597900390625,
-   "crec": 1.4846788617453024,
-   "rayos": 41,
+   "lluvia_km2": 1942,
+   "lluvia_moderada_km2": 622,
+   "frio40": 3708.5562465190887,
+   "frio60": 28.416582584381104,
+   "btmin": -61.4222412109375,
+   "crec": 1.3589231770598307,
+   "rayos": 28,
    "cod_gruesa": 0.0
   },
   {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 7.4,
-    "viento_dir": 86,
-    "alto_kmh": 25.0,
-    "alto_dir": 145
+   "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 40.08896397929553,
+    "grados": 232.43140797117252
    },
-   "codigo": "18",
-   "region": "oriente",
-   "departamento": "Caquetá",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "San Vicente del Caguán",
-    "San José del Fragua",
-    "Solano"
-   ],
-   "llueve_en": [
-    "San Vicente del Caguán",
-    "San José del Fragua",
-    "Solano"
-   ],
-   "razones": [
-    "nubes densas en ~205 km²",
-    "nubes creciendo (+100 % en 30 min)",
-    "modelo: prob. lluvia 32 %, agua precipitable 57 mm, CAPE 530 J/kg"
-   ],
-   "lluvia_km2": 1658,
-   "lluvia_moderada_km2": 795,
-   "frio40": 410.99645042419434,
-   "frio60": 0.0,
-   "btmin": -52.081329345703125,
-   "crec": 2.0,
-   "rayos": 3,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
    "viento": {
     "viento_kmh": 1.8,
     "viento_dir": 233,
@@ -93,8 +60,8 @@
    "codigo": "19",
    "region": "andina",
    "departamento": "Cauca",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
+   "puntaje": 4,
+   "probabilidad": "MEDIA",
    "municipios": [
     "Santa Rosa",
     "Piamonte"
@@ -104,16 +71,98 @@
     "Piamonte"
    ],
    "razones": [
-    "12 rayos en 15 min",
+    "nubes densas en ~230 km²",
+    "nubes creciendo (+144 % en 30 min)",
+    "18 rayos en 15 min",
     "modelo: prob. lluvia 97 %, agua precipitable 62 mm, CAPE 750 J/kg"
    ],
-   "lluvia_km2": 1363,
-   "lluvia_moderada_km2": 410,
-   "frio40": 74.762136220932,
-   "frio60": 8.971440553665161,
-   "btmin": -61.54515075683594,
-   "crec": 0.5319424482898311,
-   "rayos": 12,
+   "lluvia_km2": 1444,
+   "lluvia_moderada_km2": 715,
+   "frio40": 230.26437854766846,
+   "frio60": 11.961930871009827,
+   "btmin": -61.4222412109375,
+   "crec": 2.4445267901870777,
+   "rayos": 18,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 48.1711935395082,
+    "grados": 246.0375110254218
+   },
+   "viento": {
+    "viento_kmh": 7.9,
+    "viento_dir": 69,
+    "alto_kmh": 25.0,
+    "alto_dir": 145
+   },
+   "codigo": "18",
+   "region": "oriente",
+   "departamento": "Caquetá",
+   "puntaje": 3,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "San Vicente del Caguán",
+    "San José del Fragua",
+    "Solano",
+    "Curillo"
+   ],
+   "llueve_en": [
+    "San Vicente del Caguán",
+    "San José del Fragua",
+    "Solano",
+    "Curillo"
+   ],
+   "razones": [
+    "nubes densas en ~266 km²",
+    "nubes creciendo (+474 % en 30 min)",
+    "9 rayos en 15 min",
+    "modelo: prob. lluvia 34 %, agua precipitable 56 mm, CAPE 430 J/kg"
+   ],
+   "lluvia_km2": 2107,
+   "lluvia_moderada_km2": 729,
+   "frio40": 532.0756957530975,
+   "frio60": 0.0,
+   "btmin": -52.0198974609375,
+   "crec": 5.742208275082834,
+   "rayos": 9,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "noroccidente",
+    "vel_kmh": 33.25726455014732,
+    "grados": 306.0273733851036
+   },
+   "viento": {
+    "viento_kmh": 1.3,
+    "viento_dir": 254,
+    "alto_kmh": 28.6,
+    "alto_dir": 123
+   },
+   "codigo": "52",
+   "region": "pacífico",
+   "departamento": "Nariño",
+   "puntaje": 3,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "Ipiales"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~181 km²",
+    "nubes creciendo (+100 % en 30 min)",
+    "9 rayos en 15 min",
+    "modelo: prob. lluvia 55 %, agua precipitable 60 mm, CAPE 160 J/kg"
+   ],
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 272.20123422145844,
+   "frio60": 2.991286516189575,
+   "btmin": -62.835662841796875,
+   "crec": 2.0,
+   "rayos": 9,
    "cod_gruesa": 0.0
   },
   {
@@ -129,23 +178,17 @@
    "departamento": "Tolima",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Chaparral",
-    "Rioblanco"
-   ],
-   "llueve_en": [
-    "Chaparral",
-    "Rioblanco"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 70 %, agua precipitable 50 mm, CAPE 330 J/kg"
    ],
-   "lluvia_km2": 101,
+   "lluvia_km2": 0,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.064300537109375,
-   "crec": 0.0,
+   "btmin": -29.28216552734375,
+   "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -177,11 +220,11 @@
    "razones": [
     "modelo: prob. lluvia 3 %, agua precipitable 19 mm, CAPE 100 J/kg"
    ],
-   "lluvia_km2": 3128,
-   "lluvia_moderada_km2": 1264,
+   "lluvia_km2": 2706,
+   "lluvia_moderada_km2": 924,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.583587646484375,
+   "btmin": -17.544586181640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -208,7 +251,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 17.91400146484375,
+   "btmin": 18.28271484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -235,7 +278,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 11.768646240234375,
+   "btmin": 7.712738037109375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -255,22 +298,20 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Puerto Boyacá",
-    "Otanche",
-    "Pauna"
+    "Otanche"
    ],
    "llueve_en": [
     "Puerto Boyacá",
-    "Otanche",
-    "Pauna"
+    "Otanche"
    ],
    "razones": [
     "modelo: prob. lluvia 2 %, agua precipitable 18 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 434,
-   "lluvia_moderada_km2": 354,
+   "lluvia_km2": 414,
+   "lluvia_moderada_km2": 367,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.377105712890625,
+   "btmin": -23.751373291015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -297,7 +338,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.49420166015625,
+   "btmin": -8.20367431640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -324,7 +365,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.058349609375,
+   "btmin": -1.9354248046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -351,7 +392,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.041595458984375,
+   "btmin": -4.0863037109375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -374,11 +415,11 @@
    "razones": [
     "modelo: prob. lluvia 1 %, agua precipitable 18 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 6,
-   "lluvia_moderada_km2": 1,
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -23.93572998046875,
+   "btmin": -20.5557861328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -405,7 +446,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -32.662078857421875,
+   "btmin": -30.51123046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -434,11 +475,11 @@
    "razones": [
     "modelo: prob. lluvia 64 %, agua precipitable 42 mm, CAPE 350 J/kg"
    ],
-   "lluvia_km2": 140,
+   "lluvia_km2": 72,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.594818115234375,
+   "btmin": -12.505401611328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -465,7 +506,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.3656005859375,
+   "btmin": -2.42706298828125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -492,7 +533,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.069549560546875,
+   "btmin": -5.008087158203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -525,42 +566,9 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.957855224609375,
+   "btmin": -7.896392822265625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "noroccidente",
-    "vel_kmh": 35.264061349900416,
-    "grados": 303.69006752597977
-   },
-   "viento": {
-    "viento_kmh": 1.3,
-    "viento_dir": 254,
-    "alto_kmh": 29.6,
-    "alto_dir": 122
-   },
-   "codigo": "52",
-   "region": "pacífico",
-   "departamento": "Nariño",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Ipiales"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "modelo: prob. lluvia 55 %, agua precipitable 60 mm, CAPE 160 J/kg"
-   ],
-   "lluvia_km2": 0,
-   "lluvia_moderada_km2": 0,
-   "frio40": 116.65782678127289,
-   "frio60": 0.0,
-   "btmin": -57.120513916015625,
-   "crec": 2.0,
-   "rayos": 3,
    "cod_gruesa": 0.0
   },
   {
@@ -585,7 +593,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.041595458984375,
+   "btmin": 0.03106689453125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -612,7 +620,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.131011962890625,
+   "btmin": -5.74554443359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -639,7 +647,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.220428466796875,
+   "btmin": -4.270660400390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -672,11 +680,11 @@
    "razones": [
     "modelo: prob. lluvia 13 %, agua precipitable 37 mm, CAPE 280 J/kg"
    ],
-   "lluvia_km2": 1448,
-   "lluvia_moderada_km2": 1021,
+   "lluvia_km2": 1396,
+   "lluvia_moderada_km2": 904,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.985809326171875,
+   "btmin": -11.706512451171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -703,7 +711,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 14.1038818359375,
+   "btmin": 13.919525146484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -730,7 +738,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -28.0531005859375,
+   "btmin": -26.086578369140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -757,7 +765,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.215423583984375,
+   "btmin": 0.276885986328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -813,11 +821,11 @@
    "razones": [
     "modelo: prob. lluvia 28 %, agua precipitable 61 mm, CAPE 1450 J/kg"
    ],
-   "lluvia_km2": 1273,
-   "lluvia_moderada_km2": 160,
+   "lluvia_km2": 1678,
+   "lluvia_moderada_km2": 311,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.51092529296875,
+   "btmin": -7.589141845703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -844,8 +852,8 @@
    "razones": [
     "modelo: prob. lluvia 0 %, agua precipitable 52 mm, CAPE 240 J/kg"
    ],
-   "lluvia_km2": 276,
-   "lluvia_moderada_km2": 18,
+   "lluvia_km2": 465,
+   "lluvia_moderada_km2": 140,
    "frio40": 0.0,
    "frio60": 0.0,
    "btmin": -8.388031005859375,
