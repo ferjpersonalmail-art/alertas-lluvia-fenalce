@@ -1,11 +1,11 @@
 {
- "hora_satelite": "2026-12-20 00:10",
+ "hora_satelite": "2026-12-20 00:20",
  "departamentos": [
   {
    "movimiento": {
     "hacia": "noroccidente",
-    "vel_kmh": 31.716430187225342,
-    "grados": 337.38013505195954
+    "vel_kmh": 27.276959193177788,
+    "grados": 333.434948822922
    },
    "viento": {
     "viento_kmh": 1.7,
@@ -19,26 +19,28 @@
    "puntaje": 8,
    "probabilidad": "ALTA",
    "municipios": [
+    "San Antonio",
     "Ortega",
     "Saldaña",
-    "Coyaima",
     "San Luis"
    ],
-   "llueve_en": [],
+   "llueve_en": [
+    "San Antonio"
+   ],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~3,128 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,388 km²",
-    "nubes creciendo (+170 % en 30 min)",
-    "120 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~3,834 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,539 km²",
+    "nubes creciendo (+117 % en 30 min)",
+    "84 rayos en 15 min",
     "modelo: prob. lluvia 54 %, agua precipitable 52 mm, CAPE 470 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 21,
    "lluvia_moderada_km2": 0,
-   "frio40": 3128.3492344617844,
-   "frio60": 1387.5024003982544,
-   "btmin": -76.53976440429688,
-   "crec": 2.7040433372390873,
-   "rayos": 120,
+   "frio40": 3834.1804064512253,
+   "frio60": 1539.2804127931595,
+   "btmin": -70.70169067382812,
+   "crec": 2.1730832249218492,
+   "rayos": 84,
    "cod_gruesa": 0.0
   },
   {
@@ -63,7 +65,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.975311279296875,
+   "btmin": 6.6065673828125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -90,7 +92,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.013641357421875,
+   "btmin": -1.382354736328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -117,7 +119,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.672882080078125,
+   "btmin": -1.443817138671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -144,7 +146,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.466217041015625,
+   "btmin": -6.790252685546875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -162,20 +164,16 @@
    "departamento": "Putumayo",
    "puntaje": 1,
    "probabilidad": "BAJA",
-   "municipios": [
-    "Mocoa"
-   ],
-   "llueve_en": [
-    "Mocoa"
-   ],
+   "municipios": [],
+   "llueve_en": [],
    "razones": [
     "modelo: prob. lluvia 81 %, agua precipitable 62 mm, CAPE 740 J/kg"
    ],
-   "lluvia_km2": 79,
-   "lluvia_moderada_km2": 1,
-   "frio40": 0.0,
+   "lluvia_km2": 0,
+   "lluvia_moderada_km2": 0,
+   "frio40": 5.982516288757324,
    "frio60": 0.0,
-   "btmin": -31.002838134765625,
+   "btmin": -42.310272216796875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -195,20 +193,22 @@
    "probabilidad": "BAJA",
    "municipios": [
     "San José del Guaviare",
-    "El Retorno"
+    "El Retorno",
+    "Miraflores"
    ],
    "llueve_en": [
     "San José del Guaviare",
-    "El Retorno"
+    "El Retorno",
+    "Miraflores"
    ],
    "razones": [
     "modelo: prob. lluvia 58 %, agua precipitable 61 mm, CAPE 2040 J/kg"
    ],
-   "lluvia_km2": 340,
+   "lluvia_km2": 409,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.38250732421875,
+   "btmin": -11.706512451171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -235,7 +235,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.879669189453125,
+   "btmin": -8.388031005859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -262,7 +262,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 18.098358154296875,
+   "btmin": 16.500579833984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -280,16 +280,20 @@
    "departamento": "Boyacá",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
+   "municipios": [
+    "Coper"
+   ],
+   "llueve_en": [
+    "Coper"
+   ],
    "razones": [
     "modelo: prob. lluvia 2 %, agua precipitable 18 mm, CAPE 0 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 30,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.997039794921875,
+   "btmin": -6.4215087890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -316,7 +320,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -5.806976318359375,
+   "btmin": -6.4215087890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -328,8 +332,8 @@
     "grados": 0.0
    },
    "viento": {
-    "viento_kmh": 2.7,
-    "viento_dir": 110,
+    "viento_kmh": 3.3,
+    "viento_dir": 119,
     "alto_kmh": 22.8,
     "alto_dir": 108
    },
@@ -343,14 +347,14 @@
    ],
    "llueve_en": [],
    "razones": [
-    "modelo: prob. lluvia 9 %, agua precipitable 57 mm, CAPE 1110 J/kg"
+    "modelo: prob. lluvia 9 %, agua precipitable 57 mm, CAPE 1120 J/kg"
    ],
    "lluvia_km2": 12,
    "lluvia_moderada_km2": 0,
-   "frio40": 177.9792721271515,
+   "frio40": 115.16351735591888,
    "frio60": 0.0,
-   "btmin": -45.936004638671875,
-   "crec": 0.31398445676247844,
+   "btmin": -47.656707763671875,
+   "crec": 0.3318970960337188,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -380,11 +384,11 @@
    "razones": [
     "modelo: prob. lluvia 5 %, agua precipitable 40 mm, CAPE 810 J/kg"
    ],
-   "lluvia_km2": 665,
-   "lluvia_moderada_km2": 268,
+   "lluvia_km2": 562,
+   "lluvia_moderada_km2": 215,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.203826904296875,
+   "btmin": -20.678680419921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -411,7 +415,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.03106689453125,
+   "btmin": -0.39910888671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -438,7 +442,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.975311279296875,
+   "btmin": 6.79095458984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -457,25 +461,19 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "El Peñón",
-    "La Palma",
-    "Topaipí",
-    "La Peña"
+    "La Palma"
    ],
    "llueve_en": [
-    "El Peñón",
-    "La Palma",
-    "Topaipí",
-    "La Peña"
+    "La Palma"
    ],
    "razones": [
     "modelo: prob. lluvia 12 %, agua precipitable 19 mm, CAPE 10 J/kg"
    ],
-   "lluvia_km2": 328,
-   "lluvia_moderada_km2": 71,
+   "lluvia_km2": 18,
+   "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -33.706787109375,
+   "btmin": -28.42181396484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -502,7 +500,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.48297119140625,
+   "btmin": -6.298614501953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -529,7 +527,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.589141845703125,
+   "btmin": -8.019317626953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -556,7 +554,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.013641357421875,
+   "btmin": -1.443817138671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -583,7 +581,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.901947021484375,
+   "btmin": -4.45501708984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -604,23 +602,23 @@
    "municipios": [
     "Mapiripán",
     "Puerto Gaitán",
-    "Puerto Concordia",
-    "Vistahermosa"
+    "Vistahermosa",
+    "Puerto Concordia"
    ],
    "llueve_en": [
     "Mapiripán",
     "Puerto Gaitán",
-    "Puerto Concordia",
-    "Vistahermosa"
+    "Vistahermosa",
+    "Puerto Concordia"
    ],
    "razones": [
     "modelo: prob. lluvia 13 %, agua precipitable 56 mm, CAPE 430 J/kg"
    ],
-   "lluvia_km2": 1635,
-   "lluvia_moderada_km2": 19,
+   "lluvia_km2": 1552,
+   "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -13.9188232421875,
+   "btmin": -28.114532470703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -639,25 +637,25 @@
    "puntaje": 0,
    "probabilidad": "BAJA",
    "municipios": [
-    "El Tablón de Gómez",
-    "La Cruz",
     "Policarpa",
-    "Santa Bárbara"
+    "La Cruz",
+    "Cumbal",
+    "Mallama"
    ],
    "llueve_en": [
-    "El Tablón de Gómez",
-    "La Cruz",
     "Policarpa",
-    "Santa Bárbara"
+    "La Cruz",
+    "Cumbal",
+    "Mallama"
    ],
    "razones": [
     "modelo: prob. lluvia 18 %, agua precipitable 56 mm, CAPE 1170 J/kg"
    ],
-   "lluvia_km2": 1109,
-   "lluvia_moderada_km2": 152,
+   "lluvia_km2": 974,
+   "lluvia_moderada_km2": 424,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -26.27093505859375,
+   "btmin": -26.086578369140625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -684,7 +682,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.813232421875,
+   "btmin": 1.628875732421875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -707,11 +705,11 @@
    "razones": [
     "modelo: prob. lluvia 20 %, agua precipitable 36 mm, CAPE 380 J/kg"
    ],
-   "lluvia_km2": 0,
+   "lluvia_km2": 18,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.87396240234375,
+   "btmin": -5.929901123046875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -738,7 +736,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 6.545135498046875,
+   "btmin": 6.422210693359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -765,7 +763,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 1.936126708984375,
+   "btmin": 1.997589111328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -792,7 +790,7 @@
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.036041259765625,
+   "btmin": -6.298614501953125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -819,11 +817,11 @@
    "razones": [
     "modelo: prob. lluvia 15 %, agua precipitable 55 mm, CAPE 1070 J/kg"
    ],
-   "lluvia_km2": 28,
+   "lluvia_km2": 173,
    "lluvia_moderada_km2": 0,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.723388671875,
+   "btmin": -16.315521240234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
