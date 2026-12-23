@@ -1,11 +1,11 @@
 {
- "hora_satelite": "2026-12-22 22:50",
+ "hora_satelite": "2026-12-22 23:00",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 0.0,
-    "grados": 0.0
+    "hacia": "occidente",
+    "vel_kmh": 4.862129211425781,
+    "grados": 270.0
    },
    "viento": {
     "viento_kmh": 4.1,
@@ -16,33 +16,32 @@
    "codigo": "27",
    "region": "pacífico",
    "departamento": "Chocó",
-   "puntaje": 5,
-   "probabilidad": "MEDIA",
+   "puntaje": 4,
+   "probabilidad": "BAJA",
    "municipios": [
+    "Medio San Juan",
     "Istmina",
     "Sipí",
-    "Medio San Juan",
-    "El Litoral del San Juan"
+    "Nóvita"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,246 km²",
-    "8 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~2,225 km²",
     "modelo: prob. lluvia 53 %, agua precipitable 60 mm, CAPE 1540 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 3368.962481379509,
-   "frio60": 0.0,
-   "btmin": -57.120513916015625,
-   "crec": 0.8605189969360507,
-   "rayos": 8,
+   "frio40": 3337.74588906765,
+   "frio60": 31.20568096637726,
+   "btmin": -62.22113037109375,
+   "crec": 0.9347788866655913,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "oriente",
-    "vel_kmh": 31.791783809661865,
+    "vel_kmh": 29.346261978149414,
     "grados": 90.0
    },
    "viento": {
@@ -62,15 +61,44 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,080 km²",
+    "nubes densas (cima < −40 °C) en ~2,029 km²",
     "modelo: prob. lluvia 41 %, agua precipitable 60 mm, CAPE 1280 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 4159.349355220795,
+   "frio40": 4057.645809531212,
    "frio60": 0.0,
-   "btmin": -58.288116455078125,
-   "crec": 0.7412517611372164,
+   "btmin": -55.461273193359375,
+   "crec": 0.7631651817428354,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 0.5,
+    "viento_dir": 270,
+    "alto_kmh": 40.2,
+    "alto_dir": 80
+   },
+   "codigo": "76",
+   "region": "andina",
+   "departamento": "Valle del Cauca",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Bolívar"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "modelo: prob. lluvia 78 %, agua precipitable 48 mm, CAPE 1540 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 65.42705428600311,
+   "frio60": 0.0,
+   "btmin": -46.48907470703125,
+   "crec": 0.8794285566715246,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -123,7 +151,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 5.37750244140625,
+   "btmin": 2.9808349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -150,7 +178,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 9.740692138671875,
+   "btmin": 9.802154541015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -177,37 +205,9 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 9.371978759765625,
+   "btmin": 9.12615966796875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 5.6,
-    "viento_dir": 176,
-    "alto_kmh": 24.1,
-    "alto_dir": 84
-   },
-   "codigo": "95",
-   "region": "oriente",
-   "departamento": "Guaviare",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [
-    "7 rayos en 15 min",
-    "modelo: prob. lluvia 8 %, agua precipitable 54 mm, CAPE 1200 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 4.481995940208435,
-   "frio60": 0.0,
-   "btmin": -41.9415283203125,
-   "crec": null,
-   "rayos": 7,
    "cod_gruesa": 0.0
   },
   {
@@ -232,7 +232,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.71759033203125,
+   "btmin": -0.337646484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -259,7 +259,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -3.901947021484375,
+   "btmin": -4.45501708984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -286,9 +286,9 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 56.26670706272125,
+   "frio40": 47.3858380317688,
    "frio60": 0.0,
-   "btmin": -46.550537109375,
+   "btmin": -44.276763916015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -315,7 +315,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.600494384765625,
+   "btmin": -24.918975830078125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -323,10 +323,10 @@
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 8.2,
-    "viento_dir": 147,
-    "alto_kmh": 30.4,
-    "alto_dir": 72
+    "viento_kmh": 2.3,
+    "viento_dir": 266,
+    "alto_kmh": 29.6,
+    "alto_dir": 69
    },
    "codigo": "19",
    "region": "andina",
@@ -338,14 +338,14 @@
    ],
    "llueve_en": [],
    "razones": [
-    "modelo: prob. lluvia 2 %, agua precipitable 17 mm, CAPE 0 J/kg"
+    "modelo: prob. lluvia 2 %, agua precipitable 22 mm, CAPE 0 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 83.68687427043915,
+   "frio40": 76.2155510187149,
    "frio60": 0.0,
-   "btmin": -46.2432861328125,
-   "crec": null,
+   "btmin": -46.734893798828125,
+   "crec": 1.50060413444027,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -371,7 +371,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -8.019317626953125,
+   "btmin": 1.444488525390625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -398,7 +398,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.74029541015625,
+   "btmin": -37.39398193359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -425,7 +425,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -12.68975830078125,
+   "btmin": -19.080902099609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -452,7 +452,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 0.89141845703125,
+   "btmin": 0.952880859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -479,7 +479,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.242706298828125,
+   "btmin": -1.87396240234375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -506,8 +506,8 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -34.567138671875,
-   "crec": 0.0,
+   "btmin": -30.01959228515625,
+   "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -518,7 +518,7 @@
     "grados": 90.0
    },
    "viento": {
-    "viento_kmh": 1.7,
+    "viento_kmh": 0.6,
     "viento_dir": 72,
     "alto_kmh": 35.5,
     "alto_dir": 78
@@ -535,16 +535,16 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~242 km²",
+    "nubes densas en ~134 km²",
     "nubes disipándose",
-    "modelo: prob. lluvia 19 %, agua precipitable 61 mm, CAPE 910 J/kg"
+    "modelo: prob. lluvia 19 %, agua precipitable 64 mm, CAPE 1270 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 363.2256314754486,
+   "frio40": 200.30005180835724,
    "frio60": 0.0,
-   "btmin": -50.114837646484375,
-   "crec": 0.47647867298785274,
+   "btmin": -49.746124267578125,
+   "crec": 0.2815327392585625,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -570,7 +570,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.7120361328125,
+   "btmin": -7.036041259765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -597,7 +597,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.488525390625,
+   "btmin": -6.8516845703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -624,7 +624,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -23.566986083984375,
+   "btmin": -25.41058349609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -651,7 +651,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -7.896392822265625,
+   "btmin": -7.589141845703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -678,35 +678,8 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.248382568359375,
+   "btmin": -11.1534423828125,
    "crec": null,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 6.3,
-    "viento_dir": 285,
-    "alto_kmh": 37.0,
-    "alto_dir": 77
-   },
-   "codigo": "76",
-   "region": "andina",
-   "departamento": "Valle del Cauca",
-   "puntaje": 0,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [
-    "modelo: prob. lluvia 3 %, agua precipitable 34 mm, CAPE 1380 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 11.90472960472107,
-   "frio60": 0.0,
-   "btmin": -41.26556396484375,
-   "crec": 0.049992458738217664,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -732,7 +705,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -0.952178955078125,
+   "btmin": -0.70635986328125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -759,7 +732,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.119781494140625,
+   "btmin": -1.99688720703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -769,8 +742,8 @@
    "viento": {
     "viento_kmh": 2.7,
     "viento_dir": 332,
-    "alto_kmh": 31.2,
-    "alto_dir": 74
+    "alto_kmh": 33.2,
+    "alto_dir": 77
    },
    "codigo": "86",
    "region": "oriente",
@@ -786,11 +759,38 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 58.32337152957916,
+   "frio40": 40.37782895565033,
    "frio60": 0.0,
-   "btmin": -45.198577880859375,
+   "btmin": -44.338226318359375,
    "crec": null,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": null,
+   "viento": {
+    "viento_kmh": 5.6,
+    "viento_dir": 176,
+    "alto_kmh": 24.1,
+    "alto_dir": 84
+   },
+   "codigo": "95",
+   "region": "oriente",
+   "departamento": "Guaviare",
+   "puntaje": 0,
+   "probabilidad": "BAJA",
+   "municipios": [],
+   "llueve_en": [],
+   "razones": [
+    "modelo: prob. lluvia 8 %, agua precipitable 54 mm, CAPE 1200 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 5.973830699920654,
+   "frio60": 0.0,
+   "btmin": -41.880096435546875,
+   "crec": null,
+   "rayos": 3,
    "cod_gruesa": 0.0
   }
  ]
