@@ -27,7 +27,7 @@
    "razones": [
     "nubes densas (cima < −40 °C) en ~2,157 km²",
     "núcleos de tormenta (cima < −60 °C) en ~356 km²",
-    "260 rayos en 15 min",
+    "206 rayos en 15 min",
     "modelo: prob. lluvia 100 %, agua precipitable 63 mm, CAPE 1240 J/kg"
    ],
    "lluvia_km2": null,
@@ -36,7 +36,7 @@
    "frio60": 533.3140412569046,
    "btmin": -72.91401672363281,
    "crec": 1.055514590593697,
-   "rayos": 260,
+   "rayos": 206,
    "cod_gruesa": 0.0
   },
   {
@@ -67,7 +67,7 @@
     "nubes densas (cima < −40 °C) en ~4,310 km²",
     "núcleos de tormenta (cima < −60 °C) en ~1,415 km²",
     "nubes creciendo (+32 % en 30 min)",
-    "23 rayos en 15 min",
+    "7 rayos en 15 min",
     "modelo: prob. lluvia 63 %, agua precipitable 46 mm, CAPE 1710 J/kg"
    ],
    "lluvia_km2": null,
@@ -76,7 +76,7 @@
    "frio60": 2122.380710721016,
    "btmin": -68.30502319335938,
    "crec": 1.3156013273314477,
-   "rayos": 23,
+   "rayos": 7,
    "cod_gruesa": 0.0
   },
   {
@@ -105,7 +105,7 @@
     "nubes densas en ~611 km²",
     "núcleos de tormenta en ~59 km²",
     "nubes creciendo (+104 % en 30 min)",
-    "32 rayos en 15 min",
+    "28 rayos en 15 min",
     "modelo: prob. lluvia 25 %, agua precipitable 50 mm, CAPE 2060 J/kg"
    ],
    "lluvia_km2": null,
@@ -114,7 +114,7 @@
    "frio60": 88.69029414653778,
    "btmin": -65.78543090820312,
    "crec": 2.039490488116999,
-   "rayos": 32,
+   "rayos": 28,
    "cod_gruesa": 0.0
   },
   {
@@ -144,7 +144,7 @@
    "razones": [
     "nubes densas (cima < −40 °C) en ~10,460 km²",
     "núcleos de tormenta (cima < −60 °C) en ~807 km²",
-    "7 rayos en 15 min",
+    "11 rayos en 15 min",
     "modelo: prob. lluvia 100 %, agua precipitable 42 mm, CAPE 560 J/kg"
    ],
    "lluvia_km2": null,
@@ -153,7 +153,7 @@
    "frio60": 807.3937369585037,
    "btmin": -68.67373657226562,
    "crec": 0.9140539990531416,
-   "rayos": 7,
+   "rayos": 11,
    "cod_gruesa": 0.0
   },
   {
@@ -171,8 +171,8 @@
    "codigo": "76",
    "region": "andina",
    "departamento": "Valle del Cauca",
-   "puntaje": 6,
-   "probabilidad": "MEDIA",
+   "puntaje": 5,
+   "probabilidad": "BAJA",
    "municipios": [
     "Dagua",
     "Bugalagrande",
@@ -183,7 +183,6 @@
    "razones": [
     "nubes densas (cima < −40 °C) en ~5,912 km²",
     "núcleos de tormenta (cima < −60 °C) en ~381 km²",
-    "8 rayos en 15 min",
     "modelo: prob. lluvia 77 %, agua precipitable 25 mm, CAPE 590 J/kg"
    ],
    "lluvia_km2": null,
@@ -192,7 +191,7 @@
    "frio60": 380.9984347820282,
    "btmin": -65.41671752929688,
    "crec": 1.0507818117377556,
-   "rayos": 8,
+   "rayos": 4,
    "cod_gruesa": 0.0
   },
   {
@@ -271,6 +270,44 @@
   },
   {
    "movimiento": {
+    "hacia": "suroccidente",
+    "vel_kmh": 50.34815832440595,
+    "grados": 209.05460409907715
+   },
+   "viento": {
+    "viento_kmh": 1.1,
+    "viento_dir": 99,
+    "alto_kmh": 12.9,
+    "alto_dir": 22
+   },
+   "codigo": "52",
+   "region": "pacífico",
+   "departamento": "Nariño",
+   "puntaje": 3,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "El Charco",
+    "Magüí",
+    "Cumbal",
+    "Santa Bárbara"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~252 km²",
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 100 %, agua precipitable 55 mm, CAPE 770 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 377.9747005701065,
+   "frio60": 0.0,
+   "btmin": -49.315948486328125,
+   "crec": 1.104854139447435,
+   "rayos": 5,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
     "hacia": "oriente",
     "vel_kmh": 48.77580165863037,
     "grados": 90.0
@@ -343,40 +380,31 @@
    "cod_gruesa": 0.0
   },
   {
-   "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 50.34815832440595,
-    "grados": 209.05460409907715
-   },
+   "movimiento": null,
    "viento": {
-    "viento_kmh": 1.1,
-    "viento_dir": 99,
-    "alto_kmh": 12.9,
-    "alto_dir": 22
+    "viento_kmh": 4.9,
+    "viento_dir": 28,
+    "alto_kmh": 22.6,
+    "alto_dir": 58
    },
-   "codigo": "52",
-   "region": "pacífico",
-   "departamento": "Nariño",
+   "codigo": "05",
+   "region": "andina",
+   "departamento": "Antioquia",
    "puntaje": 2,
    "probabilidad": "BAJA",
-   "municipios": [
-    "El Charco",
-    "Magüí",
-    "Cumbal",
-    "Santa Bárbara"
-   ],
+   "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~252 km²",
-    "modelo: prob. lluvia 100 %, agua precipitable 55 mm, CAPE 770 J/kg"
+    "83 rayos en 15 min",
+    "modelo: prob. lluvia 71 %, agua precipitable 15 mm, CAPE 430 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 377.9747005701065,
+   "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -49.315948486328125,
-   "crec": 1.104854139447435,
-   "rayos": 1,
+   "btmin": -34.50567626953125,
+   "crec": null,
+   "rayos": 83,
    "cod_gruesa": 0.0
   },
   {
@@ -395,7 +423,7 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "11 rayos en 15 min",
+    "10 rayos en 15 min",
     "modelo: prob. lluvia 16 %, agua precipitable 32 mm, CAPE 2260 J/kg"
    ],
    "lluvia_km2": null,
@@ -404,7 +432,7 @@
    "frio60": 0.0,
    "btmin": -41.757171630859375,
    "crec": null,
-   "rayos": 11,
+   "rayos": 10,
    "cod_gruesa": 0.0
   },
   {
@@ -442,34 +470,6 @@
    "btmin": -51.52825927734375,
    "crec": 0.712741442758734,
    "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 4.9,
-    "viento_dir": 28,
-    "alto_kmh": 22.6,
-    "alto_dir": 58
-   },
-   "codigo": "05",
-   "region": "andina",
-   "departamento": "Antioquia",
-   "puntaje": 1,
-   "probabilidad": "BAJA",
-   "municipios": [],
-   "llueve_en": [],
-   "razones": [
-    "36 rayos en 15 min",
-    "modelo: prob. lluvia 71 %, agua precipitable 15 mm, CAPE 430 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 0.0,
-   "frio60": 0.0,
-   "btmin": -34.50567626953125,
-   "crec": null,
-   "rayos": 36,
    "cod_gruesa": 0.0
   },
   {
@@ -731,7 +731,7 @@
    "frio60": 0.0,
    "btmin": 2.5506591796875,
    "crec": null,
-   "rayos": 0,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
