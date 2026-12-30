@@ -1,17 +1,17 @@
 {
- "hora_satelite": "2026-12-30 07:50",
+ "hora_satelite": "2026-12-30 08:00",
  "departamentos": [
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 43.9423209138567,
-    "grados": 56.309932474020215
+    "vel_kmh": 31.21499250417507,
+    "grados": 51.34019174590991
    },
    "viento": {
     "viento_kmh": 1.2,
-    "viento_dir": 309,
-    "alto_kmh": 22.9,
-    "alto_dir": 276
+    "viento_dir": 27,
+    "alto_kmh": 22.8,
+    "alto_dir": 273
    },
    "codigo": "25",
    "region": "andina",
@@ -19,37 +19,36 @@
    "puntaje": 7,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Guaduas",
     "Caparrapí",
-    "La Palma",
-    "Útica"
+    "Guaduas",
+    "Puerto Salgar"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~8,346 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~645 km²",
-    "21 rayos en 15 min",
-    "nubes gruesas (COD ≥ 30) en ~9,303 km²",
-    "modelo: prob. lluvia 4 %, agua precipitable 36 mm, CAPE 1070 J/kg"
+    "nubes densas (cima < −40 °C) en ~8,106 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~661 km²",
+    "27 rayos en 15 min",
+    "nubes gruesas (COD ≥ 30) en ~9,519 km²",
+    "modelo: prob. lluvia 4 %, agua precipitable 29 mm, CAPE 730 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 8345.608530521393,
-   "frio60": 645.142086982727,
-   "btmin": -66.95303344726562,
-   "crec": 1.0330487972546876,
-   "rayos": 21,
-   "cod_gruesa": 9302.615874528885
+   "frio40": 8106.020354390144,
+   "frio60": 661.2988288402557,
+   "btmin": -68.9195556640625,
+   "crec": 0.9856990733504545,
+   "rayos": 27,
+   "cod_gruesa": 9519.36346590519
   },
   {
    "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 37.25746537020378,
-    "grados": 348.69006752597977
+    "hacia": "occidente",
+    "vel_kmh": 4.8711934089660645,
+    "grados": 270.0
    },
    "viento": {
-    "viento_kmh": 10.2,
-    "viento_dir": 238,
+    "viento_kmh": 11.1,
+    "viento_dir": 227,
     "alto_kmh": 20.4,
     "alto_dir": 273
    },
@@ -64,20 +63,59 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~726 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~242 km²",
-    "nubes creciendo (+82 % en 30 min)",
-    "31 rayos en 15 min",
-    "modelo: prob. lluvia 42 %, agua precipitable 60 mm, CAPE 700 J/kg"
+    "nubes densas en ~911 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~403 km²",
+    "nubes creciendo (+79 % en 30 min)",
+    "5 rayos en 15 min",
+    "modelo: prob. lluvia 42 %, agua precipitable 60 mm, CAPE 750 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 726.2569272518158,
-   "frio60": 241.6593395471573,
-   "btmin": -72.91401672363281,
-   "crec": 1.8211055933362956,
-   "rayos": 31,
-   "cod_gruesa": 403.16635286808014
+   "frio40": 911.4702686071396,
+   "frio60": 403.2232599258423,
+   "btmin": -72.79110717773438,
+   "crec": 1.7925467729853393,
+   "rayos": 5,
+   "cod_gruesa": 446.1578127145767
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 43.865895472080155,
+    "grados": 56.309932474020215
+   },
+   "viento": {
+    "viento_kmh": 1.4,
+    "viento_dir": 360,
+    "alto_kmh": 24.1,
+    "alto_dir": 276
+   },
+   "codigo": "15",
+   "region": "andina",
+   "departamento": "Boyacá",
+   "puntaje": 4,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "San Pablo de Borbur",
+    "Muzo",
+    "Quípama",
+    "Pauna"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~1,818 km²",
+    "nubes creciendo (+139 % en 30 min)",
+    "nubes gruesas (COD ≥ 30) en ~2,515 km²",
+    "modelo: prob. lluvia 41 %, agua precipitable 37 mm, CAPE 1220 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 1817.880026459694,
+   "frio60": 0.0,
+   "btmin": -56.0758056640625,
+   "crec": 2.3866320856335173,
+   "rayos": 0,
+   "cod_gruesa": 2514.9234088659286
   },
   {
    "movimiento": {
@@ -94,75 +132,35 @@
    "codigo": "52",
    "region": "pacífico",
    "departamento": "Nariño",
-   "puntaje": 5,
+   "puntaje": 4,
    "probabilidad": "BAJA",
    "municipios": [
     "Mosquera"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~189 km²",
-    "nubes creciendo (+137 % en 30 min)",
-    "nubes gruesas (COD ≥ 30) en ~1,264 km²",
+    "nubes densas en ~141 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,360 km²",
     "modelo: prob. lluvia 73 %, agua precipitable 67 mm, CAPE 1700 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 283.6288516521454,
+   "frio40": 211.96610629558563,
    "frio60": 0.0,
-   "btmin": -50.852264404296875,
-   "crec": 2.374856458630768,
+   "btmin": -48.885772705078125,
+   "crec": 1.2346717292065816,
    "rayos": 0,
-   "cod_gruesa": 1895.3980779647827
+   "cod_gruesa": 2040.5590807199478
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 43.865895472080155,
-    "grados": 56.309932474020215
+    "hacia": "sur",
+    "vel_kmh": 13.165640110875037,
+    "grados": 201.80140948635182
    },
    "viento": {
-    "viento_kmh": 0.6,
-    "viento_dir": 326,
-    "alto_kmh": 24.1,
-    "alto_dir": 276
-   },
-   "codigo": "15",
-   "region": "andina",
-   "departamento": "Boyacá",
-   "puntaje": 4,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Muzo",
-    "Quípama",
-    "San Pablo de Borbur",
-    "Coper"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~1,427 km²",
-    "nubes creciendo (+235 % en 30 min)",
-    "nubes gruesas (COD ≥ 30) en ~2,396 km²",
-    "modelo: prob. lluvia 41 %, agua precipitable 42 mm, CAPE 1440 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 1426.842977643013,
-   "frio60": 0.0,
-   "btmin": -56.87469482421875,
-   "crec": 3.354507390319094,
-   "rayos": 0,
-   "cod_gruesa": 2396.2362629175186
-  },
-  {
-   "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 4.889595985412598,
-    "grados": 0.0
-   },
-   "viento": {
-    "viento_kmh": 1.2,
-    "viento_dir": 207,
+    "viento_kmh": 0.4,
+    "viento_dir": 243,
     "alto_kmh": 8.7,
     "alto_dir": 304
    },
@@ -177,28 +175,28 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~729 km²",
-    "nubes gruesas (COD ≥ 30) en ~3,426 km²",
-    "modelo: prob. lluvia 65 %, agua precipitable 63 mm, CAPE 1930 J/kg"
+    "nubes densas en ~716 km²",
+    "nubes gruesas (COD ≥ 30) en ~3,458 km²",
+    "modelo: prob. lluvia 65 %, agua precipitable 62 mm, CAPE 2120 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 1457.968870639801,
-   "frio60": 10.459234833717346,
-   "btmin": -61.606597900390625,
-   "crec": 1.09791780535261,
+   "frio40": 1431.0965667963028,
+   "frio60": 19.424246907234192,
+   "btmin": -62.34405517578125,
+   "crec": 1.0074203744911205,
    "rayos": 0,
-   "cod_gruesa": 6852.738923072815
+   "cod_gruesa": 6915.697137355804
   },
   {
    "movimiento": {
-    "hacia": "noroccidente",
-    "vel_kmh": 46.621574380119185,
-    "grados": 321.3401917459099
+    "hacia": "norte",
+    "vel_kmh": 19.41617774963379,
+    "grados": 0.0
    },
    "viento": {
-    "viento_kmh": 1.9,
-    "viento_dir": 139,
+    "viento_kmh": 1.3,
+    "viento_dir": 124,
     "alto_kmh": 26.4,
     "alto_dir": 267
    },
@@ -208,65 +206,30 @@
    "puntaje": 3,
    "probabilidad": "BAJA",
    "municipios": [
-    "Medellín",
-    "Peñol"
+    "Guarne",
+    "Copacabana"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~126 km²",
-    "nubes creciendo (+73 % en 30 min)",
-    "nubes gruesas (COD ≥ 30) en ~5,914 km²",
-    "modelo: prob. lluvia 0 %, agua precipitable 24 mm, CAPE 490 J/kg"
+    "nubes densas en ~130 km²",
+    "nubes creciendo (+44 % en 30 min)",
+    "nubes gruesas (COD ≥ 30) en ~5,301 km²",
+    "modelo: prob. lluvia 0 %, agua precipitable 25 mm, CAPE 540 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 125.62085247039795,
+   "frio40": 130.02095234394073,
    "frio60": 0.0,
-   "btmin": -44.15386962890625,
-   "crec": 1.7333625817327012,
+   "btmin": -43.72369384765625,
+   "crec": 1.4414358449965834,
    "rayos": 0,
-   "cod_gruesa": 5914.45549082756
+   "cod_gruesa": 5300.633576273918
   },
   {
    "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 15.636837961187174,
-    "grados": 231.3401917459099
-   },
-   "viento": {
-    "viento_kmh": 2.3,
-    "viento_dir": 270,
-    "alto_kmh": 6.1,
-    "alto_dir": 281
-   },
-   "codigo": "50",
-   "region": "oriente",
-   "departamento": "Meta",
-   "puntaje": 3,
-   "probabilidad": "MEDIA",
-   "municipios": [
-    "La Macarena"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "6 rayos en 15 min",
-    "nubes gruesas (COD ≥ 30) en ~3,142 km²",
-    "modelo: prob. lluvia 51 %, agua precipitable 62 mm, CAPE 1830 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 173.3089600801468,
-   "frio60": 0.0,
-   "btmin": -53.310394287109375,
-   "crec": 2.0,
-   "rayos": 6,
-   "cod_gruesa": 6284.580473661423
-  },
-  {
-   "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 23.07100681652097,
-    "grados": 212.0053832080835
+    "hacia": "sur",
+    "vel_kmh": 13.169538102139967,
+    "grados": 201.80140948635182
    },
    "viento": {
     "viento_kmh": 6.2,
@@ -281,24 +244,24 @@
    "probabilidad": "BAJA",
    "municipios": [
     "Cartagena del Chairá",
-    "Solano",
-    "San Vicente del Caguán"
+    "San Vicente del Caguán",
+    "Solano"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~214 km²",
+    "nubes densas en ~144 km²",
     "nubes disipándose",
-    "nubes gruesas (COD ≥ 30) en ~4,458 km²",
+    "nubes gruesas (COD ≥ 30) en ~4,440 km²",
     "modelo: prob. lluvia 73 %, agua precipitable 61 mm, CAPE 1300 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 427.74005484580994,
+   "frio40": 287.15315413475037,
    "frio60": 0.0,
-   "btmin": -49.07012939453125,
-   "crec": 0.5663252748253037,
-   "rayos": 1,
-   "cod_gruesa": 8916.224925994873
+   "btmin": -47.226531982421875,
+   "crec": 0.4247689350926998,
+   "rayos": 0,
+   "cod_gruesa": 8879.951052546501
   },
   {
    "movimiento": null,
@@ -316,29 +279,29 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,690 km²",
+    "nubes gruesas (COD ≥ 30) en ~2,366 km²",
     "modelo: prob. lluvia 12 %, agua precipitable 54 mm, CAPE 1980 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 2.18194580078125,
+   "btmin": 2.673553466796875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 4035.635662317276
+   "cod_gruesa": 3549.2914880514145
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 34.38044536404371,
-    "grados": 45.0
+    "hacia": "occidente",
+    "vel_kmh": 7.293193817138672,
+    "grados": 270.0
    },
    "viento": {
-    "viento_kmh": 2.3,
-    "viento_dir": 122,
-    "alto_kmh": 14.6,
-    "alto_dir": 261
+    "viento_kmh": 5.2,
+    "viento_dir": 70,
+    "alto_kmh": 16.0,
+    "alto_dir": 257
    },
    "codigo": "27",
    "region": "pacífico",
@@ -351,19 +314,19 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~145 km²",
+    "nubes densas en ~175 km²",
     "nubes disipándose",
-    "nubes gruesas (COD ≥ 30) en ~2,163 km²",
-    "modelo: prob. lluvia 29 %, agua precipitable 62 mm, CAPE 2090 J/kg"
+    "nubes gruesas (COD ≥ 30) en ~1,810 km²",
+    "modelo: prob. lluvia 9 %, agua precipitable 61 mm, CAPE 1700 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 216.9588986635208,
+   "frio40": 262.91301906108856,
    "frio60": 0.0,
-   "btmin": -49.4388427734375,
-   "crec": 0.27428336240855067,
+   "btmin": -49.131591796875,
+   "crec": 0.43663913429349477,
    "rayos": 0,
-   "cod_gruesa": 3244.6446073055267
+   "cod_gruesa": 2715.0950490236282
   },
   {
    "movimiento": null,
@@ -381,27 +344,61 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~2,108 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,972 km²",
     "modelo: prob. lluvia 4 %, agua precipitable 43 mm, CAPE 1560 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.823883056640625,
+   "btmin": -14.963531494140625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2107.763069629669
+   "cod_gruesa": 1971.8323003053665
+  },
+  {
+   "movimiento": {
+    "hacia": "sur",
+    "vel_kmh": 13.150916077994202,
+    "grados": 201.80140948635182
+   },
+   "viento": {
+    "viento_kmh": 2.3,
+    "viento_dir": 270,
+    "alto_kmh": 6.1,
+    "alto_dir": 281
+   },
+   "codigo": "50",
+   "region": "oriente",
+   "departamento": "Meta",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "La Macarena"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes gruesas (COD ≥ 30) en ~4,082 km²",
+    "modelo: prob. lluvia 51 %, agua precipitable 62 mm, CAPE 1830 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 186.74841785430908,
+   "frio60": 4.482505917549133,
+   "btmin": -61.606597900390625,
+   "crec": 2.0,
+   "rayos": 3,
+   "cod_gruesa": 8164.601512670517
   },
   {
    "movimiento": {
     "hacia": "norte",
-    "vel_kmh": 36.59588098526001,
-    "grados": 0.0
+    "vel_kmh": 57.11250732011718,
+    "grados": 340.01689347810003
    },
    "viento": {
-    "viento_kmh": 3.6,
-    "viento_dir": 288,
+    "viento_kmh": 5.5,
+    "viento_dir": 297,
     "alto_kmh": 20.4,
     "alto_dir": 270
    },
@@ -416,20 +413,20 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~270 km²",
-    "núcleos de tormenta en ~59 km²",
+    "nubes densas en ~217 km²",
+    "núcleos de tormenta en ~56 km²",
     "nubes disipándose",
-    "14 rayos en 15 min",
-    "modelo: prob. lluvia 32 %, agua precipitable 57 mm, CAPE 1430 J/kg"
+    "6 rayos en 15 min",
+    "modelo: prob. lluvia 32 %, agua precipitable 56 mm, CAPE 910 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 269.9641332626343,
-   "frio60": 59.322827100753784,
-   "btmin": -66.52287292480469,
-   "crec": 0.5431646512784232,
-   "rayos": 14,
-   "cod_gruesa": 301.5904449224472
+   "frio40": 216.55021500587463,
+   "frio60": 56.357596039772034,
+   "btmin": -63.20439147949219,
+   "crec": 0.5231763541945885,
+   "rayos": 6,
+   "cod_gruesa": 262.79894852638245
   },
   {
    "movimiento": null,
@@ -447,17 +444,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,359 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,520 km²",
     "modelo: prob. lluvia 100 %, agua precipitable 63 mm, CAPE 630 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -26.148040771484375,
+   "btmin": -32.04754638671875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 2718.9134318828583
+   "cod_gruesa": 3040.4824578762054
   },
   {
    "movimiento": null,
@@ -475,17 +472,17 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~706 km²",
+    "nubes gruesas (COD ≥ 30) en ~520 km²",
     "modelo: prob. lluvia 46 %, agua precipitable 63 mm, CAPE 1910 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.483123779296875,
+   "btmin": -15.823883056640625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1411.856181383133
+   "cod_gruesa": 1039.2264380455017
   },
   {
    "movimiento": null,
@@ -509,7 +506,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.74029541015625,
+   "btmin": -29.220703125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -536,10 +533,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -31.74029541015625,
+   "btmin": -32.231903076171875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 251.0667245388031
+   "cod_gruesa": 274.61481070518494
   },
   {
    "movimiento": null,
@@ -557,29 +554,29 @@
    "municipios": [],
    "llueve_en": [],
    "razones": [
-    "nubes gruesas (COD ≥ 30) en ~1,698 km²",
+    "nubes gruesas (COD ≥ 30) en ~1,382 km²",
     "modelo: prob. lluvia 0 %, agua precipitable 41 mm, CAPE 1280 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.656280517578125,
+   "btmin": -14.041748046875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 1698.4746123552322
+   "cod_gruesa": 1381.8780504465103
   },
   {
    "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 59.12036422751594,
-    "grados": 55.00797980144134
+    "hacia": "oriente",
+    "vel_kmh": 53.49631680855341,
+    "grados": 84.8055710922652
    },
    "viento": {
-    "viento_kmh": 3.0,
+    "viento_kmh": 0.7,
     "viento_dir": 76,
     "alto_kmh": 20.4,
-    "alto_dir": 267
+    "alto_dir": 270
    },
    "codigo": "54",
    "region": "andina",
@@ -587,25 +584,25 @@
    "puntaje": 1,
    "probabilidad": "BAJA",
    "municipios": [
-    "Hacarí",
-    "San Calixto",
-    "El Tarra"
+    "Sardinata",
+    "Bucarasica",
+    "Tibú"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~237 km²",
+    "nubes densas en ~182 km²",
     "nubes disipándose",
-    "nubes gruesas (COD ≥ 30) en ~739 km²",
-    "modelo: prob. lluvia 0 %, agua precipitable 30 mm, CAPE 450 J/kg"
+    "nubes gruesas (COD ≥ 30) en ~645 km²",
+    "modelo: prob. lluvia 0 %, agua precipitable 35 mm, CAPE 320 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 237.18941342830658,
+   "frio40": 181.60712945461273,
    "frio60": 0.0,
-   "btmin": -43.6622314453125,
-   "crec": 0.6246883631783602,
+   "btmin": -43.2320556640625,
+   "crec": 0.4692932834881561,
    "rayos": 0,
-   "cod_gruesa": 738.5705074071884
+   "cod_gruesa": 644.8567481040955
   },
   {
    "movimiento": null,
@@ -629,7 +626,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -2.119781494140625,
+   "btmin": -17.851837158203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -656,10 +653,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.600494384765625,
+   "btmin": -21.78485107421875,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 65.29103124141693
+   "cod_gruesa": 11.877573490142822
   },
   {
    "movimiento": null,
@@ -683,7 +680,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.56146240234375,
+   "btmin": -28.42181396484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -710,10 +707,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.466522216796875,
+   "btmin": -28.237457275390625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 13.135185599327087
+   "cod_gruesa": 75.91610860824585
   },
   {
    "movimiento": null,
@@ -737,10 +734,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.8463134765625,
+   "btmin": -26.578216552734375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 182.74299097061157
+   "cod_gruesa": 97.51520812511444
   },
   {
    "movimiento": null,
@@ -764,7 +761,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -24.120086669921875,
+   "btmin": -21.108856201171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -789,39 +786,41 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 0.0,
+   "frio40": 2.961537480354309,
    "frio60": 0.0,
-   "btmin": -39.667755126953125,
-   "crec": 0.0,
+   "btmin": -41.14263916015625,
+   "crec": null,
    "rayos": 0,
-   "cod_gruesa": 297.76715981960297
+   "cod_gruesa": 207.9086515903473
   },
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 0.9,
-    "viento_dir": 191,
-    "alto_kmh": 10.9,
-    "alto_dir": 264
+    "viento_kmh": 1.9,
+    "viento_dir": 236,
+    "alto_kmh": 15.8,
+    "alto_dir": 261
    },
    "codigo": "76",
    "region": "andina",
    "departamento": "Valle del Cauca",
    "puntaje": 0,
    "probabilidad": "BAJA",
-   "municipios": [],
+   "municipios": [
+    "Trujillo"
+   ],
    "llueve_en": [],
    "razones": [
-    "modelo: prob. lluvia 62 %, agua precipitable 37 mm, CAPE 1290 J/kg"
+    "modelo: prob. lluvia 57 %, agua precipitable 25 mm, CAPE 740 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 17.855633974075317,
+   "frio40": 46.116878390312195,
    "frio60": 0.0,
-   "btmin": -43.60076904296875,
+   "btmin": -44.15386962890625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 270.9793384075165
+   "cod_gruesa": 153.1321552991867
   },
   {
    "movimiento": null,
@@ -845,10 +844,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -9.8629150390625,
+   "btmin": -8.63385009765625,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 478.1190778017044
+   "cod_gruesa": 549.0053136348724
   },
   {
    "movimiento": null,
@@ -872,10 +871,10 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -27.99163818359375,
+   "btmin": -28.85198974609375,
    "crec": null,
    "rayos": 0,
-   "cod_gruesa": 278.4734580516815
+   "cod_gruesa": 202.75442719459534
   }
  ]
 }
