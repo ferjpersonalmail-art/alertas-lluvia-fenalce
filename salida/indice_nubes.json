@@ -1,17 +1,17 @@
 {
- "hora_satelite": "2027-01-01 06:00",
+ "hora_satelite": "2027-01-01 06:10",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 19.517803192138672,
-    "grados": 90.0
+    "hacia": "norte",
+    "vel_kmh": 0.0,
+    "grados": 0.0
    },
    "viento": {
     "viento_kmh": 8.9,
     "viento_dir": 7,
-    "alto_kmh": 6.5,
-    "alto_dir": 292
+    "alto_kmh": 6.1,
+    "alto_dir": 281
    },
    "codigo": "73",
    "region": "andina",
@@ -26,18 +26,56 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~6,683 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~5,039 km²",
-    "124 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~6,947 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~5,291 km²",
+    "98 rayos en 15 min",
     "modelo: prob. lluvia 98 %, agua precipitable 59 mm, CAPE 380 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 6682.707697153091,
-   "frio60": 5039.05212688446,
-   "btmin": -87.23263549804688,
-   "crec": 1.098934051505048,
-   "rayos": 124,
+   "frio40": 6947.275638580322,
+   "frio60": 5290.511610865593,
+   "btmin": -83.6683349609375,
+   "crec": 1.1246118740478979,
+   "rayos": 98,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "oriente",
+    "vel_kmh": 32.06006234181144,
+    "grados": 81.2538377374448
+   },
+   "viento": {
+    "viento_kmh": 5.4,
+    "viento_dir": 90,
+    "alto_kmh": 7.3,
+    "alto_dir": 261
+   },
+   "codigo": "25",
+   "region": "andina",
+   "departamento": "Cundinamarca",
+   "puntaje": 6,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Tocaima",
+    "Nilo",
+    "Ricaurte",
+    "Cabrera"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas (cima < −40 °C) en ~2,516 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,666 km²",
+    "modelo: prob. lluvia 99 %, agua precipitable 56 mm, CAPE 410 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 2515.6421797275543,
+   "frio60": 1665.6560198068619,
+   "btmin": -72.668212890625,
+   "crec": 1.0624080209087747,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
@@ -47,81 +85,42 @@
     "grados": 26.56505117707799
    },
    "viento": {
-    "viento_kmh": 1.5,
-    "viento_dir": 159,
+    "viento_kmh": 4.3,
+    "viento_dir": 185,
     "alto_kmh": 11.8,
     "alto_dir": 336
    },
    "codigo": "27",
    "region": "pacífico",
    "departamento": "Chocó",
-   "puntaje": 7,
-   "probabilidad": "MEDIA",
-   "municipios": [
-    "Istmina",
-    "Nóvita",
-    "Medio Baudó",
-    "Bajo Baudó"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas (cima < −40 °C) en ~8,664 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,679 km²",
-    "17 rayos en 15 min",
-    "modelo: prob. lluvia 100 %, agua precipitable 65 mm, CAPE 580 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 12995.327960848808,
-   "frio60": 2518.5903441905975,
-   "btmin": -73.15982055664062,
-   "crec": 0.9226237222143938,
-   "rayos": 17,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 36.885786835785126,
-    "grados": 82.40535663140857
-   },
-   "viento": {
-    "viento_kmh": 1.0,
-    "viento_dir": 158,
-    "alto_kmh": 7.6,
-    "alto_dir": 252
-   },
-   "codigo": "25",
-   "region": "andina",
-   "departamento": "Cundinamarca",
    "puntaje": 6,
    "probabilidad": "BAJA",
    "municipios": [
-    "Nilo",
-    "Ricaurte",
-    "Tocaima",
-    "Girardot"
+    "Istmina",
+    "Medio Baudó",
+    "Bajo Baudó",
+    "Nóvita"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,376 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~1,154 km²",
-    "modelo: prob. lluvia 88 %, agua precipitable 48 mm, CAPE 680 J/kg"
+    "nubes densas (cima < −40 °C) en ~8,330 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,502 km²",
+    "modelo: prob. lluvia 100 %, agua precipitable 64 mm, CAPE 650 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 2376.2326011657715,
-   "frio60": 1154.0131450891495,
-   "btmin": -73.8358154296875,
-   "crec": 1.0026061328894023,
-   "rayos": 0,
+   "frio40": 12494.796746253967,
+   "frio60": 2252.7039275169373,
+   "btmin": -70.087158203125,
+   "crec": 0.9004830057625011,
+   "rayos": 3,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 29.63949278214061,
-    "grados": 55.00797980144134
+    "vel_kmh": 34.3393943335941,
+    "grados": 45.0
    },
    "viento": {
     "viento_kmh": 3.2,
@@ -142,25 +141,25 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~9,862 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~868 km²",
-    "18 rayos en 15 min",
+    "nubes densas (cima < −40 °C) en ~8,981 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~902 km²",
+    "9 rayos en 15 min",
     "modelo: prob. lluvia 52 %, agua precipitable 52 mm, CAPE 520 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 9861.599481463432,
-   "frio60": 867.7262271642685,
-   "btmin": -69.226806640625,
-   "crec": 0.807511699527886,
-   "rayos": 18,
+   "frio40": 8981.30927836895,
+   "frio60": 901.7019801139832,
+   "btmin": -67.38320922851562,
+   "crec": 0.7990173990859614,
+   "rayos": 9,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 27.277705561387748,
-    "grados": 26.56505117707799
+    "vel_kmh": 25.935346373379375,
+    "grados": 41.18592516570965
    },
    "viento": {
     "viento_kmh": 6.9,
@@ -177,32 +176,32 @@
     "Buenaventura",
     "Bolívar",
     "Dagua",
-    "Calima"
+    "El Cairo"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~4,282 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~762 km²",
+    "nubes densas (cima < −40 °C) en ~4,209 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~627 km²",
     "modelo: prob. lluvia 100 %, agua precipitable 68 mm, CAPE 530 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 4282.094678759575,
-   "frio60": 761.5498975515366,
-   "btmin": -64.55636596679688,
-   "crec": 1.0069071089905093,
-   "rayos": 1,
+   "frio40": 4208.923058390617,
+   "frio60": 627.4016629457474,
+   "btmin": -63.20439147949219,
+   "crec": 0.9720243869238122,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 39.806124059905514,
-    "grados": 52.43140797117251
+    "vel_kmh": 37.91129899410582,
+    "grados": 39.80557109226519
    },
    "viento": {
-    "viento_kmh": 2.7,
-    "viento_dir": 212,
+    "viento_kmh": 2.0,
+    "viento_dir": 265,
     "alto_kmh": 10.7,
     "alto_dir": 297
    },
@@ -210,76 +209,38 @@
    "region": "andina",
    "departamento": "Antioquia",
    "puntaje": 3,
-   "probabilidad": "MEDIA",
+   "probabilidad": "BAJA",
    "municipios": [
     "Puerto Berrío",
-    "Puerto Nare",
     "Puerto Triunfo",
-    "Caracolí"
+    "Puerto Nare",
+    "Sonsón"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,098 km²",
-    "nubes disipándose",
-    "9 rayos en 15 min",
-    "modelo: prob. lluvia 91 %, agua precipitable 61 mm, CAPE 590 J/kg"
+    "nubes densas en ~1,243 km²",
+    "modelo: prob. lluvia 100 %, agua precipitable 60 mm, CAPE 360 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 1098.434478878975,
-   "frio60": 11.818961262702942,
-   "btmin": -61.8524169921875,
-   "crec": 0.605166130273449,
-   "rayos": 9,
+   "frio40": 1243.2126396894455,
+   "frio60": 0.0,
+   "btmin": -58.779754638671875,
+   "crec": 0.872817194926138,
+   "rayos": 4,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 29.737999589105808,
-    "grados": 34.99202019855866
+    "vel_kmh": 22.976154269275955,
+    "grados": 57.9946167919165
    },
    "viento": {
-    "viento_kmh": 2.2,
-    "viento_dir": 180,
+    "viento_kmh": 4.0,
+    "viento_dir": 270,
     "alto_kmh": 11.1,
-    "alto_dir": 311
-   },
-   "codigo": "66",
-   "region": "andina",
-   "departamento": "Risaralda",
-   "puntaje": 3,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Pueblo Rico",
-    "Mistrató"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~426 km²",
-    "nubes creciendo (+70 % en 30 min)",
-    "modelo: prob. lluvia 88 %, agua precipitable 49 mm, CAPE 720 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 425.5460947751999,
-   "frio60": 0.0,
-   "btmin": -53.67913818359375,
-   "crec": 1.6980066293220604,
-   "rayos": 0,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "norte",
-    "vel_kmh": 13.115393770903683,
-    "grados": 21.80140948635181
-   },
-   "viento": {
-    "viento_kmh": 3.6,
-    "viento_dir": 267,
-    "alto_kmh": 11.3,
-    "alto_dir": 328
+    "alto_dir": 319
    },
    "codigo": "85",
    "region": "oriente",
@@ -292,30 +253,30 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~489 km²",
-    "22 rayos en 15 min",
-    "modelo: prob. lluvia 17 %, agua precipitable 57 mm, CAPE 1580 J/kg"
+    "nubes densas en ~535 km²",
+    "17 rayos en 15 min",
+    "modelo: prob. lluvia 17 %, agua precipitable 56 mm, CAPE 1470 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 977.0064109563828,
+   "frio40": 1070.446056485176,
    "frio60": 0.0,
-   "btmin": -55.2154541015625,
-   "crec": 1.2535902911289445,
-   "rayos": 22,
+   "btmin": -53.98638916015625,
+   "crec": 1.197522658650949,
+   "rayos": 17,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "nororiente",
-    "vel_kmh": 34.483003819336176,
-    "grados": 45.0
+    "vel_kmh": 36.00131292218028,
+    "grados": 28.30075576600638
    },
    "viento": {
     "viento_kmh": 3.8,
     "viento_dir": 31,
-    "alto_kmh": 12.8,
-    "alto_dir": 311
+    "alto_kmh": 12.0,
+    "alto_dir": 307
    },
    "codigo": "99",
    "region": "oriente",
@@ -327,55 +288,17 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~672 km²",
-    "5 rayos en 15 min",
+    "nubes densas en ~534 km²",
+    "9 rayos en 15 min",
     "modelo: prob. lluvia 55 %, agua precipitable 60 mm, CAPE 1360 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 1344.376454949379,
+   "frio40": 1067.1575918197632,
    "frio60": 0.0,
-   "btmin": -53.064605712890625,
-   "crec": 1.0110072449952845,
-   "rayos": 5,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "oriente",
-    "vel_kmh": 24.332420825958252,
-    "grados": 90.0
-   },
-   "viento": {
-    "viento_kmh": 4.3,
-    "viento_dir": 85,
-    "alto_kmh": 12.5,
-    "alto_dir": 287
-   },
-   "codigo": "15",
-   "region": "andina",
-   "departamento": "Boyacá",
-   "puntaje": 2,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Otanche",
-    "Puerto Boyacá",
-    "Moniquirá",
-    "Chitaraque"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas (cima < −40 °C) en ~2,117 km²",
-    "nubes disipándose",
-    "modelo: prob. lluvia 11 %, agua precipitable 30 mm, CAPE 230 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 2116.8915787935257,
-   "frio60": 0.0,
-   "btmin": -53.433319091796875,
-   "crec": 0.6805397977581435,
-   "rayos": 0,
+   "btmin": -49.561767578125,
+   "crec": 0.7850497705274194,
+   "rayos": 9,
    "cod_gruesa": 0.0
   },
   {
@@ -385,8 +308,8 @@
     "grados": 310.9143832200251
    },
    "viento": {
-    "viento_kmh": 3.5,
-    "viento_dir": 282,
+    "viento_kmh": 3.1,
+    "viento_dir": 280,
     "alto_kmh": 7.6,
     "alto_dir": 162
    },
@@ -400,28 +323,28 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~227 km²",
+    "nubes densas en ~257 km²",
     "nubes creciendo (+100 % en 30 min)",
-    "modelo: prob. lluvia 32 %, agua precipitable 62 mm, CAPE 560 J/kg"
+    "modelo: prob. lluvia 32 %, agua precipitable 62 mm, CAPE 730 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 454.69346809387207,
+   "frio40": 514.5221520662308,
    "frio60": 0.0,
-   "btmin": -53.003143310546875,
+   "btmin": -51.03662109375,
    "crec": 2.0,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "noroccidente",
+    "hacia": "nororiente",
     "vel_kmh": 14.252404886711604,
-    "grados": 329.03624346792645
+    "grados": 30.96375653207352
    },
    "viento": {
     "viento_kmh": 3.1,
-    "viento_dir": 225,
+    "viento_dir": 167,
     "alto_kmh": 1.7,
     "alto_dir": 45
    },
@@ -436,24 +359,24 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~835 km²",
+    "nubes densas en ~720 km²",
     "nubes disipándose",
-    "modelo: prob. lluvia 100 %, agua precipitable 63 mm, CAPE 300 J/kg"
+    "modelo: prob. lluvia 100 %, agua precipitable 66 mm, CAPE 310 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 835.1137441396713,
+   "frio40": 720.2745132446289,
    "frio60": 0.0,
-   "btmin": -56.87469482421875,
-   "crec": 0.5790494085894338,
+   "btmin": -56.38307189941406,
+   "crec": 0.5896856786952442,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "oriente",
-    "vel_kmh": 37.35639303804059,
-    "grados": 78.69006752597979
+    "vel_kmh": 32.120334470521634,
+    "grados": 81.2538377374448
    },
    "viento": {
     "viento_kmh": 4.3,
@@ -471,16 +394,51 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~690 km²",
+    "nubes densas en ~617 km²",
     "modelo: prob. lluvia 35 %, agua precipitable 58 mm, CAPE 1290 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 1380.5514738559723,
+   "frio40": 1234.8757174015045,
    "frio60": 0.0,
-   "btmin": -55.6456298828125,
-   "crec": 0.9686649093028078,
-   "rayos": 1,
+   "btmin": -53.55621337890625,
+   "crec": 0.8682725453375807,
+   "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 27.237900145390235,
+    "grados": 26.56505117707799
+   },
+   "viento": {
+    "viento_kmh": 1.3,
+    "viento_dir": 214,
+    "alto_kmh": 11.1,
+    "alto_dir": 311
+   },
+   "codigo": "66",
+   "region": "andina",
+   "departamento": "Risaralda",
+   "puntaje": 2,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Pueblo Rico",
+    "Mistrató"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~433 km²",
+    "modelo: prob. lluvia 87 %, agua precipitable 55 mm, CAPE 560 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 432.9301458597183,
+   "frio60": 0.0,
+   "btmin": -51.5897216796875,
+   "crec": 1.2476546337335201,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
@@ -505,9 +463,47 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 8.880340576171875,
+   "btmin": 10.0479736328125,
    "crec": null,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 17.205619768719853,
+    "grados": 45.0
+   },
+   "viento": {
+    "viento_kmh": 5.0,
+    "viento_dir": 69,
+    "alto_kmh": 12.5,
+    "alto_dir": 287
+   },
+   "codigo": "15",
+   "region": "andina",
+   "departamento": "Boyacá",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Otanche",
+    "Moniquirá",
+    "Chitaraque",
+    "Puerto Boyacá"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~1,674 km²",
+    "nubes disipándose",
+    "modelo: prob. lluvia 11 %, agua precipitable 28 mm, CAPE 290 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 1674.2477328777313,
+   "frio60": 0.0,
+   "btmin": -54.3551025390625,
+   "crec": 0.5933529892341558,
+   "rayos": 2,
    "cod_gruesa": 0.0
   },
   {
@@ -532,7 +528,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.71771240234375,
+   "btmin": -19.449615478515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -559,7 +555,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.142364501953125,
+   "btmin": -20.92449951171875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -584,10 +580,10 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 10.447553753852844,
+   "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -40.651031494140625,
-   "crec": 0.03300513866983257,
+   "btmin": -36.963836669921875,
+   "crec": 0.0,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -613,7 +609,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -1.87396240234375,
+   "btmin": 0.399810791015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -640,7 +636,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.72894287109375,
+   "btmin": -12.566864013671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -667,7 +663,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -34.50567626953125,
+   "btmin": -32.90789794921875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -694,7 +690,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.572540283203125,
+   "btmin": -15.94677734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -721,7 +717,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.818359375,
+   "btmin": -17.544586181640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -748,7 +744,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.54443359375,
+   "btmin": -8.20367431640625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -775,7 +771,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -17.052947998046875,
+   "btmin": -19.572540283203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -802,7 +798,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -24.67315673828125,
+   "btmin": -28.9134521484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -829,7 +825,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.030517578125,
+   "btmin": -14.164642333984375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -856,7 +852,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -19.818359375,
+   "btmin": -20.1256103515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -883,7 +879,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -14.533355712890625,
+   "btmin": -19.080902099609375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
