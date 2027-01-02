@@ -1,15 +1,15 @@
 {
- "hora_satelite": "2027-01-02 01:20",
+ "hora_satelite": "2027-01-02 01:30",
  "departamentos": [
   {
    "movimiento": {
-    "hacia": "suroriente",
-    "vel_kmh": 59.95759557062047,
-    "grados": 133.36342295838327
+    "hacia": "norte",
+    "vel_kmh": 13.041062312968291,
+    "grados": 21.80140948635181
    },
    "viento": {
-    "viento_kmh": 1.3,
-    "viento_dir": 164,
+    "viento_kmh": 0.8,
+    "viento_dir": 117,
     "alto_kmh": 25.3,
     "alto_dir": 265
    },
@@ -21,22 +21,59 @@
    "municipios": [
     "Tibú",
     "San José de Cúcuta",
-    "Sardinata",
-    "Puerto Santander"
+    "Puerto Santander",
+    "Sardinata"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~2,499 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~2,172 km²",
-    "modelo: prob. lluvia 70 %, agua precipitable 58 mm, CAPE 640 J/kg"
+    "nubes densas (cima < −40 °C) en ~2,195 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~1,925 km²",
+    "modelo: prob. lluvia 70 %, agua precipitable 58 mm, CAPE 600 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 2499.4153867959976,
-   "frio60": 2171.8518512248993,
-   "btmin": -80.71859741210938,
-   "crec": 1.0958448260309377,
-   "rayos": 4,
+   "frio40": 2195.1133086681366,
+   "frio60": 1924.5228934288025,
+   "btmin": -80.22695922851562,
+   "crec": 0.8023433211347517,
+   "rayos": 2,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "norte",
+    "vel_kmh": 24.42063808441162,
+    "grados": 0.0
+   },
+   "viento": {
+    "viento_kmh": 6.2,
+    "viento_dir": 280,
+    "alto_kmh": 4.9,
+    "alto_dir": 104
+   },
+   "codigo": "50",
+   "region": "oriente",
+   "departamento": "Meta",
+   "puntaje": 5,
+   "probabilidad": "MEDIA",
+   "municipios": [
+    "Puerto Gaitán",
+    "Puerto López"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas (cima < −40 °C) en ~7,388 km²",
+    "núcleos de tormenta en ~85 km²",
+    "13 rayos en 15 min",
+    "modelo: prob. lluvia 22 %, agua precipitable 62 mm, CAPE 1330 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 14776.867180466652,
+   "frio60": 169.4964530467987,
+   "btmin": -67.07595825195312,
+   "crec": 0.7494568534853703,
+   "rayos": 13,
    "cod_gruesa": 0.0
   },
   {
@@ -46,9 +83,9 @@
     "grados": 329.03624346792645
    },
    "viento": {
-    "viento_kmh": 3.2,
-    "viento_dir": 232,
-    "alto_kmh": 1.2,
+    "viento_kmh": 2.8,
+    "viento_dir": 235,
+    "alto_kmh": 2.4,
     "alto_dir": 270
    },
    "codigo": "95",
@@ -63,66 +100,32 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~5,030 km²",
-    "núcleos de tormenta (cima < −60 °C) en ~327 km²",
+    "nubes densas (cima < −40 °C) en ~4,365 km²",
+    "núcleos de tormenta (cima < −60 °C) en ~377 km²",
     "nubes disipándose",
     "22 rayos en 15 min",
-    "modelo: prob. lluvia 16 %, agua precipitable 61 mm, CAPE 990 J/kg"
+    "modelo: prob. lluvia 18 %, agua precipitable 61 mm, CAPE 890 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 10060.775872826576,
-   "frio60": 654.262393951416,
-   "btmin": -67.99774169921875,
-   "crec": 0.6920506232299884,
+   "frio40": 8730.009016036987,
+   "frio60": 754.3309361934662,
+   "btmin": -66.27705383300781,
+   "crec": 0.6705951709698444,
    "rayos": 22,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "norte",
-    "vel_kmh": 12.227609157562256,
-    "grados": 0.0
+    "vel_kmh": 36.97382748965337,
+    "grados": 7.594643368591445
    },
    "viento": {
-    "viento_kmh": 1.3,
-    "viento_dir": 254,
-    "alto_kmh": 4.8,
-    "alto_dir": 270
-   },
-   "codigo": "18",
-   "region": "oriente",
-   "departamento": "Caquetá",
-   "puntaje": 4,
-   "probabilidad": "MEDIA",
-   "municipios": [
-    "Belén de los Andaquíes",
-    "San José del Fragua"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~342 km²",
-    "núcleos de tormenta en ~47 km²",
-    "nubes creciendo (+38 % en 30 min)",
-    "23 rayos en 15 min",
-    "modelo: prob. lluvia 67 %, agua precipitable 39 mm, CAPE 170 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 684.5380538702011,
-   "frio60": 94.1635913848877,
-   "btmin": -64.06472778320312,
-   "crec": 1.38024252434832,
-   "rayos": 23,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": null,
-   "viento": {
-    "viento_kmh": 4.5,
-    "viento_dir": 166,
-    "alto_kmh": 6.5,
-    "alto_dir": 292
+    "viento_kmh": 5.4,
+    "viento_dir": 165,
+    "alto_kmh": 4.9,
+    "alto_dir": 284
    },
    "codigo": "41",
    "region": "andina",
@@ -132,96 +135,60 @@
    "municipios": [
     "Acevedo",
     "Palestina",
+    "Pitalito",
     "Neiva"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~627 km²",
-    "núcleos de tormenta en ~79 km²",
-    "nubes creciendo (+316 % en 30 min)",
-    "modelo: prob. lluvia 41 %, agua precipitable 42 mm, CAPE 480 J/kg"
+    "nubes densas en ~823 km²",
+    "núcleos de tormenta en ~87 km²",
+    "nubes creciendo (+291 % en 30 min)",
+    "modelo: prob. lluvia 31 %, agua precipitable 40 mm, CAPE 320 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 627.4880501031876,
-   "frio60": 79.20695519447327,
-   "btmin": -64.06472778320312,
-   "crec": 4.163686701293898,
+   "frio40": 823.3128830194473,
+   "frio60": 86.674675822258,
+   "btmin": -62.7127685546875,
+   "crec": 3.9107341832900544,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
     "hacia": "norte",
-    "vel_kmh": 25.495894674443154,
-    "grados": 343.3007557660064
+    "vel_kmh": 13.169538102139967,
+    "grados": 338.1985905136482
    },
    "viento": {
-    "viento_kmh": 6.2,
-    "viento_dir": 280,
-    "alto_kmh": 4.9,
-    "alto_dir": 104
+    "viento_kmh": 1.3,
+    "viento_dir": 254,
+    "alto_kmh": 3.8,
+    "alto_dir": 288
    },
-   "codigo": "50",
+   "codigo": "18",
    "region": "oriente",
-   "departamento": "Meta",
-   "puntaje": 4,
+   "departamento": "Caquetá",
+   "puntaje": 3,
    "probabilidad": "MEDIA",
    "municipios": [
-    "Puerto Gaitán",
-    "Mapiripán",
-    "Puerto López",
-    "San Martín"
+    "San José del Fragua",
+    "Belén de los Andaquíes"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~8,287 km²",
-    "11 rayos en 15 min",
-    "modelo: prob. lluvia 22 %, agua precipitable 62 mm, CAPE 1330 J/kg"
+    "nubes densas en ~324 km²",
+    "núcleos de tormenta en ~70 km²",
+    "24 rayos en 15 min",
+    "modelo: prob. lluvia 67 %, agua precipitable 39 mm, CAPE 170 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 16573.16969537735,
-   "frio60": 34.18267512321472,
-   "btmin": -62.528411865234375,
-   "crec": 0.8151647942148413,
-   "rayos": 11,
-   "cod_gruesa": 0.0
-  },
-  {
-   "movimiento": {
-    "hacia": "nororiente",
-    "vel_kmh": 54.78643556348785,
-    "grados": 48.57633437499735
-   },
-   "viento": {
-    "viento_kmh": 2.2,
-    "viento_dir": 180,
-    "alto_kmh": 21.6,
-    "alto_dir": 273
-   },
-   "codigo": "13",
-   "region": "caribe",
-   "departamento": "Bolívar",
-   "puntaje": 3,
-   "probabilidad": "BAJA",
-   "municipios": [
-    "Montecristo",
-    "Santa Rosa del Sur"
-   ],
-   "llueve_en": [],
-   "razones": [
-    "nubes densas en ~375 km²",
-    "nubes creciendo (+66 % en 30 min)",
-    "modelo: prob. lluvia 76 %, agua precipitable 47 mm, CAPE 700 J/kg"
-   ],
-   "lluvia_km2": null,
-   "lluvia_moderada_km2": null,
-   "frio40": 562.3073306083679,
-   "frio60": 0.0,
-   "btmin": -55.891448974609375,
-   "crec": 1.6635555849673287,
-   "rayos": 2,
+   "frio40": 647.227792263031,
+   "frio60": 139.0254189968109,
+   "btmin": -67.1988525390625,
+   "crec": 1.0591078430042775,
+   "rayos": 24,
    "cod_gruesa": 0.0
   },
   {
@@ -231,10 +198,10 @@
     "grados": 18.43494882292201
    },
    "viento": {
-    "viento_kmh": 8.3,
-    "viento_dir": 250,
-    "alto_kmh": 6.1,
-    "alto_dir": 259
+    "viento_kmh": 7.7,
+    "viento_dir": 252,
+    "alto_kmh": 5.4,
+    "alto_dir": 243
    },
    "codigo": "85",
    "region": "oriente",
@@ -245,27 +212,27 @@
     "Orocué",
     "Maní",
     "Tauramena",
-    "Trinidad"
+    "San Luis de Palenque"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas (cima < −40 °C) en ~4,455 km²",
-    "modelo: prob. lluvia 35 %, agua precipitable 62 mm, CAPE 1170 J/kg"
+    "nubes densas (cima < −40 °C) en ~4,146 km²",
+    "modelo: prob. lluvia 35 %, agua precipitable 62 mm, CAPE 1210 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 8910.16972386837,
-   "frio60": 0.0,
-   "btmin": -56.9361572265625,
-   "crec": 0.9820447140752937,
+   "frio40": 8291.87759077549,
+   "frio60": 5.94216513633728,
+   "btmin": -60.377532958984375,
+   "crec": 0.8845646443908408,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": {
-    "hacia": "suroccidente",
-    "vel_kmh": 54.271540915050785,
-    "grados": 215.8376529542783
+    "hacia": "noroccidente",
+    "vel_kmh": 40.45982260763518,
+    "grados": 334.98310652189997
    },
    "viento": {
     "viento_kmh": 1.0,
@@ -279,19 +246,20 @@
    "puntaje": 2,
    "probabilidad": "BAJA",
    "municipios": [
-    "Piamonte"
+    "Piamonte",
+    "Santa Rosa"
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~100 km²",
+    "nubes densas en ~226 km²",
     "nubes creciendo (+100 % en 30 min)",
     "modelo: prob. lluvia 49 %, agua precipitable 31 mm, CAPE 240 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 100.1331490278244,
+   "frio40": 225.68657040596008,
    "frio60": 0.0,
-   "btmin": -53.9249267578125,
+   "btmin": -59.70155334472656,
    "crec": 2.0,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -303,8 +271,8 @@
     "grados": 25.016893478100023
    },
    "viento": {
-    "viento_kmh": 5.1,
-    "viento_dir": 219,
+    "viento_kmh": 4.2,
+    "viento_dir": 223,
     "alto_kmh": 3.8,
     "alto_dir": 288
    },
@@ -318,17 +286,52 @@
    ],
    "llueve_en": [],
    "razones": [
-    "nubes densas en ~1,045 km²",
+    "nubes densas en ~533 km²",
     "nubes disipándose",
-    "modelo: prob. lluvia 0 %, agua precipitable 60 mm, CAPE 1600 J/kg"
+    "modelo: prob. lluvia 0 %, agua precipitable 60 mm, CAPE 1610 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 2090.3628746271133,
+   "frio40": 1065.0741140842438,
    "frio60": 0.0,
-   "btmin": -49.8690185546875,
-   "crec": 0.4388144256441213,
+   "btmin": -47.90252685546875,
+   "crec": 0.2495972501029035,
    "rayos": 0,
+   "cod_gruesa": 0.0
+  },
+  {
+   "movimiento": {
+    "hacia": "nororiente",
+    "vel_kmh": 68.34967910003209,
+    "grados": 45.0
+   },
+   "viento": {
+    "viento_kmh": 1.8,
+    "viento_dir": 143,
+    "alto_kmh": 22.9,
+    "alto_dir": 276
+   },
+   "codigo": "13",
+   "region": "caribe",
+   "departamento": "Bolívar",
+   "puntaje": 1,
+   "probabilidad": "BAJA",
+   "municipios": [
+    "Montecristo",
+    "Santa Rosa del Sur"
+   ],
+   "llueve_en": [],
+   "razones": [
+    "nubes densas en ~280 km²",
+    "modelo: prob. lluvia 49 %, agua precipitable 43 mm, CAPE 430 J/kg"
+   ],
+   "lluvia_km2": null,
+   "lluvia_moderada_km2": null,
+   "frio40": 419.68127858638763,
+   "frio60": 0.0,
+   "btmin": -59.209930419921875,
+   "crec": 0.9067701529509452,
+   "rayos": 3,
    "cod_gruesa": 0.0
   },
   {
@@ -353,7 +356,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -21.600494384765625,
+   "btmin": -17.851837158203125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -380,7 +383,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -30.44976806640625,
+   "btmin": -30.87994384765625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -407,7 +410,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -13.0584716796875,
+   "btmin": -11.460693359375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -434,7 +437,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -6.360076904296875,
+   "btmin": -4.9466552734375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -461,8 +464,8 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -36.287841796875,
-   "crec": 0.0,
+   "btmin": -30.94140625,
+   "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -488,7 +491,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -35.427490234375,
+   "btmin": -34.62860107421875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -513,11 +516,11 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 17.94463586807251,
+   "frio40": 1.495371699333191,
    "frio60": 0.0,
-   "btmin": -45.444366455078125,
+   "btmin": -41.69573974609375,
    "crec": null,
-   "rayos": 2,
+   "rayos": 0,
    "cod_gruesa": 0.0
   },
   {
@@ -540,10 +543,10 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 1.4688206911087036,
+   "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -40.0364990234375,
-   "crec": 0.003133838847347665,
+   "btmin": -38.868865966796875,
+   "crec": 0.0,
    "rayos": 0,
    "cod_gruesa": 0.0
   },
@@ -569,7 +572,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": 10.109405517578125,
+   "btmin": 8.941802978515625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -596,7 +599,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -28.114532470703125,
+   "btmin": -26.27093505859375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -623,7 +626,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.343597412109375,
+   "btmin": -31.433013916015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -650,7 +653,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -29.773773193359375,
+   "btmin": -33.153717041015625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -675,9 +678,9 @@
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 0.0,
+   "frio40": 2.961366891860962,
    "frio60": 0.0,
-   "btmin": -33.952606201171875,
+   "btmin": -40.71246337890625,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -704,7 +707,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -22.2764892578125,
+   "btmin": -22.337921142578125,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -731,7 +734,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -15.94677734375,
+   "btmin": -11.583587646484375,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -758,7 +761,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -18.4049072265625,
+   "btmin": -15.6395263671875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -785,7 +788,7 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -11.337799072265625,
+   "btmin": -15.762420654296875,
    "crec": null,
    "rayos": 0,
    "cod_gruesa": 0.0
@@ -812,18 +815,18 @@
    "lluvia_moderada_km2": null,
    "frio40": 0.0,
    "frio60": 0.0,
-   "btmin": -37.578369140625,
+   "btmin": -35.48895263671875,
    "crec": null,
-   "rayos": 0,
+   "rayos": 1,
    "cod_gruesa": 0.0
   },
   {
    "movimiento": null,
    "viento": {
-    "viento_kmh": 6.6,
-    "viento_dir": 213,
-    "alto_kmh": 8.7,
-    "alto_dir": 254
+    "viento_kmh": 6.4,
+    "viento_dir": 216,
+    "alto_kmh": 9.9,
+    "alto_dir": 256
    },
    "codigo": "81",
    "region": "oriente",
@@ -835,15 +838,15 @@
    ],
    "llueve_en": [],
    "razones": [
-    "modelo: prob. lluvia 12 %, agua precipitable 56 mm, CAPE 1480 J/kg"
+    "modelo: prob. lluvia 6 %, agua precipitable 56 mm, CAPE 1380 J/kg"
    ],
    "lluvia_km2": null,
    "lluvia_moderada_km2": null,
-   "frio40": 54.67984759807587,
+   "frio40": 65.0171856880188,
    "frio60": 0.0,
-   "btmin": -45.01422119140625,
+   "btmin": -45.936004638671875,
    "crec": null,
-   "rayos": 2,
+   "rayos": 0,
    "cod_gruesa": 0.0
   }
  ]
